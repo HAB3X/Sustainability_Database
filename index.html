@@ -1,303 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sustainability Database – Home</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-  <style>
-    :root {
-      --bg: #121715;
-      --card: #1a1f1d;
-      --text: #e0f0e0;
-      --muted: #93b293;
-      --accent: #4ade80;
-      --accent-dark: #166534;
-      --accent-light: #273c2f;
-      --border: #2c352f;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      margin: 0;
-      padding: 2rem 1rem;
-      max-width: 900px;
-      margin-inline: auto;
-      line-height: 1.8;
-    }
-
-    /* Shared navigation */
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .nav-left {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-weight: 600;
-    }
-
-    .nav-left i {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1rem;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      border-bottom: 3px solid var(--accent);
-      padding-bottom: 0.5rem;
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    h1 i {
-      color: var(--accent);
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      border-bottom: 1px solid var(--border);
-      margin-top: 2.5rem;
-      margin-bottom: 1rem;
-      padding-bottom: 0.3rem;
-      color: var(--text);
-    }
-
-    p {
-      margin-top: 1rem;
-    }
-
-    ul {
-      margin-top: 1rem;
-      margin-bottom: 1.5rem;
-      padding-left: 1.5rem;
-    }
-
-    ul li {
-      margin: 0.4rem 0;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    a:hover {
-      color: #90f3ad;
-      text-decoration: underline;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-top: 2rem;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-      transition: transform 0.2s ease, box-shadow 0.3s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
-    }
-
-    .footer {
-      margin-top: 4rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-      text-align: center;
-      border-top: 1px solid var(--border);
-      padding-top: 1.5rem;
-    }
-
-    /* Search */
-    #search-container {
-      margin-top: 1.5rem;
-    }
-
-    #search-input {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      font-size: 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background-color: #101412;
-      color: var(--text);
-      transition: border 0.3s;
-    }
-
-    #search-input:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-
-    #results {
-      list-style: none;
-      margin-top: 0.8rem;
-      padding-left: 0;
-    }
-
-    #results li {
-      margin: 0.5rem 0;
-    }
-
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 1.8rem;
-      }
-
-      h2 {
-        font-size: 1.3rem;
-      }
-
-      .card {
-        padding: 1rem;
-      }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sustainability Database</title>
+  <meta name="description" content="Plain-English sustainability profiles of every listed company in Australia and New Zealand.">
+  <script>try{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(_){document.documentElement.setAttribute("data-theme","light")}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-
-  <header class="nav">
-    <div class="nav-left">
-      <i class="fas fa-seedling"></i>
-      <span>Sustainability Database</span>
+<body data-root="">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
+      <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="frameworks.html">Frameworks</a><a href="about_us.html">About</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
+      </nav>
     </div>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about_us.html">About</a>
-      <a href="directory.html">Directory</a>
-    </nav>
   </header>
-
-  <h1><i class="fas fa-seedling"></i> Sustainability Database</h1>
-
-  <div id="search-container">
-    <input type="text" id="search-input" placeholder="Search businesses, sectors, or topics...">
-    <ul id="results"></ul>
-  </div>
-
-  <div class="card">
-    <p>
-      The <strong>Sustainability Database</strong> is a public, open source project that maps businesses across Australia and New Zealand through a sustainability lens. It is intended for consumers, students, educators, and researchers who want evidence based insight into how companies operate.
-    </p>
-    <p>
-      Each profile brings together location, sector, key practices, and governance information, along with clear notes on risks and possible greenwashing. The focus is on factual, referenced information that can be checked and challenged.
-    </p>
-    <p>
-      The project is maintained on GitHub and published through GitHub Pages so that the data, methods, and sources remain transparent.
-    </p>
-    <p>
-      You can learn more about the methodology on the <a href="about_us.html">About page</a> or browse all current listings through the <a href="directory.html">Directory</a>.
-    </p>
-  </div>
-
-  <div class="card">
-    <h2>How to use this site</h2>
-    <ul>
-      <li>Use the search box above to look for specific businesses, sectors, or topics.</li>
-      <li>Visit sector overview pages such as fashion, infrastructure and industry, or finance to see grouped profiles.</li>
-      <li>Open individual company pages for detailed information, references, and flagged concerns.</li>
-      <li>Navigate to the <a href="directory.html">Directory</a> for a complete list of all pages currently available.</li>
-    </ul>
-  </div>
-
-  <div class="footer">
-    &copy; 2025 Sustainability Database Project ·
-    <a href="https://github.com/hab3x/Sustainability_Database">View source on GitHub</a>
-  </div>
-
-  <!-- Centralised Search Loader -->
-  <script src="search-config.js"></script>
-  <script>
-    const input = document.getElementById("search-input");
-    const results = document.getElementById("results");
-
-    // Use shared settings if available
-    const minChars = (typeof SEARCH_SETTINGS !== "undefined" && SEARCH_SETTINGS.minChars)
-      ? SEARCH_SETTINGS.minChars
-      : 2;
-
-    if (typeof SEARCH_SETTINGS !== "undefined" && SEARCH_SETTINGS.placeholder) {
-      input.placeholder = SEARCH_SETTINGS.placeholder;
-    }
-
-    async function loadPages() {
-      try {
-        const res = await fetch("search-pages.json");
-        if (!res.ok) {
-          throw new Error("No JSON found");
-        }
-        return await res.json();
-      } catch {
-        return (typeof SEARCH_PAGES !== "undefined") ? SEARCH_PAGES : [];
-      }
-    }
-
-    function renderResults(query, pages) {
-      const q = query.trim().toLowerCase();
-      results.innerHTML = "";
-
-      if (!q || q.length < minChars) {
-        return;
-      }
-
-      const filtered = pages.filter(page =>
-        page.title.toLowerCase().includes(q)
-      );
-
-      if (filtered.length === 0) {
-        const li = document.createElement("li");
-        li.textContent = "No results found.";
-        results.appendChild(li);
-        return;
-      }
-
-      filtered.forEach(page => {
-        const li = document.createElement("li");
-        const a = document.createElement("a");
-        a.href = page.file;
-        a.textContent = page.title;
-        li.appendChild(a);
-        results.appendChild(li);
-      });
-    }
-
-    loadPages().then(pages => {
-      input.addEventListener("input", () => {
-        renderResults(input.value, pages);
-      });
-    });
-  </script>
+  <main class="wrap">
+<section class="hero">
+  <p class="eyebrow">Australia and New Zealand</p>
+  <h1>Know what you're<br>really supporting.</h1>
+  <p class="lede">Plain-English sustainability profiles of every listed company in Australia and New Zealand. Facts, flags and sources, without the marketing.</p>
+  <div class="search" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search 1,900+ companies, codes or sectors" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
+</section>
+<div class="grid" style="text-align:center">
+  <div class="tile"><h3 style="font-size:40px;justify-content:center">1,949</h3><p class="tile-meta">listed companies covered</p></div>
+  <div class="tile"><h3 style="font-size:40px;justify-content:center">11</h3><p class="tile-meta">full researched profiles</p></div>
+  <div class="tile"><h3 style="font-size:40px;justify-content:center">27</h3><p class="tile-meta">industry groups</p></div>
+</div>
+<h2 class="section-title">Full profiles</h2>
+<p class="section-lede">Researched in depth, with strengths, concerns, climate targets and sources.</p>
+<div class="grid"><a class="tile" href="companies/agl-energy.html"><div class="tile-icon"><i class="fas fa-bolt"></i></div><h3>AGL Energy Limited</h3><p class="tile-meta">ASX: AGL · Utilities</p><p>One of Australia&#x27;s largest electricity and gas retailers and one of its biggest corporate emitters, because most of its power still comes from coal.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/als.html"><div class="tile-icon"><i class="fas fa-briefcase"></i></div><h3>ALS Limited</h3><p class="tile-meta">ASX: ALQ · Commercial &amp; Professional Services</p><p>A global testing laboratory group whose work underpins environmental regulation: it tests soil, water, air, food and minerals for governments and industry.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/amcor.html"><div class="tile-icon"><i class="fas fa-mountain"></i></div><h3>Amcor plc</h3><p class="tile-meta">ASX: AMC · Materials</p><p>One of the world&#x27;s largest packaging makers, supplying plastic films, pouches, bottles and closures to big food, drink and healthcare brands.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/ampol.html"><div class="tile-icon"><i class="fas fa-oil-well"></i></div><h3>Ampol Limited</h3><p class="tile-meta">ASX: ALD · Energy</p><p>Australia&#x27;s largest fuel company, refining, importing and selling petrol and diesel across Australia and New Zealand (through Z Energy).</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/anz-group-holdings.html"><div class="tile-icon"><i class="fas fa-building-columns"></i></div><h3>ANZ Group Holdings Limited</h3><p class="tile-meta">ASX: ANZ · NZX: ANZ · Banks</p><p>One of Australia&#x27;s four major banks, with large operations in New Zealand and across Asia and the Pacific.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/apa-group.html"><div class="tile-icon"><i class="fas fa-bolt"></i></div><h3>APA Group</h3><p class="tile-meta">ASX: APA · Utilities</p><p>Australia&#x27;s largest gas pipeline owner, moving gas from basins to power stations, industry and homes.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/argo-investments.html"><div class="tile-icon"><i class="fas fa-briefcase"></i></div><h3>Argo Investments Limited</h3><p class="tile-meta">ASX: ARG · Investment Companies &amp; Funds</p><p>A long-established listed investment company that holds a diversified portfolio of large Australian shares for dividend income.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/aristocrat-leisure.html"><div class="tile-icon"><i class="fas fa-dice"></i></div><h3>Aristocrat Leisure Limited</h3><p class="tile-meta">ASX: ALL · Consumer Services</p><p>One of the world&#x27;s biggest makers of poker machines, and a major publisher of social casino mobile games.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/australian-stitch.html"><div class="tile-icon"><i class="fas fa-shirt"></i></div><h3>Australian Stitch</h3><p class="tile-meta">Private · Consumer Durables &amp; Apparel</p><p>A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/espire-clothing.html"><div class="tile-icon"><i class="fas fa-shirt"></i></div><h3>Espire Clothing</h3><p class="tile-meta">Private · Consumer Durables &amp; Apparel</p><p>An Australian-made label stitching basics in regional Victoria, with strong circular and traceability messaging.</p><span class="tile-link">Read profile ›</span></a><a class="tile" href="companies/fayt-the-label.html"><div class="tile-icon"><i class="fas fa-shirt"></i></div><h3>FAYT The Label</h3><p class="tile-meta">Private · Consumer Durables &amp; Apparel</p><p>A fast-growing Newcastle womenswear brand known for inclusive sizing (6 to 26).</p><span class="tile-link">Read profile ›</span></a></div>
+<h2 class="section-title">Browse by sector</h2>
+<p class="section-lede">Every company, grouped by industry, with what matters most in each. <a href="sectors/index.html">All sectors ›</a></p>
+<div class="grid"><a class="tile" href="sectors/materials.html"><div class="tile-icon"><i class="fas fa-mountain"></i></div><h3>Materials</h3><p class="tile-meta">781 companies</p></a><a class="tile" href="sectors/investment-companies-and-funds.html"><div class="tile-icon"><i class="fas fa-briefcase"></i></div><h3>Investment Companies &amp; Funds</h3><p class="tile-meta">126 companies</p></a><a class="tile" href="sectors/energy.html"><div class="tile-icon"><i class="fas fa-oil-well"></i></div><h3>Energy</h3><p class="tile-meta">123 companies</p></a><a class="tile" href="sectors/software-and-services.html"><div class="tile-icon"><i class="fas fa-code"></i></div><h3>Software &amp; Services</h3><p class="tile-meta">106 companies</p></a><a class="tile" href="sectors/financial-services.html"><div class="tile-icon"><i class="fas fa-chart-line"></i></div><h3>Financial Services</h3><p class="tile-meta">95 companies</p></a><a class="tile" href="sectors/pharmaceuticals-biotechnology-and-life-sciences.html"><div class="tile-icon"><i class="fas fa-flask"></i></div><h3>Pharmaceuticals, Biotechnology &amp; Life Sciences</h3><p class="tile-meta">86 companies</p></a><a class="tile" href="sectors/health-care-equipment-and-services.html"><div class="tile-icon"><i class="fas fa-stethoscope"></i></div><h3>Health Care Equipment &amp; Services</h3><p class="tile-meta">84 companies</p></a><a class="tile" href="sectors/capital-goods.html"><div class="tile-icon"><i class="fas fa-gears"></i></div><h3>Capital Goods</h3><p class="tile-meta">81 companies</p></a></div>
+<section class="card" style="margin-top:56px">
+  <h2><i class="fas fa-route"></i> How to read a profile</h2>
+  <ul>
+    <li><strong>Full profile:</strong> researched in depth. Starts with a short summary, then strengths, concerns, involvement flags, climate targets, governance and sources.</li>
+    <li><strong>Basic listing:</strong> every other listed company. Shows the key facts and what to look for in its sector until it is researched.</li>
+    <li><strong>Flags:</strong> highlight involvement in areas such as fossil fuels, gambling or plastics, so you can see them at a glance.</li>
+  </ul>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
+      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+        · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

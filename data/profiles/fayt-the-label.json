@@ -1,0 +1,42 @@
+{
+  "slug": "fayt-the-label",
+  "name": "FAYT The Label",
+  "private": true,
+  "sector": "Consumer Durables & Apparel",
+  "old_urls": ["businesses/fashion/faytthelabel.html"],
+  "headquarters": "Maryville, Newcastle, NSW",
+  "founded": "About 2017",
+  "employees": "Not disclosed",
+  "website": "https://faytthelabel.com",
+  "last_reviewed": "10 September 2025",
+  "summary": "A fast-growing Newcastle womenswear brand known for inclusive sizing (6 to 26). It has practical waste initiatives, but garments are made overseas and its ethical claims are not backed by published audits or data.",
+  "does": "Sells tops, dresses, denim, activewear and basics online and in stores in Newcastle, Sydney, Brisbane and Melbourne. Clothes are made by family-owned factories in Bali and China.",
+  "flags": [],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": ["Biodegradable, compostable mailers for all orders and recycled promotional cards.", "No data on materials, carbon or water use."]
+  },
+  "strengths": [
+    "Donates excess stock and samples to Thread Together.",
+    "Samples and Seconds range sells imperfect items instead of discarding them.",
+    "Facebook buy, swap and sell group (about 32,500 members in September 2025) keeps clothes in use.",
+    "Stated zero tolerance for child labour, discrimination and unsafe conditions in partner factories."
+  ],
+  "concerns": [
+    "No sustainability report or performance data.",
+    "Factory claims (above-average wages, meals, two-hour lunch breaks) are not independently audited.",
+    "No certifications listed on core brand pages."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Founded by Brittney Saunders; private company."]
+  },
+  "people": ["Inclusive sizing and diverse body representation are core to the brand.", "No workforce diversity or pay equity data disclosed."],
+  "sdgs": [8, 12],
+  "references": [
+    {"author": "FAYT The Label", "year": "n.d.", "title": "Our ethics: Ethical production", "url": "https://faytthelabel.com/pages/ethical-production"},
+    {"author": "FAYT The Label", "year": "n.d.", "title": "FAYT x Thread Together", "url": "https://faytthelabel.com/pages/fayt-x-thread-together"},
+    {"author": "FAYT The Label", "year": "n.d.", "title": "Our story and stores", "url": "https://faytthelabel.com/pages/fayt"},
+    {"author": "Little Big Shop", "year": "2024, April 16", "title": "Brittney Saunders, FAYT The Label and its size inclusivity", "url": "https://littlebigshop.com.au/brittney-saunders-size-inclusivity/"}
+  ]
+}

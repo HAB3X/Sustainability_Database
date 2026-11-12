@@ -1,0 +1,37 @@
+{
+  "slug": "argo-investments",
+  "old_urls": ["businesses/finance/arg.html", "businesses/finance/ARG.HTML"],
+  "headquarters": "Adelaide, SA",
+  "founded": "1946",
+  "employees": "",
+  "website": "https://www.argoinvestments.com.au",
+  "last_reviewed": "November 2025",
+  "summary": "A long-established listed investment company that holds a diversified portfolio of large Australian shares for dividend income. Its own footprint is tiny; its real impact comes through the companies it owns, including miners, energy companies and banks, and it is not run as an ethical fund.",
+  "does": "Manages its own internally run portfolio of blue-chip Australian shares and pays the income to its shareholders as franked dividends. A related company, Argo Global Listed Infrastructure, invests in overseas infrastructure.",
+  "flags": [
+    {"label": "Fossil fuel holdings", "level": "medium", "note": "Portfolio includes energy and resources companies"}
+  ],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": ["No published climate target or portfolio emissions data recorded yet."]
+  },
+  "strengths": [
+    "Long-term, low-turnover investor that can influence companies through voting.",
+    "Internally managed, so no external management fees.",
+    "Considers management quality and governance when picking stocks."
+  ],
+  "concerns": [
+    "Not a responsible or ethical investment fund; no exclusions recorded.",
+    "Exposure to resources, energy and banking links it to climate and governance risks.",
+    "ESG and stewardship disclosure is more limited than specialist ESG funds."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Board oversees strategy and risk; internal investment team."]
+  },
+  "people": [],
+  "sdgs": [8],
+  "references": [
+    {"author": "Argo Investments Limited", "year": "n.d.", "title": "Company information and reports", "url": "https://www.argoinvestments.com.au"}
+  ]
+}

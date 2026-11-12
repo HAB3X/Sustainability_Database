@@ -1,395 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us – Sustainability Database</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #121715;
-      --card: #1a1f1d;
-      --text: #e0f0e0;
-      --muted: #93b293;
-      --accent: #4ade80;
-      --accent-dark: #166534;
-      --accent-light: #273c2f;
-      --border: #2c352f;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      margin: 0;
-      padding: 2rem 1rem;
-      max-width: 1000px;
-      margin-inline: auto;
-      line-height: 1.8;
-    }
-
-    /* Shared navigation */
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .nav-left {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-weight: 600;
-    }
-
-    .nav-left i {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1rem;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    h1, h2, h3 {
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-      color: var(--text);
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      border-bottom: 3px solid var(--accent);
-      padding-bottom: 0.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    h1 i {
-      color: var(--accent);
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      border-bottom: 1px solid var(--border);
-      margin-top: 2.5rem;
-      padding-bottom: 0.3rem;
-    }
-
-    h3 {
-      font-size: 1.2rem;
-      margin-top: 2rem;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    p {
-      margin-top: 1rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-top: 2rem;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-      transition: transform 0.2s ease, box-shadow 0.3s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
-    }
-
-    ul {
-      margin: 1rem 0 1.5rem 1.5rem;
-    }
-
-    ul li {
-      margin-bottom: 0.4rem;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .footer {
-      margin-top: 4rem;
-      text-align: centre;
-      font-size: 0.9rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      padding-top: 2rem;
-    }
-
-    /* Search */
-    #search-container {
-      margin-top: 1.5rem;
-    }
-
-    #search-input {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      font-size: 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background-color: #101412;
-      color: var(--text);
-      transition: border 0.3s;
-    }
-
-    #search-input:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-
-    #results {
-      list-style: none;
-      padding-left: 0;
-      margin-top: 1rem;
-    }
-
-    #results li {
-      margin-bottom: 0.5rem;
-    }
-
-    .tag {
-      display: inline-block;
-      background: var(--accent-light);
-      color: var(--accent);
-      border-radius: 20px;
-      font-size: 0.85rem;
-      padding: 0.3rem 0.8rem;
-      margin: 0.25rem 0.5rem 0.25rem 0;
-      text-decoration: none;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .tag:hover {
-      background: var(--accent);
-      color: #101412;
-    }
-
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 1.8rem;
-      }
-
-      h2 {
-        font-size: 1.3rem;
-      }
-
-      .card {
-        padding: 1rem;
-      }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Sustainability Database</title>
+  <meta name="description" content="Plain-English sustainability profiles of every listed company in Australia and New Zealand.">
+  <script>try{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(_){document.documentElement.setAttribute("data-theme","light")}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-
-  <header class="nav">
-    <div class="nav-left">
-      <i class="fas fa-leaf"></i>
-      <span>Sustainability Database</span>
+<body data-root="">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
+      <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="frameworks.html">Frameworks</a><a href="about_us.html" aria-current="page">About</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
+      </nav>
     </div>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about_us.html">About</a>
-      <a href="directory.html">Directory</a>
-    </nav>
   </header>
-
-  <h1><i class="fas fa-leaf"></i> About the Sustainability Database</h1>
-
-  <div id="search-container">
-    <input type="text" id="search-input" placeholder="Search businesses, sectors, or topics...">
-    <ul id="results"></ul>
-  </div>
-
-  <div class="card">
-    <p>
-      The <strong>Sustainability Database</strong> is a free, open source project that compiles factual profiles of businesses across Australia and New Zealand. It is designed for people who want to understand how companies operate, rather than relying on marketing language or unverified branding.
-    </p>
-    <p>
-      Each entry focuses on location, sector, key practices, risks, and governance, supported where possible by primary sources. The aim is not to promote or condemn individual businesses, but to provide enough structured information for users to make their own judgements.
-    </p>
-    <p>
-      The project is maintained using GitHub, with research notes, sources, and changes tracked in a transparent way. You can return to the <a href="index.html">home page</a> or browse all current listings via the <a href="directory.html">directory</a>.
-    </p>
-  </div>
-
-  <div class="card">
-    <h2>How sustainability is defined here</h2>
-    <p>
-      Sustainability is treated as the intersection of environmental impact, social responsibility, and long term economic resilience. The focus is on what a business actually does, not what it claims in marketing material.
-    </p>
-
-    <h3><i class="fas fa-recycle"></i> Environmental sustainability</h3>
-    <ul>
-      <li>Designing products and services to be durable, repairable, and less resource intensive.</li>
-      <li>Reducing waste through better design, reuse, recycling, and circular models.</li>
-      <li>Managing emissions, water use, and pollution in a measurable way.</li>
-      <li>Using materials and energy sources with lower long term environmental impact.</li>
-    </ul>
-
-    <h3><i class="fas fa-people-group"></i> Social responsibility</h3>
-    <ul>
-      <li>Providing safe, fairly paid, and non exploitative work throughout the supply chain.</li>
-      <li>Offering products and services that do not harm health, dignity, or basic rights.</li>
-      <li>Contributing positively to communities rather than extracting value without regard for consequences.</li>
-      <li>Being transparent about ownership, governance, and decision making structures.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>How businesses are grouped</h2>
-    <p>
-      For clarity, profiles are organised under a small number of umbrella sector pages. These summarise common issues and link through to individual companies.
-    </p>
-
-    <h3><i class="fas fa-shirt"></i> Fashion and consumer goods</h3>
-    <p>
-      Covers clothing, footwear, accessories, and related consumer products where supply chains, labour standards, and material choices are core issues.
-    </p>
-    <div>
-      <a class="tag" href="businesses/fashion/fashion.html">Fashion overview</a>
-      <a class="tag" href="businesses/fashion/Australianstitch.html">Australian Stitch</a>
-      <a class="tag" href="businesses/fashion/espireclothing.html">Espire Clothing</a>
-      <a class="tag" href="businesses/fashion/faytthelabel.html">FAYT The Label</a>
+  <main class="wrap">
+<div class="page-title" style="margin-top:36px"><div><h1>About</h1>
+<p class="page-subtitle">A free, open source database that shows how Australian and New Zealand companies affect people and the planet, based on evidence rather than branding.</p></div></div>
+<section class="card">
+  <h2><i class="fas fa-seedling"></i> What sustainability means here</h2>
+  <p>Sustainability is treated as the overlap of environmental impact, social responsibility and long-term economic resilience. Profiles focus on what a business actually does, not what it claims in marketing.</p>
+  <h3>Environment</h3>
+  <ul><li>Emissions, energy and credible climate targets.</li><li>Waste, circular design and durable products.</li><li>Water, pollution, land and biodiversity.</li></ul>
+  <h3>People</h3>
+  <ul><li>Safe, fairly paid work across the supply chain.</li><li>Products that do not harm health, dignity or rights.</li><li>Positive contribution to communities.</li></ul>
+  <h3>Governance</h3>
+  <ul><li>Transparency about ownership and decision making.</li><li>Independent oversight, fair pay and shareholder rights.</li></ul>
+</section>
+<section class="card">
+  <h2><i class="fas fa-list-check"></i> How profiles work</h2>
+  <p>Every profile uses the same layout, so companies can be compared directly.</p>
+  <ul>
+    <li><strong>In short:</strong> two or three sentences on what matters most.</li>
+    <li><strong>Key facts:</strong> listing, sector, headquarters, size, climate target and governance score.</li>
+    <li><strong>Strengths and concerns:</strong> the main positives and problems, side by side.</li>
+    <li><strong>Involvement flags:</strong> exposure to fossil fuels, gambling, plastics and other screened areas.</li>
+    <li><strong>Climate, people and governance:</strong> targets, ISS governance scores and workforce information.</li>
+    <li><strong>Sources:</strong> every profile is referenced in APA 7th style so claims can be checked.</li>
+  </ul>
+  <p>Where information has not been found, the profile says <em>Not yet recorded</em> rather than guessing.</p>
+</section>
+<section class="card">
+  <h2><i class="fas fa-database"></i> Where the company list comes from</h2>
+  <ul>
+    <li>The official ASX list of listed companies (as at 28 October 2026) and the NZX Main Board list (as at 12 November 2026).</li>
+    <li>Sectors use the GICS industry group published by the ASX. NZX-only companies were assigned a group based on their main business.</li>
+    <li>Companies listed on both exchanges have a single page showing both codes.</li>
+    <li>171 securities that are not operating companies (ETFs, bond and note issuers, securitisation trusts and government borrowers) are left out.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2><i class="fas fa-code-branch"></i> Contributing</h2>
+  <p>The database is maintained on <a href="https://github.com/HAB3X/Sustainability_Database">GitHub</a> and published with GitHub Pages. Profiles are plain data files, so corrections and new research can be added and tracked in the open. Nothing here is financial advice.</p>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
+      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+        · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
-
-    <h3><i class="fas fa-industry"></i> Infrastructure and industry</h3>
-    <p>
-      Includes large scale utilities, energy providers, and industrial firms where infrastructure, emissions, and long term environmental impacts are central.
-    </p>
-    <div>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/Infrastructure_&_Industry.html">Infrastructure & Industry overview</a>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/AGL.html">AGL Energy Limited</a>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/ALS.html">ALS Limited</a>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/AMC.html">Amcor plc</a>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/ALD.html">Ampol Limited</a>
-      <a class="tag" href="businesses/Infrastructure_&_Industry/APA.HTML">APA Group</a>
-    </div>
-
-    <h3><i class="fas fa-scale-balanced"></i> Finance and capital</h3>
-    <p>
-      Covers banks, asset managers, and financial institutions that allocate capital and shape which activities are funded or starved of resources.
-    </p>
-    <div>
-      <a class="tag" href="businesses/finance/Finance.html">Finance overview</a>
-      <a class="tag" href="businesses/finance/ANZ.html">ANZ Group Holdings Limited</a>
-      <a class="tag" href="businesses/finance/ARG.HTML">Argo Investments Limited</a>
-    </div>
-
-    <h3><i class="fas fa-dice"></i> Gambling and gaming</h3>
-    <p>
-      Includes companies whose core business model depends on gambling revenue or gambling-like mechanics, where social harm and regulatory risk are key concerns.
-    </p>
-    <div>
-      <a class="tag" href="businesses/Gambling_&_Gaming/ALL.HTML">Aristocrat Leisure Limited</a>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>How to navigate the database</h2>
-    <ul>
-      <li>Use the search box at the top of this page to find specific businesses or sectors.</li>
-      <li>Open umbrella sector pages (fashion, infrastructure and industry, finance, gambling and gaming) for context and links.</li>
-      <li>Visit the <a href="directory.html">directory</a> for a plain list of every page currently published.</li>
-      <li>Return to the <a href="index.html">home page</a> for a quick overview and entry point.</li>
-    </ul>
-  </div>
-
-  <div class="footer">
-    &copy; 2025 Sustainability Database Project
-  </div>
-
-  <!-- Centralised Search Loader -->
-  <script src="search-config.js"></script>
-  <script>
-    const input = document.getElementById("search-input");
-    const results = document.getElementById("results");
-
-    const minChars = (typeof SEARCH_SETTINGS !== "undefined" && SEARCH_SETTINGS.minChars)
-      ? SEARCH_SETTINGS.minChars
-      : 2;
-
-    if (typeof SEARCH_SETTINGS !== "undefined" && SEARCH_SETTINGS.placeholder) {
-      input.placeholder = SEARCH_SETTINGS.placeholder;
-    }
-
-    async function loadPages() {
-      try {
-        const res = await fetch("search-pages.json");
-        if (!res.ok) {
-          throw new Error("No JSON found");
-        }
-        return await res.json();
-      } catch {
-        return (typeof SEARCH_PAGES !== "undefined") ? SEARCH_PAGES : [];
-      }
-    }
-
-    function renderResults(query, pages) {
-      const q = query.trim().toLowerCase();
-      results.innerHTML = "";
-
-      if (!q || q.length < minChars) {
-        return;
-      }
-
-      const filtered = pages.filter(page =>
-        page.title.toLowerCase().includes(q)
-      );
-
-      if (filtered.length === 0) {
-        const li = document.createElement("li");
-        li.textContent = "No results found.";
-        results.appendChild(li);
-        return;
-      }
-
-      filtered.forEach(page => {
-        const li = document.createElement("li");
-        const a = document.createElement("a");
-        a.href = page.file;
-        a.textContent = page.title;
-        li.appendChild(a);
-        results.appendChild(li);
-      });
-    }
-
-    loadPages().then(pages => {
-      input.addEventListener("input", () => {
-        renderResults(input.value, pages);
-      });
-    });
-  </script>
+  </footer>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

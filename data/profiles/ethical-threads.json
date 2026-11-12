@@ -1,0 +1,33 @@
+{
+  "slug": "ethical-threads",
+  "name": "Ethical Threads (example)",
+  "private": true,
+  "example": true,
+  "sector": "Consumer Durables & Apparel",
+  "old_urls": ["businesses/Example/ethical-threads.html"],
+  "headquarters": "Brisbane, QLD",
+  "founded": "2014",
+  "employees": "87",
+  "website": "",
+  "last_reviewed": "12 July 2025",
+  "summary": "A fictional business used to show what a complete profile looks like. It is not a real company.",
+  "does": "Makes clothing from organic and recycled fibres and sells through retail and wholesale in Australia and New Zealand.",
+  "flags": [],
+  "climate": {
+    "target": "Example: net zero operations by 2030",
+    "points": ["Example: publishes an annual third-party impact report."]
+  },
+  "strengths": [
+    "Certified B Corp and Fairtrade.",
+    "Uses recycled and organic materials.",
+    "Pays living wages across its supply chain."
+  ],
+  "concerns": ["None reported at last review."],
+  "governance": {
+    "iss": {"overall": 2, "date": "example"},
+    "points": []
+  },
+  "people": ["57% women in executive leadership.", "40% of board members are not men.", "Indigenous representation not reported."],
+  "sdgs": [8, 12, 13],
+  "references": []
+}

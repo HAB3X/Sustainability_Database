@@ -1,0 +1,42 @@
+{
+  "slug": "espire-clothing",
+  "name": "Espire Clothing",
+  "private": true,
+  "sector": "Consumer Durables & Apparel",
+  "old_urls": ["businesses/fashion/espireclothing.html"],
+  "headquarters": "Bright, VIC (also Mansfield and Melbourne)",
+  "founded": "2016",
+  "employees": "Not disclosed",
+  "website": "https://espireclothing.com.au",
+  "last_reviewed": "6 September 2025",
+  "summary": "An Australian-made label stitching basics in regional Victoria, with strong circular and traceability messaging. The story is good, but it is told through product descriptions rather than data, targets or audits.",
+  "does": "Makes shirts, linen pieces, hoodies and trackwear, woven and dyed in Melbourne and sewn in Bright and Mansfield. Its zero-waste line, The Bad Batch, uses off-cuts and misprints.",
+  "flags": [],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": ["Product pages explain fibre choice, water use and transport distances, but no totals are published."]
+  },
+  "strengths": [
+    "On-shore manufacturing in regional Victoria.",
+    "Names fibre sources (Good Earth Cotton, Bendigo wool, Belgian linen).",
+    "Zero-waste Bad Batch line uses off-cuts.",
+    "Acknowledges Traditional Custodians and commits to local communities."
+  ],
+  "concerns": [
+    "No sustainability report, targets or key performance data.",
+    "Traceability claims are self-reported, with no audits or certifications.",
+    "Circularity claims lack outcomes such as take-back or recycling volumes."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Small private brand; no formal ESG report or third-party rating."]
+  },
+  "people": ["No diversity or gender balance data disclosed."],
+  "sdgs": [8, 12],
+  "references": [
+    {"author": "Espire Clothing", "year": "n.d.", "title": "Australian made: Our story", "url": "https://espireclothing.com.au/australian-made/"},
+    {"author": "Espire Clothing", "year": "n.d.", "title": "Sustainability", "url": "https://espireclothing.com.au/sustainability/"},
+    {"author": "Espire Clothing", "year": "n.d.", "title": "The Bad Batch", "url": "https://espireclothing.com.au/the-bad-batch/"},
+    {"author": "Australian Made Campaign", "year": "n.d.", "title": "Espire Clothing profile", "url": "https://australianmade.com.au/licensees/espire-clothing"}
+  ]
+}

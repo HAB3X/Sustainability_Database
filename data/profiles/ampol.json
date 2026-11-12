@@ -1,0 +1,42 @@
+{
+  "slug": "ampol",
+  "old_urls": ["businesses/Infrastructure_&_Industry/ald.html", "businesses/Infrastructure_&_Industry/ALD.html"],
+  "headquarters": "Alexandria, Sydney, NSW",
+  "founded": "1936",
+  "employees": "About 8,300 to 9,000",
+  "website": "https://www.ampol.com.au",
+  "last_reviewed": "November 2025",
+  "summary": "Australia's largest fuel company, refining, importing and selling petrol and diesel across Australia and New Zealand (through Z Energy). Its business depends on fossil fuels, and its 2040 net zero target covers only its own operations, not the far larger emissions from the fuel it sells.",
+  "does": "Runs the Lytton refinery in Brisbane, a national network of terminals, pipelines and depots, and over 1,800 service stations in Australia and 260 in New Zealand. It is building an EV charging network (AmpCharge) and exploring renewable diesel, sustainable aviation fuel and hydrogen.",
+  "flags": [
+    {"label": "Oil and gas", "level": "high", "note": "Fuel refining, import, distribution and retail"}
+  ],
+  "climate": {
+    "target": "Net zero operational (scope 1 and 2) emissions by 2040",
+    "points": [
+      "Target excludes scope 3, the emissions from customers burning its fuel, which make up most of its footprint.",
+      "Growing AmpCharge EV charging network and fleet electrification services.",
+      "Exploring renewable diesel, sustainable aviation fuel and hydrogen."
+    ]
+  },
+  "strengths": [
+    "Early investment in EV charging and alternative fuels.",
+    "Publishes climate reports and modern slavery statements.",
+    "Supports national fuel security and emergency services."
+  ],
+  "concerns": [
+    "Core business is selling fossil fuels, with high exposure to long-term demand decline.",
+    "No target covering scope 3 emissions from fuel sold.",
+    "Refining carries safety and pollution risks.",
+    "Sources for this profile still need to be added."
+  ],
+  "governance": {
+    "iss": {"overall": 2, "date": "2025"},
+    "points": ["Formerly Caltex Australia; renamed Ampol in 2020 after the Chevron licence ended."]
+  },
+  "people": ["Large workforce across refining, distribution and retail, with a strong focus on safety."],
+  "sdgs": [7, 9, 13],
+  "references": [
+    {"author": "Ampol Limited", "year": "n.d.", "title": "Ampol", "url": "https://www.ampol.com.au"}
+  ]
+}

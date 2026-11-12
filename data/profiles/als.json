@@ -1,0 +1,41 @@
+{
+  "slug": "als",
+  "old_urls": ["businesses/Infrastructure_&_Industry/als.html", "businesses/Infrastructure_&_Industry/ALS.html"],
+  "headquarters": "Brisbane, QLD",
+  "founded": "1863",
+  "employees": "About 19,000 (2023)",
+  "website": "https://www.alsglobal.com",
+  "last_reviewed": "November 2025",
+  "summary": "A global testing laboratory group whose work underpins environmental regulation: it tests soil, water, air, food and minerals for governments and industry. Its own footprint is modest, but it discloses little about its own emissions and relies on trust in its data.",
+  "does": "Runs more than 350 laboratories in about 70 countries across four divisions: Minerals (mining assays), Life Sciences (environmental, food and pharmaceutical testing), Energy (oil, gas and coal testing) and Industrial (asset inspection).",
+  "flags": [],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": [
+      "Reports energy and environmental metrics in annual disclosures.",
+      "Tests for emerging contaminants such as PFAS and microplastics, supporting environmental protection."
+    ]
+  },
+  "strengths": [
+    "Provides independent testing that regulators and the public rely on.",
+    "Many labs accredited to ISO and NATA standards.",
+    "Strict chain-of-custody and data integrity processes."
+  ],
+  "concerns": [
+    "Little detail on its own carbon footprint or reduction plans.",
+    "Labs use hazardous chemicals and generate waste that must be managed safely.",
+    "Rapid growth through acquisitions makes consistent safety and quality harder.",
+    "Any data integrity failure would undermine trust in environmental monitoring."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Publishes modern slavery statements and ESG information."]
+  },
+  "people": ["Large technical workforce in hazardous lab settings; invests in training and safety."],
+  "sdgs": [3, 6, 9, 12, 13],
+  "references": [
+    {"author": "ALS Limited", "year": "2024", "title": "Annual report", "url": "https://www.alsglobal.com"},
+    {"author": "ALS Limited", "year": "2024", "title": "Sustainability and ESG information", "url": "https://www.alsglobal.com"},
+    {"author": "Commonwealth of Australia", "year": "2024", "title": "Modern slavery statements register: ALS Limited", "url": "https://modernslaveryregister.gov.au"}
+  ]
+}

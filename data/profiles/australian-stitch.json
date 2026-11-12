@@ -1,0 +1,42 @@
+{
+  "slug": "australian-stitch",
+  "name": "Australian Stitch",
+  "private": true,
+  "sector": "Consumer Durables & Apparel",
+  "old_urls": ["businesses/fashion/australianstitch.html"],
+  "headquarters": "Fitzroy and Thornbury, Melbourne, VIC",
+  "founded": "2018",
+  "employees": "Small local team",
+  "website": "https://www.australianstitch.com.au",
+  "last_reviewed": "6 September 2025",
+  "summary": "A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches. Its ethical claims are credible because production is local, but there is no sustainability report or external certification to back them up.",
+  "does": "Makes clothing basics in its Thornbury factory and sells them online and from its Fitzroy shop. Fabrics include premium cotton and bamboo, with local dye houses and fabric suppliers.",
+  "flags": [],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": ["Short local supply chains reduce transport impacts; no formal impact assessment published."]
+  },
+  "strengths": [
+    "All garments made in Australia under Australian labour law.",
+    "Small-batch, durable basics instead of fast fashion.",
+    "Uses local dye houses and fabric suppliers.",
+    "No fur or exotic animal materials reported."
+  ],
+  "concerns": [
+    "No sustainability or impact report (understandable for a small business).",
+    "No third-party certification or audit behind its ethical claims.",
+    "A separate site, Ausstitch, lists the same address; the link is unconfirmed."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Private company (Australian Stitch Pty Ltd, ACN 627 310 356), registered 4 July 2018."]
+  },
+  "people": ["Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.", "Gender balance not publicly reported."],
+  "sdgs": [8, 9, 12],
+  "references": [
+    {"author": "Australian Stitch", "year": "n.d.", "title": "Collections", "url": "https://australianstitch.com.au/collections"},
+    {"author": "Australian Stitch", "year": "n.d.", "title": "Contact", "url": "https://australianstitch.com.au/pages/contact"},
+    {"author": "Australian Stitch", "year": "2019", "title": "Welcome to Australian Stitch", "url": "https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch"},
+    {"author": "Australia Company Directory", "year": "2018", "title": "Australian Stitch Pty Ltd", "url": "https://australia-corp.com/co/australian-stitch-pty-ltd"}
+  ]
+}

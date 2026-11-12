@@ -1,0 +1,42 @@
+{
+  "slug": "anz-group-holdings",
+  "old_urls": ["businesses/finance/anz.html", "businesses/finance/ANZ.html"],
+  "headquarters": "Docklands, Melbourne, VIC",
+  "founded": "1835",
+  "employees": "About 42,700",
+  "website": "https://www.anz.com.au",
+  "last_reviewed": "November 2025",
+  "summary": "One of Australia's four major banks, with large operations in New Zealand and across Asia and the Pacific. Its biggest sustainability impact is what it lends to, including fossil fuels and other high-emitting sectors, and its record on conduct and customer remediation.",
+  "does": "Provides personal banking, home loans, business and agribusiness lending, and institutional banking (trade finance, markets, project finance) in Australia, New Zealand and around 30 other markets.",
+  "flags": [
+    {"label": "Fossil fuel financing", "level": "medium", "note": "Lending to carbon-intensive sectors (financed emissions)"}
+  ],
+  "climate": {
+    "target": "Aligning parts of its lending with net zero pathways over time",
+    "points": [
+      "Publishes climate-related disclosures and scenario analysis for its lending.",
+      "Engages customers in high-emitting sectors on transition plans."
+    ]
+  },
+  "strengths": [
+    "Strong governance scores for board and shareholder rights.",
+    "Hardship support, low-fee accounts and financial literacy programmes.",
+    "Regular sustainability and climate reporting."
+  ],
+  "concerns": [
+    "Financed emissions in fossil fuels and other high-emitting sectors.",
+    "Weak ISS scores on audit (10) and pay (7).",
+    "Legacy misconduct, including fees for no service, with ongoing remediation since the Royal Commission.",
+    "Cyber and data breach risk from heavy reliance on digital channels."
+  ],
+  "governance": {
+    "iss": {"overall": 6, "audit": 10, "board": 1, "shareholder_rights": 1, "compensation": 7, "date": "1 November 2025"},
+    "points": ["Regulated by APRA and ASIC, plus regulators in each overseas market."]
+  },
+  "people": ["Frameworks for vulnerable customers and financial abuse."],
+  "sdgs": [8, 9, 10, 12, 13],
+  "references": [
+    {"author": "ANZ Group Holdings Limited", "year": "n.d.", "title": "Annual reports and sustainability disclosures", "url": "https://www.anz.com.au"},
+    {"author": "ISS Governance", "year": "2025", "title": "ANZ Group Holdings Limited governance quality score", "url": ""}
+  ]
+}

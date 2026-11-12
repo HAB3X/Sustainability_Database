@@ -1,0 +1,48 @@
+{
+  "slug": "agl-energy",
+  "old_urls": ["businesses/Infrastructure_&_Industry/agl.html", "businesses/Infrastructure_&_Industry/AGL.html"],
+  "headquarters": "Sydney, NSW",
+  "founded": "1837",
+  "employees": "",
+  "website": "https://www.agl.com.au",
+  "last_reviewed": "November 2025",
+  "summary": "One of Australia's largest electricity and gas retailers and one of its biggest corporate emitters, because most of its power still comes from coal. It has set closure dates for its last two coal plants and plans heavy investment in renewables and batteries, but investors remain split on whether the plan moves fast enough.",
+  "does": "Sells electricity, gas, internet and mobile services to homes and businesses, and runs a generation fleet of coal and gas power stations, hydro, wind and solar contracts, and grid-scale batteries.",
+  "flags": [
+    {"label": "Thermal coal", "level": "high", "note": "Bayswater (NSW) and Loy Yang A (VIC) coal power stations"},
+    {"label": "Fossil gas", "level": "high", "note": "Gas generation, storage and retail"}
+  ],
+  "climate": {
+    "target": "Net zero scope 1 and 2 once coal exits; at least 52% cut by 2034-35 (vs 2018-19)",
+    "points": [
+      "Liddell coal plant closed April 2023. Bayswater to close 2030 to 2033, Loy Yang A by end of 2034-35.",
+      "Plans up to A$20 billion of investment for up to 12 GW of new renewables and storage by 2035.",
+      "Sells a Climate Active certified carbon neutral gas product, which relies on offsets."
+    ]
+  },
+  "strengths": [
+    "Firm closure dates for all coal plants, tied to emissions targets.",
+    "Large pipeline of renewable and battery projects.",
+    "Hardship and payment support for customers in financial difficulty."
+  ],
+  "concerns": [
+    "Still one of Australia's largest corporate emitters, almost all from coal.",
+    "A significant minority of shareholders voted against its 2025 climate plan, signalling doubts about pace and 1.5°C alignment.",
+    "Emissions cuts depend on closures happening on time and new projects being delivered.",
+    "Offset-based carbon neutral products risk overstating real emissions reduction.",
+    "Job losses in regional communities as coal plants close."
+  ],
+  "governance": {
+    "iss": {"overall": 2, "audit": 6, "board": 3, "shareholder_rights": 7, "compensation": 1, "date": "1 November 2025"},
+    "points": ["Publishes climate disclosures aligned with TCFD recommendations."]
+  },
+  "people": [],
+  "sdgs": [7, 8, 9, 12, 13],
+  "references": [
+    {"author": "AGL Energy Limited", "year": "2024", "title": "Annual report 2024", "url": "https://www.agl.com.au"},
+    {"author": "AGL Energy Limited", "year": "2025", "title": "Climate transition action plan", "url": "https://www.agl.com.au"},
+    {"author": "AGL Energy Limited", "year": "2023", "title": "TCFD report", "url": "https://www.agl.com.au"},
+    {"author": "Climate Active", "year": "2024", "title": "Public disclosure statement: AGL carbon neutral gas", "url": "https://www.climateactive.org.au"},
+    {"author": "Clean Energy Regulator", "year": "2024", "title": "Corporate emissions reduction transparency report: AGL Energy Limited", "url": "https://www.cleanenergyregulator.gov.au"}
+  ]
+}

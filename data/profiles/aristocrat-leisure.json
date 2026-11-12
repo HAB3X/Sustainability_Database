@@ -1,0 +1,39 @@
+{
+  "slug": "aristocrat-leisure",
+  "old_urls": ["businesses/Gambling_&_Gaming/all.html", "businesses/Gambling_&_Gaming/ALL.HTML"],
+  "headquarters": "North Ryde, Sydney, NSW",
+  "founded": "1950",
+  "employees": "More than 7,400",
+  "website": "https://www.aristocrat.com",
+  "last_reviewed": "November 2025",
+  "summary": "One of the world's biggest makers of poker machines, and a major publisher of social casino mobile games. Its environmental footprint is modest; the key issue is social harm, because its products are closely linked to gambling addiction and financial loss.",
+  "does": "Designs and builds electronic gaming machines and casino systems (Aristocrat Gaming), publishes free-to-play social casino apps that earn money from in-app purchases (Product Madness), and supplies regulated real-money online gambling (Aristocrat Interactive).",
+  "flags": [
+    {"label": "Gambling", "level": "high", "note": "Poker machines, social casino games and online gambling"}
+  ],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": ["Emissions come from manufacturing, offices and data hosting; moderate compared with heavy industry."]
+  },
+  "strengths": [
+    "Operates under licensing and AML regimes in many jurisdictions.",
+    "Environmental impact is relatively low."
+  ],
+  "concerns": [
+    "Poker machines are strongly linked to problem gambling, especially for vulnerable people.",
+    "Social casino games use virtual currency and variable rewards that encourage heavy spending without being regulated as gambling.",
+    "Online gambling allows 24/7 access, raising harm risk.",
+    "Very weak ISS score on shareholder rights (10).",
+    "Executive pay tied to growth in gaming revenue."
+  ],
+  "governance": {
+    "iss": {"overall": 5, "audit": 6, "board": 5, "shareholder_rights": 10, "compensation": 3, "date": "1 November 2025"},
+    "points": ["Faces growing regulation of gambling advertising, machines and game mechanics."]
+  },
+  "people": [],
+  "sdgs": [3, 8],
+  "references": [
+    {"author": "Aristocrat Leisure Limited", "year": "n.d.", "title": "Corporate information and global operations", "url": "https://www.aristocrat.com"},
+    {"author": "ISS Governance", "year": "2025", "title": "Aristocrat Leisure Limited governance quality score", "url": ""}
+  ]
+}

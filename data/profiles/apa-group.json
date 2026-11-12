@@ -1,0 +1,43 @@
+{
+  "slug": "apa-group",
+  "old_urls": ["businesses/Infrastructure_&_Industry/apa.html", "businesses/Infrastructure_&_Industry/APA.HTML"],
+  "headquarters": "Sydney, NSW",
+  "founded": "",
+  "employees": "",
+  "website": "https://www.apa.com.au",
+  "last_reviewed": "November 2025",
+  "summary": "Australia's largest gas pipeline owner, moving gas from basins to power stations, industry and homes. It is investing in solar, wind, batteries and electricity transmission, but its core assets are long-lived gas infrastructure exposed to the energy transition.",
+  "does": "Owns and operates about 15,000 km of gas transmission pipelines, 29,500 km of gas mains serving 1.5 million connections, around 800 km of high-voltage electricity transmission (including 290 km of subsea cable), gas power stations, and solar, wind and battery assets.",
+  "flags": [
+    {"label": "Fossil gas", "level": "high", "note": "Gas transmission, distribution, storage and gas-fired power"}
+  ],
+  "climate": {
+    "target": "Not yet recorded",
+    "points": [
+      "Growing portfolio of solar, wind and battery projects.",
+      "Electricity transmission assets support renewable integration."
+    ]
+  },
+  "strengths": [
+    "Strong governance scores on audit, shareholder rights and pay.",
+    "Investing in renewables, storage and electricity transmission.",
+    "Focus on safety and engagement with landholders and communities."
+  ],
+  "concerns": [
+    "Business model depends on gas, which faces long-term decline under climate policy.",
+    "Risk that pipelines become stranded assets.",
+    "Scrutiny over balancing gas expansion with climate commitments.",
+    "Climate targets not yet recorded in this profile."
+  ],
+  "governance": {
+    "iss": {"overall": 2, "audit": 1, "board": 4, "shareholder_rights": 1, "compensation": 1, "date": "1 November 2025"},
+    "points": ["Board oversees safety, regulatory compliance and transition strategy."]
+  },
+  "people": [],
+  "sdgs": [7, 9, 13],
+  "references": [
+    {"author": "APA Group", "year": "n.d.", "title": "Company information", "url": "https://www.apa.com.au"},
+    {"author": "APA Group", "year": "n.d.", "title": "Our assets and infrastructure", "url": "https://www.apa.com.au"},
+    {"author": "ISS Governance", "year": "2025", "title": "APA Group governance quality score", "url": ""}
+  ]
+}

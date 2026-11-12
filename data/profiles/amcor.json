@@ -1,0 +1,44 @@
+{
+  "slug": "amcor",
+  "old_urls": ["businesses/Infrastructure_&_Industry/amc.html", "businesses/Infrastructure_&_Industry/AMC.html"],
+  "headquarters": "Zurich, Switzerland (Australian-founded; listed on ASX and NYSE)",
+  "founded": "Australia",
+  "employees": "About 77,000",
+  "website": "https://www.amcor.com",
+  "last_reviewed": "November 2025",
+  "summary": "One of the world's largest packaging makers, supplying plastic films, pouches, bottles and closures to big food, drink and healthcare brands. It is central to the plastic waste problem; its pledge that all packaging would be recyclable or reusable by 2025 depends on recycling systems that often do not exist.",
+  "does": "Makes flexible packaging (films, pouches, sachets), rigid PET containers, cartons and closures at more than 225 sites in over 40 countries.",
+  "flags": [
+    {"label": "Plastics", "level": "high", "note": "Most products are plastic packaging, much of it hard to recycle"}
+  ],
+  "climate": {
+    "target": "Net zero greenhouse gas emissions by 2050",
+    "points": [
+      "Targets to cut operational emissions intensity and buy more renewable electricity.",
+      "Lightweighting reduces plastic use and transport emissions.",
+      "Scope 3 disclosure is less detailed than its scale warrants."
+    ]
+  },
+  "strengths": [
+    "Pledged all packaging recyclable or reusable by 2025.",
+    "Research into recyclable mono-material flexible packaging.",
+    "Partner in Ellen MacArthur Foundation plastics initiatives."
+  ],
+  "concerns": [
+    "Heavy reliance on plastics, including flexible formats that are rarely recycled in practice.",
+    "\"Recyclable\" in design often does not mean recycled, because collection systems are uneven.",
+    "Progress on the 2025 pledge varies by region and product.",
+    "Medical packaging is especially hard to recycle."
+  ],
+  "governance": {
+    "iss": null,
+    "points": ["Board oversees sustainability and climate risk.", "Publishes modern slavery statements and supplier labour standards."]
+  },
+  "people": ["Policies on health and safety, human rights, diversity and inclusion."],
+  "sdgs": [3, 9, 12, 13],
+  "references": [
+    {"author": "Amcor", "year": "2024", "title": "Annual report", "url": "https://www.amcor.com"},
+    {"author": "Amcor", "year": "2024", "title": "Sustainability", "url": "https://www.amcor.com/sustainability"},
+    {"author": "Ellen MacArthur Foundation", "year": "2024", "title": "New plastics economy: Partners and participants", "url": "https://www.ellenmacarthurfoundation.org"}
+  ]
+}
