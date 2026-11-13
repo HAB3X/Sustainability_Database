@@ -633,3 +633,5 @@ a.cite { font-size: 11px; margin-left: 1px; color: var(--link); }
 .check { font-size: 15px; display: flex; gap: 0.4rem; align-items: center; }
 a.badge:hover { text-decoration: none; opacity: 0.85; }
 .tile-icon .grade { margin-bottom: 2px; }
+.score .grade { color: #fff; font-size: 13px; }
+.score .grade.large { font-size: 30px; }

@@ -5,7 +5,7 @@
   "employees": "",
   "website": "https://www.woodside.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "Australia's largest oil and gas producer, focused on liquefied natural gas (LNG) exports. It is expanding production through the Scarborough gas project and a North West Shelf extension to 2070, and in 2024 a record 58% of shareholders voted against its climate plan.", "s": [1, 2, 3]},
+  "summary": {"t": "Australia's largest oil and gas producer, focused on liquefied natural gas (LNG) exports. It is expanding production through the Scarborough gas project and a North West Shelf extension to 2070, and in 2024 58% of shareholder votes went voted against its climate plan.", "s": [1, 2, 3]},
   "does": {"t": "Produces and exports LNG and oil from Western Australia (North West Shelf, Pluto and the Scarborough project), Bass Strait, the Gulf of Mexico and Senegal (Sangomar).", "s": [2]},
   "flags": [
     {"label": "Oil and gas", "level": "high", "note": "Major LNG and oil producer expanding output through Scarborough and the North West Shelf extension", "s": [2, 3]},
@@ -13,7 +13,7 @@
   ],
   "rating": {
     "climate": "E", "environment": "D", "social": "C", "governance": "D",
-    "why": {"t": "Expanding fossil fuel production for decades, with targets covering only its own operations, and the largest shareholder rejection of a climate plan on record.", "s": [1, 3, 5]}
+    "why": {"t": "Expanding fossil fuel production for decades, with targets covering only its own operations, and one of the largest shareholder rejections of a climate plan in Australia.", "s": [1, 3, 5]}
   },
   "climate": {
     "target": {"t": "Cut net scope 1 and 2 emissions 15% by 2025 and 30% by 2030; no target to reduce emissions from the gas and oil it sells", "s": [5]},
