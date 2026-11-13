@@ -10,7 +10,7 @@ on:
         description: "What to run"
         type: choice
         default: full
-        options: [full, nzx-test, links-only]
+        options: [full, nzx-test, links-only, emissions]
 
 permissions:
   contents: write
@@ -45,8 +45,13 @@ jobs:
           python3 tools/fetch_nzx.py
           python3 tools/fetch_nzx.py --list
 
+      - name: Download government emissions data (NGER)
+        if: inputs.task == 'full' || inputs.task == '' || inputs.task == 'emissions'
+        continue-on-error: true
+        run: python3 tools/fetch_nger.py
+
       - name: Check source links
-        if: inputs.task != 'nzx-test'
+        if: inputs.task != 'nzx-test' && inputs.task != 'emissions'
         continue-on-error: true
         run: python3 tools/check_links.py
 
@@ -65,6 +70,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Monthly refresh of company lists, details and link checks"
+            git commit -m "Monthly refresh of company lists, details, emissions and link checks"
             git push
           fi

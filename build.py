@@ -207,6 +207,13 @@ for c in companies:
     idx = d.get("indices") or []
     c["index"] = next((n for n in INDEX_NAMES if any(i == n or i.startswith(n + " ") for i in idx)), "")
 
+try:
+    NGER = json.load(open(os.path.join(DATA, "listings", "nger.json"), encoding="utf-8"))
+except (OSError, ValueError):
+    NGER = {"companies": {}}
+for c in companies:
+    c["nger"] = NGER["companies"].get(c["slug"])
+
 companies.sort(key=lambda c: c["name"].upper())
 for c in companies:
     if c["sector"] not in SECTOR:
@@ -352,7 +359,7 @@ def listing_text(c):
 # ---------------------------------------------------------------- layout
 
 NAV = [("index.html", "Home"), ("directory.html", "Directory"), ("sectors/index.html", "Sectors"),
-       ("screener.html", "Screener"), ("screens.html", "Flags"), ("compare.html", "Compare"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
+       ("screener.html", "Screener"), ("screens.html", "Flags"), ("emissions.html", "Emissions"), ("compare.html", "Compare"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
 
 
 def search_box(compact=False):
@@ -500,7 +507,59 @@ def exchange_refs(c):
         ex = c["other"].split(":")[0]
         refs.append({"author": {"PNGX": "PNGX Markets", "SPX": "South Pacific Stock Exchange"}.get(ex, ex), "year": "2026",
                      "title": f"{c['name']} listing", "url": c["exchange_url"]})
+    if c.get("nger") and NGER.get("page"):
+        refs.append(nger_ref())
     return refs
+
+
+def nger_ref():
+    return {"author": "Clean Energy Regulator", "year": NGER.get("published", "n.d.")[-4:],
+            "title": f"Greenhouse and energy information by registered corporation {NGER.get('year', '')}",
+            "url": NGER.get("page")}
+
+
+def tonnes(n):
+    if n is None:
+        return "Not reported"
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.1f} million t"
+    return f"{n:,} t"
+
+
+def emissions_card(c, root, ref_n):
+    g = c.get("nger")
+    if not g:
+        return ""
+    total = (g["scope1"] or 0) + (g["scope2"] or 0)
+    share = (g["scope1"] or 0) / NGER["total_scope1"] * 100 if NGER.get("total_scope1") else 0
+    share_txt = f"{share:.1f}%" if share >= 0.1 else "less than 0.1%"
+    facts = [("Direct emissions (scope 1)", tonnes(g["scope1"]), False),
+             ("Electricity emissions (scope 2)", tonnes(g["scope2"]), False),
+             ("Energy used", f"{g['energy_gj']:,} GJ" if g.get("energy_gj") is not None else "", False),
+             ("Rank", f"{g['rank']} of {NGER['reporters']} reporting groups (largest first)", False),
+             ("Share of all reported direct emissions", share_txt, False),
+             ("Reported as", g["name"], False)]
+    return f"""<section class="card" id="emissions">
+  <h2>Reported emissions in Australia</h2>
+  <p>What this group reported to the Australian Government for {e(NGER["year"])}, covering {tonnes(total)} in total.<sup><a class="cite" href="#ref-{ref_n}">[{ref_n}]</a></sup></p>
+  {facts_list(facts)}
+  <p class="small-note">Covers Australian operations only, and only scope 1 and 2. It leaves out emissions from products sold and from overseas sites. <a href="{root}emissions.html">See all reported emissions</a>.</p>
+</section>"""
+
+
+def outside_checks(c):
+    links = [
+        ("Gender pay gap", "https://www.wgea.gov.au/Data-Explorer/Employer", "Workplace Gender Equality Agency data for employers with 100 or more staff"),
+        ("Modern slavery statement", "https://modernslaveryregister.gov.au/", "Australian Government register of modern slavery statements"),
+        ("Science-based targets", "https://sciencebasedtargets.org/target-dashboard", "Whether its climate targets are checked by the Science Based Targets initiative"),
+        ("Carbon neutral certification", "https://www.climateactive.org.au/", "Climate Active certified businesses and products"),
+    ]
+    items = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{e(t)}</a>: {e(d)}.</li>' for t, u, d in links)
+    return f"""<section class="card" id="check">
+  <h2>Check it yourself</h2>
+  <p>Official and independent places to look up {e(c["name"])}. Search for the company name on each site.</p>
+  <ul>{items}</ul>
+</section>"""
 
 
 def website_link(url):
@@ -574,10 +633,12 @@ def company_page(c):
   <p>This company has not been researched yet. These are the issues that matter most for companies in <a href="{root}sectors/{s['slug']}.html">{e(s["short"])}</a>:</p>
   {ul(s["issues"])}
 </section>
+{emissions_card(c, root, len(exchange_refs(c)))}
 <section class="card">
   <h2><i class="fas fa-bullseye"></i> Sector SDGs</h2>
   {sdg_list(s["sdgs"])}
 </section>
+{outside_checks(c)}
 <section class="card">
   <h2><i class="fas fa-book"></i> Sources</h2>
   <ul class="references">{"".join(reference(r, i + 1) for i, r in enumerate(exchange_refs(c)))}</ul>
@@ -644,7 +705,7 @@ def company_page(c):
 {example_note}
 <nav class="toc" aria-label="On this page">
   <a href="#summary">Summary</a>{'<a href="#rating">Rating</a>' if rating_html else ''}<a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
-  <a href="#climate">Climate</a><a href="#governance">People and governance</a><a href="#sources">Sources</a>
+  <a href="#climate">Climate</a>{'<a href="#emissions">Emissions</a>' if c.get("nger") else ''}<a href="#governance">People and governance</a><a href="#sources">Sources</a>
 </nav>
 <section class="card" id="summary">
   <h2><i class="fas fa-bolt"></i> In short</h2>
@@ -672,6 +733,7 @@ def company_page(c):
   <p><strong>Target:</strong> {cited(p["climate"].get("target") or "Not yet recorded")}</p>
   {ul(p["climate"].get("points"))}
 </section>
+{emissions_card(c, root, len(all_refs))}
 <section class="card" id="governance">
   <h2><i class="fas fa-people-group"></i> People and governance</h2>
   {score_html or '<p class="missing">No independent governance score recorded.</p>'}
@@ -681,6 +743,7 @@ def company_page(c):
   <h2><i class="fas fa-bullseye"></i> UN Sustainable Development Goals</h2>
   {sdg_list(p.get("sdgs") or [])}
 </section>
+{outside_checks(c)}
 <section class="card" id="sources">
   <h2><i class="fas fa-book"></i> Sources</h2>
   {'<ul class="references">' + "".join(reference(x, i + 1, LINKS.get(x.get("url"))) for i, x in enumerate(all_refs)) + "</ul>" if all_refs else '<p class="missing">No sources (example profile).</p>'}
@@ -816,6 +879,43 @@ def screens():
     return rel, page(rel, "Flags", body, current=rel)
 
 
+def emissions():
+    rel = "emissions.html"
+    hits = sorted((c for c in companies if c.get("nger")), key=lambda c: c["nger"]["rank"])
+    if not hits:
+        body = """<div class="page-title"><div><h1>Emissions</h1>
+<p class="page-subtitle">Official emissions data will appear here after the next data refresh.</p></div></div>"""
+        return rel, page(rel, "Emissions", body)
+    listed_s1 = sum(c["nger"]["scope1"] or 0 for c in hits)
+    share = listed_s1 / NGER["total_scope1"] * 100 if NGER.get("total_scope1") else 0
+    rows = "".join(
+        f'<tr data-name="{e(c["name"].lower())}" data-sector="{SECTOR[c["sector"]]["slug"]}"><td>{c["nger"]["rank"]}</td>'
+        f'<td><a href="companies/{c["slug"]}.html">{e(c["name"])}</a><span class="row-code">{e(codes_text(c))}</span></td>'
+        f'<td>{e(SECTOR[c["sector"]]["short"])}</td><td class="num">{(c["nger"]["scope1"] or 0):,}</td><td class="num">{(c["nger"]["scope2"] or 0):,}</td>'
+        f'<td>{rating_cell(c)}</td></tr>' for c in hits)
+    ref = nger_ref()
+    body = f"""<div class="page-title"><div><h1>Emissions</h1>
+<p class="page-subtitle">Greenhouse gas emissions that listed companies reported to the Australian Government for {e(NGER["year"])}, largest first.</p></div></div>
+<div class="grid stats">
+  <div class="tile"><p class="stat-number">{len(hits)}</p><p class="tile-meta">listed companies reported</p></div>
+  <div class="tile"><p class="stat-number">{share:.0f}%</p><p class="tile-meta">of all reported direct emissions</p></div>
+  <div class="tile"><p class="stat-number">{NGER["reporters"]}</p><p class="tile-meta">reporting groups in total, listed or not</p></div>
+</div>
+<section class="card">
+  <div class="controls"><input type="search" id="em-filter" class="control grow" placeholder="Filter by name or code" aria-label="Filter by name or code"></div>
+  <div class="table-wrap"><table class="em-table"><thead><tr><th>Rank</th><th>Company</th><th>Sector</th><th class="num">Scope 1 (t)</th><th class="num">Scope 2 (t)</th><th>Rating</th></tr></thead>
+  <tbody id="em-body">{rows}</tbody></table></div>
+  <p class="small-note">Rank is among all {NGER["reporters"]} reporting groups by scope 1 plus scope 2. Scope 1 is direct emissions, such as burning fuel. Scope 2 is emissions from the electricity a company buys.
+  Figures cover Australian operations only and leave out emissions from products sold. Companies under the reporting threshold, mostly smaller or office-based businesses, are not listed.</p>
+</section>
+<section class="card"><h2>Source</h2><ul class="references">{reference(ref, 1)}</ul></section>
+<script>
+(function(){{var q=document.getElementById("em-filter"),rows=[].slice.call(document.querySelectorAll("#em-body tr"));
+q.addEventListener("input",function(){{var t=q.value.trim().toLowerCase();rows.forEach(function(r){{r.style.display=!t||r.textContent.toLowerCase().indexOf(t)>-1?"":"none";}});}});}})();
+</script>"""
+    return rel, page(rel, "Emissions", body, current=rel, description="Official greenhouse gas emissions reported by listed Australian companies.")
+
+
 def directory():
     rel = "directory.html"
     options = "".join(f'<option value="{s["slug"]}">{e(s["short"])} ({len(s["companies"])})</option>'
@@ -893,6 +993,11 @@ def home():
   <a class="tile" href="screener.html"><div class="tile-icon"><i class="fas fa-filter"></i></div><h3>Screener</h3><p>Find companies that match your values: minimum ratings, activities to avoid, sector and size.</p><span class="tile-link">Open the screener ›</span></a>
   <a class="tile" href="compare.html"><div class="tile-icon"><i class="fas fa-code-compare"></i></div><h3>Compare companies</h3><p>Put up to three companies side by side.</p><span class="tile-link">Compare ›</span></a>
   <a class="tile" href="screens.html"><div class="tile-icon"><i class="fas fa-flag"></i></div><h3>Flags</h3><p>See which researched companies are involved in coal, gambling, weapons and more.</p><span class="tile-link">See flags ›</span></a>
+</div>
+<div class="grid" style="margin-top:22px">
+  <a class="tile" href="emissions.html"><h3>Emissions</h3><p>Official greenhouse gas figures that listed companies report to the Australian Government, ranked largest first.</p><span class="tile-link">See emissions ›</span></a>
+  <a class="tile" href="about_us.html#ratings"><h3>How we rate</h3><p>What each grade means, how the four areas are weighted and when a rating is capped.</p><span class="tile-link">Read the method ›</span></a>
+  <a class="tile" href="downloads/companies.csv"><h3>Download the data</h3><p>Every company, rating, flag and emissions figure as a spreadsheet, free to use with credit.</p><span class="tile-link">Download CSV ›</span></a>
 </div>
 <h2 class="section-title">Browse by sector</h2>
 <p class="section-lede">Every company, grouped by industry, with what matters most in each. <a href="sectors/index.html">All sectors ›</a></p>
@@ -1233,7 +1338,7 @@ def compare():
 
 DOWNLOAD_FIELDS = ["slug", "name", "asx_code", "nzx_code", "other_codes", "sector", "headquarters", "website", "index",
                    "profile", "overall_rating", "climate", "environment", "social", "governance", "rating_capped",
-                   "flags", "last_reviewed", "url"]
+                   "flags", "nger_scope1_t", "nger_scope2_t", "nger_year", "last_reviewed", "url"]
 
 
 def downloads():
@@ -1253,6 +1358,9 @@ def downloads():
             "climate": r.get("climate", ""), "environment": r.get("environment", ""), "social": r.get("social", ""),
             "governance": r.get("governance", ""), "rating_capped": "yes" if c["rating"] and c["rating"]["capped"] else "",
             "flags": "; ".join(f'{f["label"]} ({f.get("level", "")})' for f in p.get("flags") or []),
+            "nger_scope1_t": (c["nger"] or {}).get("scope1", "") if c["nger"] else "",
+            "nger_scope2_t": (c["nger"] or {}).get("scope2", "") if c["nger"] else "",
+            "nger_year": NGER.get("year", "") if c["nger"] else "",
             "last_reviewed": p.get("last_reviewed", ""), "url": f"{SITE_URL}companies/{c['slug']}.html",
         })
     os.makedirs(os.path.join(ROOT, "downloads"), exist_ok=True)
@@ -1333,7 +1441,7 @@ def main():
     for d in ("companies", "sectors", "businesses"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
 
-    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens(), compare(), screener()]
+    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens(), compare(), screener(), emissions()]
     outputs += [sector_page(s) for s in sectors if s["companies"]]
     outputs += [company_page(c) for c in companies]
     for rel, content in outputs:

@@ -457,3 +457,15 @@ a.tile:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0
 .screener-table th, .screener-table td { padding-right: 8px; }
 .screener-table td:last-child .badge { white-space: normal; }
 @media (min-width: 1024px) { .jump-link { display: none; } }
+/* Emissions table */
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.em-table th:first-child, .em-table td:first-child { width: 52px; color: var(--muted); }
+@media (max-width: 1023px) { .em-table th:nth-child(3), .em-table td:nth-child(3) { display: none; } }
+@media (max-width: 734px) {
+  .em-table { font-size: 14px; }
+  .em-table th:nth-child(6), .em-table td:nth-child(6) { display: none; }
+  .em-table th:first-child, .em-table td:first-child { width: 36px; }
+  .em-table td:nth-child(2) { overflow-wrap: anywhere; }
+  .em-table th, .em-table td { padding-right: 10px; }
+}
+.grid.stats + .card { margin-top: var(--gap); }
