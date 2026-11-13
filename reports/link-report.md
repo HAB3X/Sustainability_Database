@@ -1,6 +1,6 @@
 # Source link check, 13 November 2026
 
-Checked 352 links used in 59 profiles.
+Checked 600 links used in 101 profiles.
 
 ## Broken (replace these)
 
@@ -8,37 +8,71 @@ None.
 
 ## Failed once (will be marked broken if it fails again next month)
 
-- https://allmind.ai/news/32a6abb330490f42b5651a91820a37e4eb3545f435d2fdb8dfa14a0060c70fe1 (410) in washington-h-soul-pattinson-and-company
-- https://suncorpgroup.com.au/corporate-responsibility/sustainable-growth/responsible-banking-insurance-investing (404) in suncorp-group
-- https://www.suncorpgroup.com.au/news/news/ICA-Climate-Change-Roadmap (404) in suncorp-group
-- https://www.suncorpgroup.com.au/uploads/Independent-Limited-Assurance-Opinion-Final.pdf (404) in suncorp-group
-- https://www.westfield.com.au/plentyvalley/news/5vh8tEcxwpy9rPfCX6Ey8z/responsible-business-report-2023-sustainability-progress (404) in scentre-group
+- https://announcements.nzx.com/attachment/446116.pdf (404) in fletcher-building
+- https://announcements.nzx.com/attachment/474120.pdf (404) in contact-energy
+- https://announcements.nzx.com/attachment/474590.pdf (404) in the-a2-milk-company
+- https://assets.worldbenchmarkingalliance.org/app/uploads/2023/05/Viva-Energy-Group.pdf (address not found) in viva-energy-group
+- https://beachenergy.com.au/reducing-emissions/ (404) in beach-energy
+- https://ditchcarbon.com/r/bendigo-bank-sustainability-report-overview (404) in bendigo-and-adelaide-bank
+- https://paladinenergy.com.au/wp-content/uploads/2024/10/61233590.pdf (404) in paladin-energy
+- https://production.ditchcarbon.com/organizations/90069 (address not found) in perseus-mining
+- https://resources.fphcare.com/content/uk-crp-2024-final.pdf (404) in fisher-and-paykel-healthcare
+- https://www.alphaspread.com/security/asx/ltr/investor-relations/earnings-call/q2-2026 (404) in liontown
+- https://www.downergroup.com/Content/cms/Documents/TCFD_disclosures/TCFD_Disclosure_-_2021_Sustainability_Report.pdf (404) in downer-edi
+- https://www.meridianenergy.co.nz/public/Climate-Action-Plan-FY25.pdf (404) in meridian-energy
+- https://www.vivaenergy.com.au/ArticleDocuments/1492/Viva%20Energy%202025%20Annual%20Report.pdf.aspx (404) in viva-energy-group
 
 ## Blocked automated checking (open by hand to confirm, then add to data/link_overrides.json)
 
-- https://australianmade.com.au/licensees/espire-clothing (timed out) in espire-clothing
-- https://climateactive.org.au/sites/default/files/2024-12/NABERS%20PDS%202024-25%20-%2032%20Smith%20Street%2C%20Parramatta.pdf ([Errno 104] Connection reset by peer) in gpt-group
+- https://climateactive.org.au/sites/default/files/2024-12/NABERS%20PDS%202024-25%20-%2032%20Smith%20Street%2C%20Parramatta.pdf (The read operation timed out) in gpt-group
 - https://climateactive.org.au/sites/default/files/2025-03/CAR%20Group%20FY2024%20PDS%20-%20signed%20CF.pdf (The read operation timed out) in car-group
+- https://climateleaderscoalition.org.nz/au (403) in auckland-international-airport
+- https://climateleaderscoalition.org.nz/reflections-from-al-gores-climatereality-training-meridian-energy (403) in meridian-energy
+- https://corporate.aucklandairport.co.nz/sustainability/climate-action (403) in auckland-international-airport
+- https://epa.wa.gov.au/sites/default/files/PER_documentation2/Pinjarra%20Alumina%20Refinery%20Revised%20Proposal_ERD%20Exec%20Summary.pdf (403) in alcoa
+- https://filingreader.com/news-wire/newzealand/2025-09-15/contact-energy-accelerates-renewable-investment-targeting-net-zero-by-2035 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.) in contact-energy
 - https://filingreader.com/news-wire/sydney/2025-10-15/evolution-mining-hits-record-profit-and-production-strengthens-balance ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.) in evolution-mining
 - https://filingreader.com/news-wire/sydney/2025-10-20/lynas-rare-earths-reports-strong-sustainability-progress-financial ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.) in lynas-rare-earths
+- https://filingreader.com/news-wire/sydney/2025-10-31/paladin-energys-transformative-year-sustainability-production-and-community ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.) in paladin-energy
+- https://financialreports.eu/filings/charter-hall-group/agm-information/2025/37605788/ (403) in charter-hall-group
+- https://financialreports.eu/filings/mirvac-group/annual-report/2025/37912411/ (403) in mirvac-group
 - https://iag.com.au/node/15871 (403) in insurance-australia-group
 - https://iag.com.au/sites/default/files/Documents/Safer%20Communities/Net-Zero-Roadmap-V1.1.pdf (403) in insurance-australia-group
 - https://investorcentre.sigmahealthcare.com.au/static-files/b760d14d-0817-4451-98b2-318a3ff0db21 (403) in sigma-healthcare
 - https://investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-pls/2408747 (403) in pls-group
+- https://kalkine.com.au/report/endeavour-group-limited-22 (403) in endeavour-group
+- https://m.marketscreener.com/quote/stock/AURIZON-HOLDINGS-LIMITED-12081981/news/Aurizon-Full-report-44986457/ (403) in aurizon-holdings
+- https://manuals.plus/m/64eb60b1553644fa33d9a3adf8f8cd3f221809f041a9702a3a429c3388083506 (403) in mercury-nz
+- https://marketchameleon.com/articles/b/2026/2/18/alcoa-secures-long-term-certainty-in-western-australia-with-strategic-environmental-assessment-agreement (The read operation timed out) in alcoa
+- https://mining.com.au/alcoa-faces-tighter-wa-bauxite-controls/ (502) in alcoa
 - https://pls.com/?p=6296 (403) in pls-group
+- https://productstewardshipcouncil.net/?p=11807 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ) in fisher-and-paykel-healthcare
 - https://secure.businesswire.com/news/home/20260928044011/en/Light-Wonder-Releases-2025-Global-Corporate-Social-Responsibility-Report (The read operation timed out) in light-and-wonder
 - https://south32.net/investors/annual-reporting-suite/fy25 (403) in south32
-- https://thefifthestate.com.au/business/investment-deals/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how/ (429) in stockland
+- https://wineindustryadvisor.com/2025/10/09/treasury-wine-estates-releases-cultivating-a-brighter-future-report/ (403) in treasury-wine-estates
 - https://www.bloomberg.com/news/articles/2025-10-29/james-hardie-shareholders-oust-chair-after-divisive-azek-deal (403) in james-hardie-industries
 - https://www.businesswire.com/news/home/20210623005276/en (The read operation timed out) in newmont
+- https://www.businesswire.com/news/home/20260217815955/en/Alcoa-Furthers-Approvals-Modernization-with-Australian-Government (The read operation timed out) in alcoa
+- https://www.climateactive.org.au/sites/default/files/2025-09/FINAL%20-%20Viva%20Energy%20-%20Avgas%20%20-%20FY24%20-%20SIGNED.pdf (The read operation timed out) in viva-energy-group
 - https://www.climateactive.org.au/sites/default/files/2025-09/Upfront_Carbon_Neutral_PDS_GBCA_2-22_Wattlebird_Court_Berrinba_Queensland.pdf (The read operation timed out) in gpt-group
+- https://www.climateactive.org.au/sites/default/files/2025-10/BOQ%20FY2024%20Public%20Disclosure%20Statement%20%28v9%29%20-%20Organisation_Signed.pdf (The read operation timed out) in bank-of-queensland
 - https://www.climateactive.org.au/sites/default/files/2025-11/2%20Park%20St%20PDS%20v4..pdf (The read operation timed out) in gpt-group
 - https://www.climateactive.org.au/sites/default/files/2026-02/FY24%20NEXTDC%20PDS%20-%20Organisation%20vA.3%20%281%29.pdf (The read operation timed out) in nextdc
+- https://www.epa.wa.gov.au/sites/default/files/EPA_Report/EPA%20Report%201806%20Telfer-Havieron%20Gold%20Mining%20Project.pdf (403) in greatland-resources
+- https://www.industry.gov.au/sites/default/files/2026-04/disclosure-log-2026-0035-300349m.pdf (The read operation timed out) in alcoa
+- https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-coh/2440615 (403) in cochlear
+- https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-spk/2418919 (403) in spark-new-zealand
+- https://www.orica.com/resource-hub/news/2025/highest-earnings-in-13-years (403) in orica
+- https://www.propertycouncil.com.au/property-australia/lendlease-calls-on-industry-to-tackle-scope-3-emissions (403) in lendlease-group
 - https://www.pulse.bot/climatetech/news/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how-dc932f48-ec3b-4bf0-a0b7-679e2fdc33c9/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.) in stockland
+- https://www.pv-tech.org/46mw-solar-and-battery-plant-fires-up-at-western-australian-lithium-mine/ (403) in liontown
 - https://www.sec.gov/Archives/edgar/data/1159152/000115915225000034/ex9922025sustainabilityr.htm (403) in james-hardie-industries
 - https://www.sec.gov/Archives/edgar/data/750004/000075000425000016/lnw-20241231.htm (403) in light-and-wonder
 - https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/lnw-20251231.htm (403) in light-and-wonder
 - https://www.south32.net/sustainability/climate-change (403) in south32
+- https://www.tipranks.com/news/company-announcements/igo-limited-2025-annual-report-highlights-sustainability-and-growth (403) in igo
+- https://www.tipranks.com/news/company-announcements/perseus-mining-releases-2025-sustainability-report (403) in perseus-mining
+- https://www.tipranks.com/news/company-announcements/worley-limiteds-earnings-call-highlights-growth-amid-challenges (403) in worley
 
 ## Confirmed by hand in the last year
 

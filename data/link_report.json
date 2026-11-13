@@ -1,6 +1,22 @@
 {
  "checked": "13 November 2026",
  "links": {
+  "https://a.storyblok.com/f/171317/x/c3d39083c7/2025_twe_sustainability_report.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "treasury-wine-estates"
+   ]
+  },
+  "https://aacom.apps.alcoa.com/australia/en/sustainability/environmental-assessments/pdfs/HMT-06--Greenhouse-Gases.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://aapnews.aap.com.au/news/nab-biggest-emitters-will-need-climate-transition-plans": {
    "state": "ok",
    "code": 200,
@@ -15,6 +31,16 @@
    "checked": "13 November 2026",
    "profiles": [
     "origin-energy"
+   ]
+  },
+  "https://aapnews.aap.com.au/news/super-funds-plunge-billions-into-fossil-fuel-companies": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bhp-group",
+    "santos",
+    "woodside-energy-group"
    ]
   },
   "https://aapnews.aap.com.au/news/trucks-trains-and-dozers-drive-fortescue-s-real-zero": {
@@ -47,14 +73,6 @@
    "checked": "13 November 2026",
    "profiles": [
     "aristocrat-leisure"
-   ]
-  },
-  "https://allmind.ai/news/32a6abb330490f42b5651a91820a37e4eb3545f435d2fdb8dfa14a0060c70fe1": {
-   "state": "broken-once",
-   "code": 410,
-   "checked": "13 November 2026",
-   "profiles": [
-    "washington-h-soul-pattinson-and-company"
    ]
   },
   "https://alsglobal.com/-/media/ALSGlobal/News/News-Articles/Enviromail-Australia/EMA-149/EnviroMail-149-Australia-Net-Zero.pdf": {
@@ -97,12 +115,28 @@
     "ampol"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20211018/pdf/451rck4j1wds5g.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "endeavour-group"
+   ]
+  },
   "https://announcements.asx.com.au/asxpdf/20241104/pdf/06b093tb1fn1dm.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "mineral-resources"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250122/pdf/06dqxz1xjmt9m9.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
    ]
   },
   "https://announcements.asx.com.au/asxpdf/20250602/pdf/06kb7gkvlmq68t.pdf": {
@@ -113,6 +147,14 @@
     "washington-h-soul-pattinson-and-company"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20250730/pdf/06m92l8wvl3860.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
   "https://announcements.asx.com.au/asxpdf/20250813/pdf/06mtc793r7kd7d.pdf": {
    "state": "ok",
    "code": 200,
@@ -121,12 +163,60 @@
     "agl-energy"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20250819/pdf/06n0kf6b00b11j.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n1zph900zb7g.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n28xsxmvxp5t.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dexus"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2922n28wkxm.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dexus"
+   ]
+  },
   "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n3yxdfts0m36.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "goodman-group"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4366c2lskx9.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4ty3n0qkxwk.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
    ]
   },
   "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n81bkwlmq7jj.pdf": {
@@ -145,12 +235,68 @@
     "wesfarmers"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngbc3m16bwwc.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20251029/pdf/06r625qqy3m1lq.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20251030/pdf/06r8394r6h7jh0.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "jb-hi-fi"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20251031/pdf/06rcrsrvv9crp8.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "paladin-energy"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20251110/pdf/06rq4ds77tyw7k.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
   "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s7yc30gnskbc.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "sonic-healthcare"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20260212/pdf/06w71npm2xt8rl.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wff3d8fjr3t3.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dexus"
    ]
   },
   "https://announcements.asx.com.au/asxpdf/20260224/pdf/06wng9ld31xkp4.pdf": {
@@ -161,12 +307,44 @@
     "scentre-group"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20260312/pdf/06xbbdv7pppvv3.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20260423/pdf/06ysxlfpft1brn.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "yancoal-australia"
+   ]
+  },
   "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711chvy78hk7q.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "als"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20260729/pdf/07254twx9vysb9.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20260817/pdf/072tcftkrg6j8r.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "jb-hi-fi"
    ]
   },
   "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf": {
@@ -193,6 +371,54 @@
     "pls-group"
    ]
   },
+  "https://announcements.asx.com.au/asxpdf/20260824/pdf/07332wjryngb8d.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "endeavour-group"
+   ]
+  },
+  "https://announcements.asx.com.au/asxpdf/20261029/pdf/075y48mrk8kv83.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "jb-hi-fi"
+   ]
+  },
+  "https://announcements.nzx.com/attachment/446116.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
+   ]
+  },
+  "https://announcements.nzx.com/attachment/474120.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
+   ]
+  },
+  "https://announcements.nzx.com/attachment/474590.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "the-a2-milk-company"
+   ]
+  },
+  "https://ansell.com/gb/en/sustainability/social": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
+   ]
+  },
   "https://anz.com.au/about-us/esg/environmental-sustainability/climate-change/": {
    "state": "ok",
    "code": 200,
@@ -201,12 +427,36 @@
     "anz-group-holdings"
    ]
   },
+  "https://api.nzx.com/public/announcement/456988/attachment/449804/456988-449804.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
+  "https://api.nzx.com/public/announcement/457548/attachment/450577/457548-450577.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
+   ]
+  },
   "https://archive.startupdaily.net/?p=126556": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "wisetech-global"
+   ]
+  },
+  "https://archive.worldbenchmarkingalliance.org/publication/nature/companies/fletcher-building": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
    ]
   },
   "https://argoinvestments.com.au/environmental-social-and-governance-esg/": {
@@ -241,12 +491,44 @@
     "asx"
    ]
   },
+  "https://assets.cochlear.com/api/public/content/11194169203e47e39387e27773680e3b": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
+  "https://assets.cochlear.com/api/public/content/1e5637b8249f4534948b97e34b143e6b": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
+  "https://assets.cochlear.com/api/public/content/75d59787744f493eab59075f238afe32": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
   "https://assets.contentstack.io/v3/assets/blt35cb056c1c8431c3/blt5a191a19e9717934/699b8cd1a9de3800086c7d7a/Our_Performance.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "ampol"
+   ]
+  },
+  "https://assets.worldbenchmarkingalliance.org/app/uploads/2023/05/Viva-Energy-Group.pdf": {
+   "state": "broken-once",
+   "code": "address not found",
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
    ]
   },
   "https://asyousow.org/resolutions/2022/06/08-resmed-net-zero-targets-climate-transition-plan": {
@@ -273,6 +555,24 @@
     "australian-stitch"
    ]
   },
+  "https://australia.influencemap.org": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "agl-energy",
+    "bhp-group",
+    "bluescope-steel",
+    "origin-energy",
+    "rio-tinto",
+    "santos",
+    "wesfarmers",
+    "whitehaven-coal",
+    "woodside-energy-group",
+    "woolworths-group",
+    "yancoal-australia"
+   ]
+  },
   "https://australianaviation.com.au/?p=1398178": {
    "state": "ok",
    "code": 200,
@@ -282,11 +582,19 @@
    ]
   },
   "https://australianmade.com.au/licensees/espire-clothing": {
-   "state": "blocked",
-   "code": "timed out",
+   "state": "ok",
+   "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "espire-clothing"
+   ]
+  },
+  "https://australianminingreview.com.au/?p=35924": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
    ]
   },
   "https://australianminingreview.com.au/?p=50484": {
@@ -295,6 +603,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "mineral-resources"
+   ]
+  },
+  "https://australianminingreview.com.au/issues/nova-sets-its-sights-on-sustainability/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
    ]
   },
   "https://australianminingreview.com.au/news/bhp-liable-for-brazil-dam-disaster-uk-court-rules/": {
@@ -329,6 +645,54 @@
     "australian-stitch"
    ]
   },
+  "https://beachenergy.com.au/about-beach/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
+   ]
+  },
+  "https://beachenergy.com.au/reducing-emissions/": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
+   ]
+  },
+  "https://beachenergy.com.au/wp-content/uploads/BPT_2024_Beach_Energy_Ltd_Annual_Report.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
+   ]
+  },
+  "https://bendigoadelaide.com.au/esg/environment/climate-change-policy-statement": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
+  "https://bendigoadelaide.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate-disclosure-2024.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
+  "https://bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate--nature-action-plan-2023.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
   "https://bluescopesteel.com.au/resources/articles/climate-action": {
    "state": "ok",
    "code": 200,
@@ -345,12 +709,28 @@
     "bluescope-steel"
    ]
   },
+  "https://boq.com.au/Shareholder-centre/sustainability/approach-to-sustainable-lending": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bank-of-queensland"
+   ]
+  },
   "https://brandfolder.xero.com/NE531UQB/at/g3t5tp42thx52s7vxjhnq8/Xero_Sustainability_Report_FY25.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "xero"
+   ]
+  },
+  "https://bulletin.webull.com/qbd/announcement/20251118/499501340/8da4cea0fad9cc46a6446278ff0e5dd3.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
    ]
   },
   "https://bulletin.webull.com/qbd/announcement/20251120/499502702/baf9dc49e5bf4756745581d2b114b8cd.pdf": {
@@ -361,12 +741,36 @@
     "sigma-healthcare"
    ]
   },
+  "https://bulletin.webull.com/qbd/announcement/20251218/499501877/685a54b61089ce1a1925163f2d8c650c.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
+  "https://bulletin.webull.com/qbd/announcement/20260205/499502776/f028dafbe5e84066582216c98ad6fc08.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
   "https://bulletin.webull.com/qbd/announcement/20260303/499502677/1c3df756297e40ed85ffab95cb82b878.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "amcor"
+   ]
+  },
+  "https://bulletin.webull.com/qbd/announcement/20260804/499507272/267686960a9e8ea5aff2060eb553a24a.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
    ]
   },
   "https://bulletin.webull.com/qbd/announcement/20260827/499501109/2234b1a4e7bedddd1cc72f9c725e02f2.pdf": {
@@ -383,6 +787,46 @@
    "checked": "13 November 2026",
    "profiles": [
     "argo-investments"
+   ]
+  },
+  "https://businessdesk.co.nz/nzx-announcements/446923": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
+   ]
+  },
+  "https://businessgroup.spark.co.nz/media-centre/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
+  "https://capmetals.com.au/?p=2609": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "capricorn-metals"
+   ]
+  },
+  "https://capmetals.com.au/corporate/governance/statutory-disclosure/mt-gibson-gold-project-per/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "capricorn-metals"
+   ]
+  },
+  "https://capmetals.com.au/wp-content/uploads/2025/10/2973591.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "capricorn-metals"
    ]
   },
   "https://carboncredits.com/?p=46983": {
@@ -417,12 +861,28 @@
     "car-group"
    ]
   },
+  "https://cdn.financialreports.eu/financialreports/media/filings/10441/2025/10-K/10441_10-k_2025-08-28_55fc765a-dc3e-42c6-8ff3-24764c310a19.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
   "https://cer.gov.au/document/2024-25-30-explanation-letter-fimiston-operations": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "northern-star-resources"
+   ]
+  },
+  "https://cer.gov.au/document/2024-25-30-explanation-letter-telfer-gold-mine": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "greatland-resources"
    ]
   },
   "https://cleantechnica.com/2024/08/19/largest-bank-in-australia-tells-fossil-fuel-industry-no-for-you-if-you-dont-behave/": {
@@ -443,7 +903,7 @@
   },
   "https://climateactive.org.au/sites/default/files/2024-12/NABERS%20PDS%202024-25%20-%2032%20Smith%20Street%2C%20Parramatta.pdf": {
    "state": "blocked",
-   "code": "[Errno 104] Connection reset by peer",
+   "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
     "gpt-group"
@@ -455,6 +915,30 @@
    "checked": "13 November 2026",
    "profiles": [
     "car-group"
+   ]
+  },
+  "https://climateenergyfinance.org/wp-content/uploads/2025/12/CarbonBridge-and-CEF_Whitehaven-Climate-Risk-Assessment-Report_19Dec2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://climateleaderscoalition.org.nz/au": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://climateleaderscoalition.org.nz/reflections-from-al-gores-climatereality-training-meridian-energy": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
    ]
   },
   "https://collaborate.unpri.org/group/10476/home": {
@@ -497,6 +981,30 @@
     "qbe-insurance-group"
    ]
   },
+  "https://contact.co.nz/investor-centre/news/2025/delivering-a-clean-secure-energy-system-requires-urgency-and-ambition": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
+   ]
+  },
+  "https://corp-auth.mirvac.com/about/news-and-media/mirvac-sets-its-sights-on-net-positive-scope-3-emissions-target-and-stronger-social-impact": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
+  "https://corporate.aucklandairport.co.nz/sustainability/climate-action": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
   "https://ditchcarbon.com/organizations/3342": {
    "state": "ok",
    "code": 200,
@@ -513,6 +1021,14 @@
     "rea-group"
    ]
   },
+  "https://ditchcarbon.com/organizations/mirvac": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
   "https://ditchcarbon.com/organizations/resmed": {
    "state": "ok",
    "code": 200,
@@ -527,6 +1043,22 @@
    "checked": "13 November 2026",
    "profiles": [
     "wesfarmers"
+   ]
+  },
+  "https://ditchcarbon.com/r/a2-milk-sustainability-report-highlights": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "the-a2-milk-company"
+   ]
+  },
+  "https://ditchcarbon.com/r/bendigo-bank-sustainability-report-overview": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
    ]
   },
   "https://ditchcarbon.com/r/resmed-sustainability-report-insights": {
@@ -553,12 +1085,68 @@
     "resmed"
    ]
   },
+  "https://downergroup.co.nz/sustainability/climate-change-and-decarbonisation/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
+   ]
+  },
+  "https://downergroup.com/sustainability/climate-change-and-decarbonisation/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
+   ]
+  },
+  "https://downergroup.com/sustainability/sustainability-report-2025/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
+   ]
+  },
+  "https://dynonobel.com/globalassets/dyno-nobel-shared-assets/resource-hub/media-releases/news-release_louisiana-mo-emissions-reduction-project.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
+  "https://edgeprop.sg/property-news/lendlease-launches-new-protocol-addressing-scope-3-emissions-0": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
+   ]
+  },
+  "https://endeavourgroup.com.au/wp-content/uploads/2024/09/2024-Endeavour-Group-Sustainability-Report-v2.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "endeavour-group"
+   ]
+  },
   "https://energydigital.com/news/coles-driving-sustainability-energy-supply-chain-action": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "coles-group"
+   ]
+  },
+  "https://epa.wa.gov.au/sites/default/files/PER_documentation2/Pinjarra%20Alumina%20Refinery%20Revised%20Proposal_ERD%20Exec%20Summary.pdf": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
    ]
   },
   "https://esdnews.com.au/woodsides-climate-plan-rejected-by-shareholders-at-agm/": {
@@ -633,6 +1221,14 @@
     "fayt-the-label"
    ]
   },
+  "https://filingreader.com/news-wire/newzealand/2025-09-15/contact-energy-accelerates-renewable-investment-targeting-net-zero-by-2035": {
+   "state": "blocked",
+   "code": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.",
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
+   ]
+  },
   "https://filingreader.com/news-wire/sydney/2025-10-15/evolution-mining-hits-record-profit-and-production-strengthens-balance": {
    "state": "blocked",
    "code": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.",
@@ -647,6 +1243,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "lynas-rare-earths"
+   ]
+  },
+  "https://filingreader.com/news-wire/sydney/2025-10-31/paladin-energys-transformative-year-sustainability-production-and-community": {
+   "state": "blocked",
+   "code": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.",
+   "checked": "13 November 2026",
+   "profiles": [
+    "paladin-energy"
    ]
   },
   "https://finance.yahoo.com/quote/ALL.AX/profile/": {
@@ -681,6 +1285,22 @@
     "als"
    ]
   },
+  "https://financialreports.eu/filings/charter-hall-group/agm-information/2025/37605788/": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
+  "https://financialreports.eu/filings/mirvac-group/annual-report/2025/37912411/": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
   "https://financialreports.eu/filings/santos-limited/agm-information/2025/38219079/": {
    "state": "confirmed",
    "code": 403,
@@ -697,6 +1317,14 @@
     "james-hardie-industries"
    ]
   },
+  "https://fletcherbuilding.com/assets/1A-sustainability/Documents/Fletcher-Building-Climate-Statements-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
+   ]
+  },
   "https://fortescue.com/en/real-zero": {
    "state": "ok",
    "code": 200,
@@ -711,6 +1339,22 @@
    "checked": "13 November 2026",
    "profiles": [
     "wisetech-global"
+   ]
+  },
+  "https://fr-ca.alcoa.com/australia/en/pdf/Alcoa-Annual-Environmental-Review-2024.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
+  "https://fuelsandlubes.com/?p=179138": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
    ]
   },
   "https://gmk.center/?p=124083": {
@@ -735,6 +1379,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "evolution-mining"
+   ]
+  },
+  "https://greentechlead.com/sustainability/dexus-sustainability-report-2025-renewable-energy-share-hits-83-as-ghg-emissions-reach-108246-tonnes-co2-e-54834": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dexus"
    ]
   },
   "https://hydrogen-central.com/fortescue-winds-back-mentions-of-hydrogen-from-climate-report-after-axing-major-projects-in-queensland-alaska/": {
@@ -769,12 +1421,60 @@
     "commonwealth-bank-of-australia"
    ]
   },
+  "https://igo.com.au/site/PDF/4f1ed4b5-f486-463c-90c1-d6a0984c7205/2023SustainabilityReport": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
+  "https://igo5.live.irmau.com/site/caring/transitioning-to-a-low-carbon-future": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
   "https://in.marketscreener.com/news/amcor-2025-sustainability-report-ce7d5ddfd889f023": {
    "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
     "amcor"
+   ]
+  },
+  "https://incitecpivot.com.au/news/media/dyno-nobel-invests-$20m-in-moranbah-plant-to-lower-ghg-emissions": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
+  "https://influencemap.org/pressrelease/Anti-climate-Voices-within-Corporate-Australia-Dominating-Policy-Debate-f7828213102216b568f5cb51e73cdf00": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://infratil.com/for-investors/sustainability-reporting/basis-of-preparation-2025/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
+  "https://infratil.com/news/interim-results-for-the-period-ended-30-september-2025/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
    ]
   },
   "https://insurancebusinessmag.com/au/news/breaking-news/iag-highlights-strong-financials-customer-focus-and-sustainability-efforts-511177.aspx": {
@@ -799,6 +1499,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "suncorp-group"
+   ]
+  },
+  "https://investor.ansell.com/FormBuilder/_Resource/_module/WEtAsUy_jk6Kmk_vOw9f5g/docs/results/Ansell_FYAE_2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
    ]
   },
   "https://investorcentre.sigmahealthcare.com.au/static-files/b760d14d-0817-4451-98b2-318a3ff0db21": {
@@ -889,6 +1597,38 @@
     "lynas-rare-earths"
    ]
   },
+  "https://kalkine.co.uk/report/endeavour-group-limited-23/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "endeavour-group"
+   ]
+  },
+  "https://kalkine.com.au/report/endeavour-group-limited-22": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "endeavour-group"
+   ]
+  },
+  "https://kalkinemedia.com/au/news/market-updates/dyno-nobel-embraces-sustainable-future-with-new-name-and-robust-environmental-initiatives": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
+  "https://knowesg.com/esg-ratings/aurizon-holdings-ltd": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
+   ]
+  },
   "https://latrobevalleyexpress.com.au/?p=48495": {
    "state": "ok",
    "code": 200,
@@ -905,6 +1645,30 @@
     "fayt-the-label"
    ]
   },
+  "https://m.marketscreener.com/quote/stock/AURIZON-HOLDINGS-LIMITED-12081981/news/Aurizon-Full-report-44986457/": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
+   ]
+  },
+  "https://manuals.plus/m/64eb60b1553644fa33d9a3adf8f8cd3f221809f041a9702a3a429c3388083506": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
+  "https://marketchameleon.com/articles/b/2026/2/18/alcoa-secures-long-term-certainty-in-western-australia-with-strategic-environmental-assessment-agreement": {
+   "state": "blocked",
+   "code": "The read operation timed out",
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://marketforces.org.au/gomeroi-traditional-owners-vow-to-continue-fighting-santos-to-protect-country": {
    "state": "ok",
    "code": 200,
@@ -919,6 +1683,54 @@
    "checked": "13 November 2026",
    "profiles": [
     "asx"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/99GvG76m.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/GW9GXNSL.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/Mm0Xm6lA.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/jo9ba0X2.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/mAv74fS1.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "the-a2-milk-company"
+   ]
+  },
+  "https://media.businessdesk.co.nz/file/tDalaHDB.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
    ]
   },
   "https://medibank.com.au/content/dam/retail/about-assets/pdfs/corporate-responsibility/medibank-pathway-to-net-zero-FY24.pdf": {
@@ -953,6 +1765,14 @@
     "mineral-resources"
    ]
   },
+  "https://mining.com.au/alcoa-faces-tighter-wa-bauxite-controls/": {
+   "state": "blocked",
+   "code": 502,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://mining.com/web/newmont-targets-net-zero-emissions-by-2050/embed": {
    "state": "ok",
    "code": 200,
@@ -961,12 +1781,36 @@
     "newmont"
    ]
   },
+  "https://miningmagazine.com.au/new-partnership-to-lower-emissions-for-queensland-exports/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
+   ]
+  },
+  "https://miningmagazine.com.au/whitehaven-boasts-soaring-coal-production/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
   "https://modernslavery.stockland.com.au/globalassets/esg/fy23/stockland-climate-transition-action-plan-2023.pdf": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "stockland"
+   ]
+  },
+  "https://modernslaveryregister.gov.au/statements/VhOCIgThCsB1Ulc/pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
    ]
   },
   "https://netzeroinvestor.net/news-and-views/australian-ethical-flags-climate-related-conflict-of-interest-concerns-at-qbe-insurance": {
@@ -991,6 +1835,22 @@
    "checked": "13 November 2026",
    "profiles": [
     "washington-h-soul-pattinson-and-company"
+   ]
+  },
+  "https://newhopegroup.com.au/news/page/2/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "new-hope"
+   ]
+  },
+  "https://newhopegroup.com.au/wp-content/uploads/2025/11/Quarterly-Activities-Report-31-October-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "new-hope"
    ]
   },
   "https://news.nab.com.au/news/nab-takes-balanced-approach-to-scrutiny-of-climate-transition-plans": {
@@ -1065,6 +1925,38 @@
     "rea-group"
    ]
   },
+  "https://paladinenergy.com.au/wp-content/uploads/2024/10/61233590.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "paladin-energy"
+   ]
+  },
+  "https://perseusmining.com/?p=5301": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
+  "https://perseusmining.com/sustainable-mining-sustainable-returns/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
+  "https://perseusmining.com/wp-content/uploads/2026/08/Perseus_Climate-Change-Policy_1.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
   "https://petersandpeters.com/?p=10238": {
    "state": "ok",
    "code": 200,
@@ -1073,12 +1965,68 @@
     "qantas-airways"
    ]
   },
+  "https://planet-tracker.org/wp-content/uploads/2026/02/Dyno-Nobel-CTA-Engagement-Sheet.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
   "https://pls.com/?p=6296": {
    "state": "blocked",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
     "pls-group"
+   ]
+  },
+  "https://prod-cm.worley.com/-/media/files/worley/investors/results-and-presentations/2025/wor-presentation-half-year-results-fy25.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
+   ]
+  },
+  "https://prod-corporate-cdn.charterhall.com.au/sustainability/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
+  "https://prod-corporate-cdn.charterhall.com.au/sustainability/environment/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
+  "https://production.ditchcarbon.com/organizations/90069": {
+   "state": "broken-once",
+   "code": "address not found",
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
+  "https://productstewardshipcouncil.net/?p=11807": {
+   "state": "blocked",
+   "code": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+   "checked": "13 November 2026",
+   "profiles": [
+    "fisher-and-paykel-healthcare"
+   ]
+  },
+  "https://property4media.com/showPRPreview/100114707": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
    ]
   },
   "https://publicgaming.com/news-categories/lottery/14805-the-lottery-corporation-limited-asx-tlc-today-announces-its-results-for-the-full-year-ended-30-june-2025-fy25": {
@@ -1105,6 +2053,14 @@
     "fortescue"
    ]
   },
+  "https://quartr.com/events/infratil-limited-ift-h2-2025_FL61AjCY": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
   "https://quartr.com/events/lynas-rare-earths-lyc-h2-2026_3eBE70Nv": {
    "state": "ok",
    "code": 200,
@@ -1127,6 +2083,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "stockland"
+   ]
+  },
+  "https://ramsayhealth.co.uk/about/news/ramsay-health-care-commits-to-net-zero-by-2040": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
    ]
   },
   "https://reneweconomy.com.au/?p=234151": {
@@ -1169,12 +2133,28 @@
     "fortescue"
    ]
   },
+  "https://reneweconomy.com.au/gina-rinehart-backed-lithium-mine-achieves-81-pct-renewables-over-last-year-with-wind-solar-and-battery/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
+   ]
+  },
   "https://reneweconomy.com.au/origin-counts-on-profit-boost-from-gas-as-it-prepares-for-shift-to-clean-energy/amp/": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "origin-energy"
+   ]
+  },
+  "https://resources.fphcare.com/content/uk-crp-2024-final.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fisher-and-paykel-healthcare"
    ]
   },
   "https://secure.businesswire.com/news/home/20260928044011/en/Light-Wonder-Releases-2025-Global-Corporate-Social-Responsibility-Report": {
@@ -1193,12 +2173,28 @@
     "sigma-healthcare"
    ]
   },
+  "https://simplywall.st/stocks/au/food-beverage-tobacco/asx-twe/treasury-wine-estates-shares/news/how-investors-are-reacting-to-treasury-wine-estates-asxtwe-n": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "treasury-wine-estates"
+   ]
+  },
   "https://south32.net/investors/annual-reporting-suite/fy25": {
    "state": "blocked",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
     "south32"
+   ]
+  },
+  "https://statements.qld.gov.au/statements/103901": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
    ]
   },
   "https://steel.com.au/resources/articles/fy2024-sustainability-reporting-suite": {
@@ -1217,12 +2213,20 @@
     "stockland"
    ]
   },
-  "https://suncorpgroup.com.au/corporate-responsibility/sustainable-growth/responsible-banking-insurance-investing": {
-   "state": "broken-once",
-   "code": 404,
+  "https://storage.googleapis.com/shorted-financial-reports/reports/GMD/annual_report_2025-08-21_cc76d849.pdf": {
+   "state": "ok",
+   "code": 200,
    "checked": "13 November 2026",
    "profiles": [
-    "suncorp-group"
+    "genesis-minerals"
+   ]
+  },
+  "https://sustainability.downergroup.com/2021/environment-decarbonisation.html": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
    ]
   },
   "https://sustainability.gpt.com.au": {
@@ -1257,6 +2261,14 @@
     "woolworths-group"
    ]
   },
+  "https://sustainabilityreports.com/?p=196301": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
   "https://sustainablefutures.linklaters.com/post/102lw9m/english-court-finds-bhp-liable-for-brazilian-dam-collapse": {
    "state": "ok",
    "code": 200,
@@ -1273,9 +2285,17 @@
     "sonic-healthcare"
    ]
   },
+  "https://thea2milkcompany.com/climate-impact": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "the-a2-milk-company"
+   ]
+  },
   "https://thefifthestate.com.au/business/investment-deals/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how/": {
-   "state": "blocked",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "stockland"
@@ -1313,12 +2333,36 @@
     "aristocrat-leisure"
    ]
   },
+  "https://tracenable.com/company/auckland-international-airport/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://tracenable.com/company/aurizon-holdings/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
+   ]
+  },
   "https://tracenable.com/company/bluescope-steel/climate-targets": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "bluescope-steel"
+   ]
+  },
+  "https://tracenable.com/company/capricorn-metals/energy-management": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "capricorn-metals"
    ]
   },
   "https://tracenable.com/company/car-group/climate-targets": {
@@ -1337,6 +2381,46 @@
     "computershare"
    ]
   },
+  "https://tracenable.com/company/dexus/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dexus"
+   ]
+  },
+  "https://tracenable.com/company/downer-edi/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
+   ]
+  },
+  "https://tracenable.com/company/fisher-and-paykel-healthcare/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fisher-and-paykel-healthcare"
+   ]
+  },
+  "https://tracenable.com/company/genesis-minerals/energy-management": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "genesis-minerals"
+   ]
+  },
+  "https://tracenable.com/company/genesis-minerals/ghg-emissions": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "genesis-minerals"
+   ]
+  },
   "https://tracenable.com/company/light-and-wonder/energy-management": {
    "state": "ok",
    "code": 200,
@@ -1353,6 +2437,14 @@
     "light-and-wonder"
    ]
   },
+  "https://tracenable.com/company/mercury-nz/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
   "https://tracenable.com/company/northern-star-resources/climate-targets": {
    "state": "ok",
    "code": 200,
@@ -1361,12 +2453,60 @@
     "northern-star-resources"
    ]
   },
+  "https://tracenable.com/company/perseus-mining/ghg-emissions": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
   "https://tracenable.com/company/sonic-healthcare/climate-targets": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "sonic-healthcare"
+   ]
+  },
+  "https://tracenable.com/company/spark-new-zealand-ltd/climate-targets": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
+  "https://whitehavencoal.com.au/climate": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://whitehavencoal.com.au/whitehaven-coals-sustainability-report-2024/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://whitehavencoal.com.au/wp-content/uploads/2025/09/WHC_SR2025_FINAL2_WEB.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://wineindustryadvisor.com/2025/10/09/treasury-wine-estates-releases-cultivating-a-brighter-future-report/": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "treasury-wine-estates"
    ]
   },
   "https://woolworthsgroup.com.au/au/en/our-impact/sustainability/climate-and-nature.html": {
@@ -1391,6 +2531,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "stockland"
+   ]
+  },
+  "https://wp-genesis-2024.s3.ap-southeast-2.amazonaws.com/media/2025/08/21083633/Sustainability-Report-2025-FINAL.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "genesis-minerals"
    ]
   },
   "https://www-web.itiger.com/news/2589506807": {
@@ -1441,12 +2589,28 @@
     "agl-energy"
    ]
   },
+  "https://www.alcircle.com/news/balancing-growth-and-green-alcoas-wa-expansion-plans-put-bauxite-and-climate-goals-in-spotlight-115131": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://www.alcircle.com/news/south-africas-largest-aluminium-smelter-targets-greener-future-with-decarbonisation-drive-113413": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "south32"
+   ]
+  },
+  "https://www.alphaspread.com/security/asx/ltr/investor-relations/earnings-call/q2-2026": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
    ]
   },
   "https://www.alsenvironmental.co.uk/media-uk/pdf/modern-slavery-statement-2025_final.pdf": {
@@ -1473,12 +2637,68 @@
     "amcor"
    ]
   },
+  "https://www.amp.co.nz/content/dam/ampnz/documents/generic/climate-statements/AMP-PRP-Climate-Statement_31-03-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
+   ]
+  },
+  "https://www.amp.com.au/content/dam/amp-2024/documents/corporate/corporate-sustainability/2025%20AMP%20Bank%20attributable%20financed%20emissions%20-%20Final.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
+   ]
+  },
+  "https://www.amp.com.au/content/dam/amp-2024/documents/corporate/corporate-sustainability/2025%20SDG%20and%20Material%20issue%20alignment%20-%20Final%20V2.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
+   ]
+  },
+  "https://www.amp.com.au/content/dam/corporate/shareholdercentre/files/reports/2026/2025%20Greenhouse%20Gas%20Reporting%20Criteria.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
+   ]
+  },
   "https://www.ampol.com.au/-/media/files/ampol-au/about-ampol/investor-centre/2023/annual-report/sustainability---net-zero.ashx": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "ampol"
+   ]
+  },
+  "https://www.ansell.com/au/en/press-releases/ansell-commits-to-net-zero-emissions-by-fy2045": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
+   ]
+  },
+  "https://www.ansell.com/cn/en/blogs/ansell-2025-sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
+   ]
+  },
+  "https://www.ansell.com/sustainability": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
    ]
   },
   "https://www.anz.com.au/about-us/esg/environmental-sustainability/": {
@@ -1569,6 +2789,22 @@
     "aristocrat-leisure"
    ]
   },
+  "https://www.asx.com.au/content/dam/asx/about/media-releases/2026/16-july-media-release-asx-delivers-strongest-listings-result-since-fy22.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "light-and-wonder"
+   ]
+  },
+  "https://www.auckland.ac.nz/assets/business/about/our-research/research-institutes-and-centres/CSCM/Sustainability%20at%20F&P%20Healthcare.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fisher-and-paykel-healthcare"
+   ]
+  },
   "https://www.australianethical.com.au/blog/asking-qbe-to-do-better/": {
    "state": "ok",
    "code": 200,
@@ -1583,6 +2819,22 @@
    "checked": "13 November 2026",
    "profiles": [
     "aristocrat-leisure"
+   ]
+  },
+  "https://www.australianmanufacturing.com.au/fletcher-building-govt-agreement-backs-nz-cement-manufacturing-through-2040/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fletcher-building"
+   ]
+  },
+  "https://www.australianmanufacturing.com.au/orica-partners-with-government-to-reduce-site-ghg-emissions-by-48-using-australian-first-abatement-technology/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "orica"
    ]
   },
   "https://www.australianmining.com.au/fortescue-unveils-zero-emissions-roadmap/": {
@@ -1615,6 +2867,38 @@
    "checked": "13 November 2026",
    "profiles": [
     "commonwealth-bank-of-australia"
+   ]
+  },
+  "https://www.beachenergy.com.au/wp-content/uploads/Beach2022SustainabilityReport.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
+   ]
+  },
+  "https://www.bendigoadelaide.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate-disclosure-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
+  "https://www.bendigoadelaide.com.au/investor-centre/reports/2025-sustainability-report/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
+   ]
+  },
+  "https://www.bendigobank.com.au/about-us/sustainability/climate-change/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bendigo-and-adelaide-bank"
    ]
   },
   "https://www.bhp.com/-/media/project/bhp1ip/bhp-com-en/documents/sustainability/2026/260722_directclimatepolicyadvocacy.pdf": {
@@ -1663,6 +2947,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "woodside-energy-group"
+   ]
+  },
+  "https://www.boilingcold.com.au/alcoa-ceo-says-bauxite-miner-can-handle-later-wa-approvals/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
    ]
   },
   "https://www.brambles.com/Content/cms/FY25-Results/pdf/Sustainability/Brambles-2025-Targets-Progress-Summary-FY25.pdf": {
@@ -1721,6 +3013,14 @@
     "brambles"
    ]
   },
+  "https://www.businesswire.com/news/home/20260217815955/en/Alcoa-Furthers-Approvals-Modernization-with-Australian-Government": {
+   "state": "blocked",
+   "code": "The read operation timed out",
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://www.canberratimes.com.au/story/8603405/woodside-shareholders-reject-climate-plan/": {
    "state": "ok",
    "code": 200,
@@ -1753,12 +3053,108 @@
     "origin-energy"
    ]
   },
+  "https://www.cefc.com.au/case-studies/cleanaway-targets-cleaner-ways-to-reduce-waste-sector-emissions/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
+   ]
+  },
+  "https://www.cefc.com.au/case-studies/lendlease-accelerates-push-to-absolute-zero/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
+   ]
+  },
+  "https://www.cefc.com.au/case-studies/lendlease-accelerates-push-to-net-zero-emissions/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
+   ]
+  },
+  "https://www.cefc.com.au/case-studies/orica-slashes-emissions-with-world-leading-tech/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "orica"
+   ]
+  },
+  "https://www.cefc.com.au/media/media-release/orica-eliminates-one-million-tonnes-of-greenhouse-gas-emissions-from-newcastle-site": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "orica"
+   ]
+  },
+  "https://www.certifiedimpactreport.meridianenergy.co.nz/certified-impact-report-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
+   ]
+  },
+  "https://www.challenger.com.au/about-us": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
+   ]
+  },
+  "https://www.charterhall.com.au/News/news-article/2025/08/21/charter-hall-group-2025-full-year-results": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
+  "https://www.charterhall.com.au/sustainability/environment": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "charter-hall-group"
+   ]
+  },
   "https://www.claytonutz.com/insights/2025/august/soul-patts-brickworks-14-billion-merger-scheme-of-arrangements-finally-unwind-a-56-year-cross-shareholding": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "washington-h-soul-pattinson-and-company"
+   ]
+  },
+  "https://www.cleanaway.com.au/?p=189243": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
+   ]
+  },
+  "https://www.cleanaway.com.au/sustainability": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
+   ]
+  },
+  "https://www.cleanaway.com.au/sustainability-performance": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
    ]
   },
   "https://www.climateactive.org.au/sites/default/files/2025-07/PDS%20-%20REA%20Group%20FY24%20Feb2025%20%28v9%29.docx_DM.pdf": {
@@ -1769,12 +3165,28 @@
     "rea-group"
    ]
   },
+  "https://www.climateactive.org.au/sites/default/files/2025-09/FINAL%20-%20Viva%20Energy%20-%20Avgas%20%20-%20FY24%20-%20SIGNED.pdf": {
+   "state": "blocked",
+   "code": "The read operation timed out",
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
+   ]
+  },
   "https://www.climateactive.org.au/sites/default/files/2025-09/Upfront_Carbon_Neutral_PDS_GBCA_2-22_Wattlebird_Court_Berrinba_Queensland.pdf": {
    "state": "blocked",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
     "gpt-group"
+   ]
+  },
+  "https://www.climateactive.org.au/sites/default/files/2025-10/BOQ%20FY2024%20Public%20Disclosure%20Statement%20%28v9%29%20-%20Organisation_Signed.pdf": {
+   "state": "blocked",
+   "code": "The read operation timed out",
+   "checked": "13 November 2026",
+   "profiles": [
+    "bank-of-queensland"
    ]
   },
   "https://www.climateactive.org.au/sites/default/files/2025-11/2%20Park%20St%20PDS%20v4..pdf": {
@@ -1873,6 +3285,30 @@
     "csl"
    ]
   },
+  "https://www.downergroup.com/Content/cms/Documents/TCFD_disclosures/TCFD_Disclosure_-_2021_Sustainability_Report.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "downer-edi"
+   ]
+  },
+  "https://www.dynonobel.com.au/media/news/dyno-nobel-releases-fy25-results/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "dyno-nobel"
+   ]
+  },
+  "https://www.eco-business.com/id/news/our-change-alone-is-not-going-to-create-the-transformation-we-need-lendlease-group-sustainability-head/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
+   ]
+  },
   "https://www.eco-business.com/news/australias-woodside-energy-defends-climate-strategy-cites-cost-as-a-barrier-to-gas-decarbonisation": {
    "state": "ok",
    "code": 200,
@@ -1889,12 +3325,60 @@
     "lynas-rare-earths"
    ]
   },
+  "https://www.epa.wa.gov.au/sites/default/files/EPA_Report/EPA%20Report%201806%20Telfer-Havieron%20Gold%20Mining%20Project.pdf": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "greatland-resources"
+   ]
+  },
+  "https://www.fidante.com/au/ChallengerRI": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
+   ]
+  },
   "https://www.fidelity.com.au/sustainable-investing/our-engagement/engagements/origin-energy-supporting-transparent-climate-transition-planning/": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "origin-energy"
+   ]
+  },
+  "https://www.fishersci.es/content/dam/fssite/eu/brands/a/ansell/25800_storefront_update_sustainability_tab/25800_Ansell_Sustainability_Highlights.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ansell"
+   ]
+  },
+  "https://www.foodanddrinkbusiness.com.au/news/twe-cuts-emissions-increases-water-and-energy-intensity": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "treasury-wine-estates"
+   ]
+  },
+  "https://www.fool.com.au/2026/01/29/genesis-minerals-posts-record-production-strong-cash-in-december-2025-quarter/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "genesis-minerals"
+   ]
+  },
+  "https://www.forsythbarr.co.nz/assets/Uploads/ESG/CESG-Report-Scorecards-2025/MEL_CESG-ratings-scorecard_2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
    ]
   },
   "https://www.freightwaves.com/news/wisetech-board-members-resign-over-governance-dispute": {
@@ -1953,6 +3437,14 @@
     "anz-group-holdings"
    ]
   },
+  "https://www.industry.gov.au/sites/default/files/2026-04/disclosure-log-2026-0035-300349m.pdf": {
+   "state": "blocked",
+   "code": "The read operation timed out",
+   "checked": "13 November 2026",
+   "profiles": [
+    "alcoa"
+   ]
+  },
   "https://www.inkl.com/news/gas-influencer-sets-2030-emissions-targets": {
    "state": "ok",
    "code": 200,
@@ -2001,6 +3493,30 @@
     "macquarie-group"
    ]
   },
+  "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-coh/2440615": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
+  "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-spk/2418919": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
+  "https://www.itiger.com/news/1171159474": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "yancoal-australia"
+   ]
+  },
   "https://www.itnews.com.au/news/medibanks-data-breach-costs-anticipated-to-reach-126m-by-mid-2025-610905": {
    "state": "ok",
    "code": 200,
@@ -2023,6 +3539,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "james-hardie-industries"
+   ]
+  },
+  "https://www.legacy.challenger.com.au/-/media/challenger/documents/financial-information/challenger-2024-sustainability-report.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
    ]
   },
   "https://www.marketforces.org.au/?p=76713": {
@@ -2081,6 +3605,14 @@
     "national-australia-bank"
    ]
   },
+  "https://www.marketforces.org.au/campaigns/super/climatewreckersindex/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
   "https://www.marketforces.org.au/macquarie-under-fire-on-climate-from-shareholders-customers-scientists/": {
    "state": "ok",
    "code": 200,
@@ -2105,12 +3637,44 @@
     "westpac-banking"
    ]
   },
+  "https://www.marketforces.org.au/wp-content/uploads/2019/03/Out-of-line-out-of-time-WEB.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "new-hope"
+   ]
+  },
   "https://www.medibank.com.au/about/sustainability/environment": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "medibank-private"
+   ]
+  },
+  "https://www.mercury.co.nz/media/Climate%20Action%20Plan%202026%20-%20Mercury.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
+  "https://www.mercury.co.nz/media/Mercury%20Greenhouse%20Gas%20Emissions%20Inventory%20Report%202025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
+  "https://www.meridianenergy.co.nz/public/Climate-Action-Plan-FY25.pdf": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
    ]
   },
   "https://www.mineralresources.com.au/news-media/minres-first-to-secure-electric-mevco-utes/": {
@@ -2241,6 +3805,46 @@
     "northern-star-resources"
    ]
   },
+  "https://www.nzgeothermal.org.nz/downloads/Contact-Energy--Emission-Reduction-Opportunities.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
+   ]
+  },
+  "https://www.nzherald.co.nz/business/infratil-prioritises-sustainability-in-investments-boosting-esg-goals/KMB2MEASA5DK3AVJBM5GM54DVQ": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
+  "https://www.nzx.com/announcements/452356": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
+  "https://www.nzx.com/announcements/460254": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "infratil"
+   ]
+  },
+  "https://www.orica.com/resource-hub/news/2025/highest-earnings-in-13-years": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "orica"
+   ]
+  },
   "https://www.packaging-gateway.com/news/amcor-pcr-plastics-sustainability-gains/": {
    "state": "ok",
    "code": 200,
@@ -2257,12 +3861,68 @@
     "amcor"
    ]
   },
+  "https://www.pressreader.com/new-zealand/sunday-star-times/20180204/282406989796477": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://www.propertycouncil.com.au/property-australia/lendlease-calls-on-industry-to-tackle-scope-3-emissions": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "lendlease-group"
+   ]
+  },
   "https://www.pulse.bot/climatetech/news/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how-dc932f48-ec3b-4bf0-a0b7-679e2fdc33c9/": {
    "state": "blocked",
    "code": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.",
    "checked": "13 November 2026",
    "profiles": [
     "stockland"
+   ]
+  },
+  "https://www.pv-tech.org/46mw-solar-and-battery-plant-fires-up-at-western-australian-lithium-mine/": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "liontown"
+   ]
+  },
+  "https://www.ramsayhealth.com.au/News/General-News/New-Impact-Report-highlights-60-years-of-caring-for-people-planet-and-community": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
+   ]
+  },
+  "https://www.ramsayhealth.com.au/News/General-News/Ramsay-on-track-with-net-zero-ambition-sustainability-goals": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
+   ]
+  },
+  "https://www.ramsayhealth.com.au/News/General-News/Ramsay-reaches-100-million-soft-plastic-items-removed-from-landfill": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
+   ]
+  },
+  "https://www.ramsayhealth.com/en/sustainability/caring-for-our-planet/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
    ]
   },
   "https://www.rba.gov.au/payments-and-infrastructure/financial-market-infrastructure/clearing-and-settlement-facilities/assessments/2025-2026/executive-summary.html": {
@@ -2303,6 +3963,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "rio-tinto"
+   ]
+  },
+  "https://www.roic.ai/quote/WYGPY/transcripts/2025-year/4-quarter": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
    ]
   },
   "https://www.santos.com/news/2025-annual-general-meeting/": {
@@ -2377,25 +4045,9 @@
     "suncorp-group"
    ]
   },
-  "https://www.suncorpgroup.com.au/news/news/ICA-Climate-Change-Roadmap": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "suncorp-group"
-   ]
-  },
   "https://www.suncorpgroup.com.au/news/news/suncorp-accelerates-net-zero-ambition": {
    "state": "ok",
    "code": 200,
-   "checked": "13 November 2026",
-   "profiles": [
-    "suncorp-group"
-   ]
-  },
-  "https://www.suncorpgroup.com.au/uploads/Independent-Limited-Assurance-Opinion-Final.pdf": {
-   "state": "broken-once",
-   "code": 404,
    "checked": "13 November 2026",
    "profiles": [
     "suncorp-group"
@@ -2415,6 +4067,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "als"
+   ]
+  },
+  "https://www.sustainabilityreports.com/amp-ltd/2024/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "amp"
    ]
   },
   "https://www.sustainabilityreports.com/ampol/2022/sustainability-performance-report": {
@@ -2457,6 +4117,54 @@
     "asx"
    ]
   },
+  "https://www.sustainabilityreports.com/auckland-international-airport/2024/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://www.sustainabilityreports.com/auckland-international-airport/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "auckland-international-airport"
+   ]
+  },
+  "https://www.sustainabilityreports.com/aurizon-holdings/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "aurizon-holdings"
+   ]
+  },
+  "https://www.sustainabilityreports.com/bank-of-queensland/2024/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bank-of-queensland"
+   ]
+  },
+  "https://www.sustainabilityreports.com/bank-of-queensland/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "bank-of-queensland"
+   ]
+  },
+  "https://www.sustainabilityreports.com/beach-energy/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "beach-energy"
+   ]
+  },
   "https://www.sustainabilityreports.com/bluescope-steel/2025/sustainability-report": {
    "state": "ok",
    "code": 200,
@@ -2474,12 +4182,60 @@
     "car-group"
    ]
   },
+  "https://www.sustainabilityreports.com/challenger/2024/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
+   ]
+  },
+  "https://www.sustainabilityreports.com/challenger/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "challenger"
+   ]
+  },
+  "https://www.sustainabilityreports.com/cleanaway-waste-management/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cleanaway-waste-management"
+   ]
+  },
+  "https://www.sustainabilityreports.com/cochlear/2025/annual-report-1": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
+  "https://www.sustainabilityreports.com/cochlear/2026/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "cochlear"
+   ]
+  },
   "https://www.sustainabilityreports.com/computershare/2025/sustainability-report": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "computershare"
+   ]
+  },
+  "https://www.sustainabilityreports.com/contact-energy/2025/integrated-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "contact-energy"
    ]
   },
   "https://www.sustainabilityreports.com/csl-ltd/2025/annual-report": {
@@ -2498,6 +4254,14 @@
     "evolution-mining"
    ]
   },
+  "https://www.sustainabilityreports.com/fisher-and-paykel-healthcare-corp/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "fisher-and-paykel-healthcare"
+   ]
+  },
   "https://www.sustainabilityreports.com/goodman-group/2025/annual-report": {
    "state": "ok",
    "code": 200,
@@ -2506,12 +4270,52 @@
     "goodman-group"
    ]
   },
+  "https://www.sustainabilityreports.com/greatland-resources-limited/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "greatland-resources"
+   ]
+  },
+  "https://www.sustainabilityreports.com/igo-ltd/2024/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
+  "https://www.sustainabilityreports.com/igo-ltd/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
+  "https://www.sustainabilityreports.com/igo-ltd/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
   "https://www.sustainabilityreports.com/insurance-australia/2025/annual-report": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "insurance-australia-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/jb-hi-fi/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "jb-hi-fi"
    ]
   },
   "https://www.sustainabilityreports.com/light-and-wonder/2024/corporate-social-responsibility-report": {
@@ -2546,6 +4350,22 @@
     "medibank-private"
    ]
   },
+  "https://www.sustainabilityreports.com/mercury-nz/2025/integrated-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mercury-nz"
+   ]
+  },
+  "https://www.sustainabilityreports.com/meridian-energy/2025/integrated-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "meridian-energy"
+   ]
+  },
   "https://www.sustainabilityreports.com/mineral-resources/2024/sustainability-report": {
    "state": "ok",
    "code": 200,
@@ -2562,6 +4382,46 @@
     "mineral-resources"
    ]
   },
+  "https://www.sustainabilityreports.com/mirvac-group/2020/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/mirvac-group/2023/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/mirvac-group/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/mirvac-group/2025/annual-report-1": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "mirvac-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/new-hope-corp/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "new-hope"
+   ]
+  },
   "https://www.sustainabilityreports.com/newmont/2025/sustainability-report": {
    "state": "ok",
    "code": 200,
@@ -2576,6 +4436,22 @@
    "checked": "13 November 2026",
    "profiles": [
     "nextdc"
+   ]
+  },
+  "https://www.sustainabilityreports.com/paladin-energy/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "paladin-energy"
+   ]
+  },
+  "https://www.sustainabilityreports.com/ramsay-health-care/2025/impact-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "ramsay-health-care"
    ]
   },
   "https://www.sustainabilityreports.com/rea-group/2025/annual-report": {
@@ -2618,6 +4494,14 @@
     "south32"
    ]
   },
+  "https://www.sustainabilityreports.com/spark-new-zealand/2024/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "spark-new-zealand"
+   ]
+  },
   "https://www.sustainabilityreports.com/stockland/2026/annual-report": {
    "state": "ok",
    "code": 200,
@@ -2632,6 +4516,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "transurban-group"
+   ]
+  },
+  "https://www.sustainabilityreports.com/treasury-wine-estates/2025/cultivating-a-brighter-future-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "treasury-wine-estates"
    ]
   },
   "https://www.sustainabilityreports.com/wesfarmers/2025/annual-report": {
@@ -2658,6 +4550,30 @@
     "westpac-banking"
    ]
   },
+  "https://www.sustainabilityreports.com/whitehaven-coal/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://www.sustainabilityreports.com/whitehaven-coal/2025/sustainability-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "whitehaven-coal"
+   ]
+  },
+  "https://www.sustainabilityreports.com/worley/2025/annual-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
+   ]
+  },
   "https://www.sustainabilityreports.com/xero/2025/sustainability-report-1": {
    "state": "ok",
    "code": 200,
@@ -2672,6 +4588,14 @@
    "checked": "13 November 2026",
    "profiles": [
     "xero"
+   ]
+  },
+  "https://www.sustainabilityreports.com/yancoal-australia/2025/p4-report": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "yancoal-australia"
    ]
   },
   "https://www.sustainabilitytracker.com/article/xero-sustainability/": {
@@ -2722,6 +4646,14 @@
     "telstra-group"
    ]
   },
+  "https://www.thechemicalengineer.com/news/orica-saves-1m-t-of-emissions-at-australian-explosives-site/": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "orica"
+   ]
+  },
   "https://www.thestar.com.my/news/nation/2026/03/03/rare-earths-firm-lynas-gets-10-year-licence-under-strict-terms": {
    "state": "ok",
    "code": 200,
@@ -2730,12 +4662,60 @@
     "lynas-rare-earths"
    ]
   },
+  "https://www.tipranks.com/news/company-announcements/igo-limited-2025-annual-report-highlights-sustainability-and-growth": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "igo"
+   ]
+  },
+  "https://www.tipranks.com/news/company-announcements/perseus-mining-releases-2025-sustainability-report": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "perseus-mining"
+   ]
+  },
+  "https://www.tipranks.com/news/company-announcements/worley-limiteds-earnings-call-highlights-growth-amid-challenges": {
+   "state": "blocked",
+   "code": 403,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
+   ]
+  },
   "https://www.visaverge.com/news/qantas-boosts-investment-in-sustainable-aviation-fuel-with-au100-million-commitment/": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "qantas-airways"
+   ]
+  },
+  "https://www.vivaenergy.com.au/ArticleDocuments/1241/Viva%20Energy%20SR%202022%20FINAL.pdf.aspx": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
+   ]
+  },
+  "https://www.vivaenergy.com.au/ArticleDocuments/1492/Viva%20Energy%202025%20Annual%20Report.pdf.aspx": {
+   "state": "broken-once",
+   "code": 404,
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
+   ]
+  },
+  "https://www.vivaenergy.com.au/energy-hub/gas-terminal-project/approvals-process-and-ees/greenhouse-gases": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "viva-energy-group"
    ]
   },
   "https://www.webull.com.au/news-detail/15183720171103232": {
@@ -2760,14 +4740,6 @@
    "checked": "13 November 2026",
    "profiles": [
     "wesfarmers"
-   ]
-  },
-  "https://www.westfield.com.au/plentyvalley/news/5vh8tEcxwpy9rPfCX6Ey8z/responsible-business-report-2023-sustainability-progress": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "scentre-group"
    ]
   },
   "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/ctp/climate-transition-plan.pdf": {
@@ -2802,6 +4774,14 @@
     "woolworths-group"
    ]
   },
+  "https://www.worley.com/sustainability/environment": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
+   ]
+  },
   "https://www.xero.com/about/social-and-environmental-impact/environmental-sustainability/": {
    "state": "ok",
    "code": 200,
@@ -2810,12 +4790,28 @@
     "xero"
    ]
   },
+  "https://www.yancoal.com.au/wp-content/uploads/2026/04/Yancoal-P4-Report-2025.pdf": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "yancoal-australia"
+   ]
+  },
   "https://www3.wesfarmers.com.au/sustainability/fy2022/our-businesses": {
    "state": "ok",
    "code": 200,
    "checked": "13 November 2026",
    "profiles": [
     "wesfarmers"
+   ]
+  },
+  "https://zawya.com/en/projects/construction/worley-projects-moderate-fy2025-growth-amid-geopolitical-shifts-wnmphonw": {
+   "state": "ok",
+   "code": 200,
+   "checked": "13 November 2026",
+   "profiles": [
+    "worley"
    ]
   }
  }
