@@ -1,0 +1,157 @@
+{
+  "slug": "brambles",
+  "headquarters": "Sydney, NSW",
+  "founded": "1875",
+  "employees": "About 12,000",
+  "website": "https://www.brambles.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "The world's largest pooler of reusable pallets, crates and containers, operating as CHEP. Its share-and-reuse model is a textbook circular economy business, and it ranks among the world's most sustainable companies in several global lists.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Rents out about 348 million reusable pallets, crates and containers to manufacturers and retailers in around 60 countries, collecting, repairing and reissuing them through more than 750 service centres.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "A",
+    "social": "B",
+    "governance": "A",
+    "why": {
+      "t": "A circular business model, a net zero by 2040 commitment and top rankings from TIME and Corporate Knights, though it missed some of its 2025 targets.",
+      "s": [
+        1,
+        2,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero greenhouse gas emissions by 2040",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Plans to cut emissions by maximising pallet reuse and powering own and subcontracted sites with renewable electricity.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Scope 3 emissions fell 8% in FY24, helped by lower pallet purchases.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Was an early adopter of the Taskforce on Nature-related Financial Disclosures.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Ranked No. 3 in TIME's 2025 list of the world's most sustainable companies.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Ranked No. 4 in Corporate Knights' Global 100 for 2025.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Says for every tree it uses, it enables the replanting of another through sustainable forestry programmes.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Did not meet all of its 2025 sustainability targets.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Relies heavily on timber for its pallets.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "Publishes a detailed climate update in its annual report, ahead of mandatory requirements.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13,
+    15
+  ],
+  "references": [
+    {
+      "author": "Brambles",
+      "year": "2025, September 10",
+      "title": "Brambles renews regenerative ambition with launch of 2030 Sustainability Programme",
+      "url": "https://www.brambles.com/Content/cms/news/2025/Brambles_renews_regenerative_ambition_with_launch_of_2030_Sustainability_Programme.pdf"
+    },
+    {
+      "author": "Brambles",
+      "year": "2025, September 10",
+      "title": "Brambles renews regenerative ambition with launch of 2030 Sustainability Program",
+      "url": "https://www.nasdaq.com/press-release/brambles-renews-regenerative-ambition-launch-2030-sustainability-program-2025-09-10"
+    },
+    {
+      "author": "Brambles",
+      "year": "2025",
+      "title": "Annual review 2025",
+      "url": "https://www.brambles.com/ar2025"
+    },
+    {
+      "author": "Brambles",
+      "year": "2022, June 8",
+      "title": "Brambles commits to net zero emissions by 2040, bringing its deadline forward 10 years",
+      "url": "https://www.businesswire.com/news/home/20220608005159/en/"
+    },
+    {
+      "author": "Brambles",
+      "year": "2025, January 28",
+      "title": "Brambles ranks No. 4 in Corporate Knights' Global 100 list of most sustainable companies",
+      "url": "https://www.businesswire.com/news/home/20250128309501/en/Brambles-Ranks-No.-4-in-Corporate-Knights%E2%80%99-Global-100-List-of-Most-Sustainable-Companies"
+    },
+    {
+      "author": "Brambles",
+      "year": "2024, August 29",
+      "title": "Brambles' 2024 Sustainability Review: Advancing regenerative supply networks",
+      "url": "https://www.businesswire.com/news/home/20240829298558/en/Brambles-2024-Sustainability-Review-Advancing-Regenerative-Supply-Networks"
+    },
+    {
+      "author": "Brambles",
+      "year": "2025",
+      "title": "2025 targets progress summary FY25",
+      "url": "https://www.brambles.com/Content/cms/FY25-Results/pdf/Sustainability/Brambles-2025-Targets-Progress-Summary-FY25.pdf"
+    }
+  ]
+}
