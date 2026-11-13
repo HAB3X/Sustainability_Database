@@ -71,5 +71,5 @@ jobs:
             echo "No changes"
           else
             git commit -m "Monthly refresh of company lists, details, emissions and link checks"
-            git push
+            git pull --rebase -X theirs origin main && git push
           fi
