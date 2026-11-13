@@ -1,0 +1,101 @@
+{
+  "slug": "capricorn-metals",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.capmetals.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A gold miner that runs the Karlawinda gold mine in the Pilbara and is developing the Mt Gibson gold project. It runs almost entirely on fossil fuels and has no emissions target.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines gold at Karlawinda, about 65 km south-east of Newman in Western Australia, and is seeking approval for the Mt Gibson gold project.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Reported no renewable energy use in FY2025 and has not set an emissions target, although it does disclose its emissions.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions reduction target was found in its recent reports.",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Used about 1.81 million GJ of energy in FY2025, none of it from renewable sources.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Discloses its emissions in an annual ESG report and is preparing for the Australian Sustainability Reporting Standards.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Has submitted a public environmental review for Mt Gibson to the federal environment department.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "A growing gold business powered entirely by fossil fuels, with no target, faces rising carbon costs and climate risk.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Capricorn Metals",
+      "year": 2025,
+      "title": "Activities report September 2025 quarter",
+      "url": "https://capmetals.com.au/wp-content/uploads/2025/10/2973591.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2025,
+      "title": "Capricorn Metals energy management",
+      "url": "https://tracenable.com/company/capricorn-metals/energy-management"
+    },
+    {
+      "author": "Capricorn Metals",
+      "year": 2025,
+      "title": "ESG reporting",
+      "url": "https://capmetals.com.au/?p=2609"
+    },
+    {
+      "author": "Capricorn Metals",
+      "year": 2026,
+      "title": "Mt Gibson gold project public environmental review",
+      "url": "https://capmetals.com.au/corporate/governance/statutory-disclosure/mt-gibson-gold-project-per/"
+    }
+  ]
+}

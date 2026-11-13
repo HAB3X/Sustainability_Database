@@ -1,0 +1,135 @@
+{
+  "slug": "liontown",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.liontown.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A lithium miner that runs the Kathleen Valley underground mine in Western Australia. The mine runs on a wind, solar and battery power station that supplies most of its electricity.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines spodumene (lithium ore) at Kathleen Valley in Western Australia and sells the concentrate to battery and car makers.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Its mine gets most of its power from renewables, which is unusual for a remote mine, but it has not published a formal emissions target.",
+      "basis": "assessment"
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No formal emissions reduction target was found in its recent reports.",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "The Kathleen Valley hybrid power station delivered about 82% renewable power in the half year to December 2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "The share fell to about 71% in the June 2026 quarter.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "The 95 MW power station includes 30 MW of wind, 17 MW of solar and a 17 MW battery, with gas and diesel for backup.",
+        "s": [
+          2,
+          3
+        ]
+      },
+      {
+        "t": "It was designed for at least 60% emissions-free power, and can run on 100% renewable energy when wind and sun allow.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "A joint venture 80% owned by the Tjiwarl people provides power-related services at Kathleen Valley.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Spent $11.7 million with Tjiwarl businesses in the half year to December 2025.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Commissioned Australia's largest paste plant, which fills old underground workings with mine waste.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "It has no published emissions target, so its strong renewable share is not locked in by a commitment.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Liontown",
+      "year": 2026,
+      "title": "Financial report for the half year ended 31 December 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20260312/pdf/06xbbdv7pppvv3.pdf"
+    },
+    {
+      "author": "RenewEconomy",
+      "year": 2025,
+      "title": "Gina Rinehart backed lithium mine achieves 81 pct renewables over last year",
+      "url": "https://reneweconomy.com.au/gina-rinehart-backed-lithium-mine-achieves-81-pct-renewables-over-last-year-with-wind-solar-and-battery/"
+    },
+    {
+      "author": "PV Tech",
+      "year": 2024,
+      "title": "95MW solar PV and battery plant fires up at Western Australian lithium mine",
+      "url": "https://www.pv-tech.org/46mw-solar-and-battery-plant-fires-up-at-western-australian-lithium-mine/"
+    },
+    {
+      "author": "Australian Mining Review",
+      "year": 2024,
+      "title": "Renewables at their Zenith as Liontown lifts lithium with hybrid power project",
+      "url": "https://australianminingreview.com.au/?p=35924"
+    },
+    {
+      "author": "Liontown",
+      "year": 2026,
+      "title": "Quarterly activities report June 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20260729/pdf/07254twx9vysb9.pdf"
+    },
+    {
+      "author": "Alphaspread",
+      "year": 2026,
+      "title": "Liontown Q2 2026 earnings call",
+      "url": "https://www.alphaspread.com/security/asx/ltr/investor-relations/earnings-call/q2-2026"
+    }
+  ]
+}

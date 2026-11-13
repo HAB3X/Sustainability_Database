@@ -1,0 +1,124 @@
+{
+  "slug": "paladin-energy",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.paladinenergy.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A uranium miner that restarted the Langer Heinrich mine in Namibia and bought Fission Uranium in Canada. Its emissions rose sharply as the mine ramped up, and it has not yet set an emissions target.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines and sells uranium from the Langer Heinrich mine in Namibia, and is developing the Patterson Lake South project in Canada.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Uranium supplies low-carbon nuclear power, but the company's own emissions more than tripled in FY2025 and it has no emissions target yet.",
+      "s": [
+        2
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions target yet. It is developing a Climate Transition Action Plan with short and long-term goals for FY2026.",
+      "s": [
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Scope 1 emissions were about 67,253 t CO2-e and scope 2 about 15,409 t in FY2025, up 254% and 239% on FY2024 as Langer Heinrich ran for a full year.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Completed physical climate risk assessments for 27 key locations in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Started digital tracking of scope 1 and 2 emissions, with scope 3 tracking in development.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Over 98% of the Langer Heinrich workforce is Namibian.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Signed Mutual Benefit Agreements with the Buffalo River Dene Nation and Clearwater River Dene Nation in Canada.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Its injury rate fell to 2.7 per million hours worked in FY2025, from 3.8 a year earlier.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Uranium mining creates long-lived radioactive tailings that need careful management for many years after closure.",
+      "basis": "assessment"
+    },
+    {
+      "t": "Without a target, there is no way yet to judge whether its emissions will fall as output grows.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    8,
+    13
+  ],
+  "references": [
+    {
+      "author": "Paladin Energy",
+      "year": 2025,
+      "title": "Sustainability report 2025 (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20251031/pdf/06rcrsrvv9crp8.pdf"
+    },
+    {
+      "author": "FilingReader",
+      "year": 2025,
+      "title": "Paladin Energy's transformative year: sustainability, production and community investment",
+      "url": "https://filingreader.com/news-wire/sydney/2025-10-31/paladin-energys-transformative-year-sustainability-production-and-community"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "Paladin Energy 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/paladin-energy/2025/annual-report"
+    },
+    {
+      "author": "Paladin Energy",
+      "year": 2024,
+      "title": "Sustainability report 2024",
+      "url": "https://paladinenergy.com.au/wp-content/uploads/2024/10/61233590.pdf"
+    }
+  ]
+}
