@@ -1,0 +1,163 @@
+{
+  "slug": "sgh",
+  "headquarters": "Sydney, New South Wales",
+  "founded": null,
+  "employees": null,
+  "website": "https://sghl.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A diversified group that owns WesTrac (Caterpillar dealer), Boral (cement and building materials) and Coates (equipment hire), plus energy and media interests. Boral's Berrima cement works makes up most of its large carbon footprint.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Sells and services Caterpillar machinery through WesTrac, makes cement, concrete and quarry products through Boral, hires equipment through Coates, and holds stakes in Beach Energy and media businesses.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Has net zero 2050 as an ambition and intensity targets for each business, with real progress at Boral and Coates, but scope 1 and 2 emissions are about 1.4 million tonnes and it holds a large gas stake.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "An ambition of net zero by 2050, with interim emissions-intensity targets for WesTrac, Boral and Coates",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Scope 1 and 2 emissions were about 1.428 million tonnes in FY2025, mostly from Boral.",
+        "s": [
+          1,
+          2
+        ]
+      },
+      {
+        "t": "Boral cut its operational emissions 9.7% in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Boral raised alternative fuel use at the Berrima cement kiln to 48% in FY2026, towards a long-term goal of 60%.",
+        "s": [
+          4,
+          1
+        ]
+      },
+      {
+        "t": "Coates cut emissions intensity 41% from FY2020, reaching its FY2030 target five years early.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Boral won $24.5 million in federal funding for a Berrima kiln project expected to cut process emissions by up to 100,000 tonnes, and $25 million from NSW for alternative fuels.",
+        "s": [
+          5,
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Boral was the first cement company in the world to set 2030 science-based targets aligned with 1.5°C for scope 1 and 2.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Reported two fatalities in FY2025, one Boral employee and one Coates transport contractor.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Owns about 30% of Beach Energy, an oil and gas producer.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Its group targets are based on emissions intensity, so total emissions could still grow with output.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "GreenTechLead",
+      "year": 2025,
+      "title": "SGH sustainability 2025: targets net zero by 2050 as Boral cuts operational emissions 9.7 percent",
+      "url": "https://greentechlead.com/?p=54665"
+    },
+    {
+      "author": "GreenTechLead",
+      "year": 2025,
+      "title": "SGH sustainability 2025 (full article)",
+      "url": "https://greentechlead.com/sustainability/sgh-sustainability-2025-targets-net-zero-by-2050-as-boral-cuts-operational-emissions-9-7-percent-54665/amp"
+    },
+    {
+      "author": "SGH",
+      "year": 2025,
+      "title": "Annual report 2025",
+      "url": "https://sghl.com.au/assets/Annual-Reports/SGH-Annual-Report-2025.pdf"
+    },
+    {
+      "author": "SGH",
+      "year": 2026,
+      "title": "2026 full year results: presenters' notes and Q&A",
+      "url": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072n4w7tc22n90.pdf"
+    },
+    {
+      "author": "Boral",
+      "year": 2025,
+      "title": "Boral secures $24.5m federal funding for Berrima kiln project",
+      "url": "https://boral.com.au/berrima-kiln-grant"
+    },
+    {
+      "author": "Boral",
+      "year": 2025,
+      "title": "Boral secures $25m NSW Government grant for alternative fuel",
+      "url": "https://www.boral.com.au/boral-secures-25m-nsw-government-grant-accelerate-transition-cement-manufacturing-alternative-fuel"
+    },
+    {
+      "author": "pv magazine Australia",
+      "year": 2022,
+      "title": "Boral's climate targets validated by the Science Based Targets initiative",
+      "url": "https://www.pv-magazine-australia.com/?p=12256"
+    }
+  ]
+}

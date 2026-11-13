@@ -1,0 +1,141 @@
+{
+  "slug": "sandfire-resources",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.sandfire.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A copper miner with the MATSA mines in Spain and the Motheo mine in Botswana, and a copper project in Montana. It has a net zero 2050 target for scope 1 and 2 and a 35% cut by 2035.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines copper, zinc and lead at MATSA in southern Spain and copper at Motheo in Botswana, and is developing the Black Butte copper project in the United States.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has net zero by 2050, a 35% cut by 2035 and a 50% renewable electricity goal, but its targets cover only scope 1 and 2.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by 2050 for sites under operational control, a 35% cut by 2035 from 2024 and 50% renewable electricity by 2030",
+      "s": [
+        1,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Set a 35% scope 1 and 2 reduction target for 2035 against a 2024 baseline that includes Motheo.",
+        "s": [
+          1,
+          4
+        ]
+      },
+      {
+        "t": "Aims to source 50% of all electricity from renewable sources by 2030.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Formalised an internal carbon price and held climate risk workshops across its sites in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Plans to work with suppliers on a reduction pathway for key scope 3 emissions.",
+        "s": [
+          1
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Joined the United Nations Global Compact in FY2023.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Allocates 0.5% of EBITDA each year to strategic community investment.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its targets do not cover scope 3, which for a miner includes the large emissions from smelting and refining its concentrate.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sandfire Resources",
+      "year": 2025,
+      "title": "Climate change: ESG framework",
+      "url": "https://sandfire.com.au/sustainability/esg-framework/climate-change"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "Sandfire Resources 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/sandfire-resources/2025/annual-report"
+    },
+    {
+      "author": "Sandfire Resources",
+      "year": 2024,
+      "title": "Sustainability report 2024",
+      "url": "https://sandfire.com.au/wp-content/uploads/2024/09/Sandfire-FY24-Sustainability-report.pdf"
+    },
+    {
+      "author": "Sandfire Resources",
+      "year": 2025,
+      "title": "Sustainability framework",
+      "url": "https://www.sandfire.com.au/sustainability/esg-framework"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2023,
+      "title": "Sandfire Resources 2023 sustainability report",
+      "url": "https://www.sustainabilityreports.com/sandfire-resources/2023/sustainability-report"
+    },
+    {
+      "author": "Quartr",
+      "year": 2025,
+      "title": "Sandfire Resources status update summary",
+      "url": "https://quartr.com/events/sandfire-resources-limited-sfr-status-update_FLVSDdpd"
+    }
+  ]
+}

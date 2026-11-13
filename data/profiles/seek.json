@@ -1,0 +1,138 @@
+{
+  "slug": "seek",
+  "headquarters": "Melbourne, Victoria",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.seek.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "An online jobs marketplace that runs SEEK, Jobstreet and Jobsdb across Australia, New Zealand and Asia. It met a 40% cut across all scopes by FY2025 and has new targets that rely on real cuts rather than offsets.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Runs online employment marketplaces, including SEEK in Australia and New Zealand and Jobstreet and Jobsdb in South-East Asia, plus related HR and education services.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Met its FY2025 target, set a gross 50% cut across all scopes by FY2030 and net zero by 2050 with a 90% cut, but it moved its net zero date back from 2030.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut emissions across scopes 1, 2 and 3 by 50% by FY2030 from FY2025 with no offsets, and reach net zero by FY2050 through a 90% cut plus carbon removals",
+      "s": [
+        2,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1, 2 and 3 emissions 40% from FY2022 by FY2025, meeting its target.",
+        "s": [
+          1,
+          2
+        ]
+      },
+      {
+        "t": "Its FY2030 target is a gross cut, so carbon offsets do not count towards it.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Its net zero target follows the SBTi definition, with up to 10% of residual emissions covered by verified carbon removals.",
+        "s": [
+          2,
+          3
+        ]
+      },
+      {
+        "t": "The board approved the new FY2030 and net zero targets in August 2025.",
+        "s": [
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Scans 100% of job ads for identified fair hiring risks.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Previously aimed for net zero across all scopes by 2030, a goal it has replaced with net zero by 2050.",
+      "s": [
+        6,
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    13
+  ],
+  "references": [
+    {
+      "author": "SEEK",
+      "year": 2025,
+      "title": "SEEK sustainability report 2025 (news)",
+      "url": "https://www.seek.co.nz/about/news/article/seek-sustainability-report-2025"
+    },
+    {
+      "author": "SEEK",
+      "year": 2025,
+      "title": "Environment",
+      "url": "https://my.jobstreet.com/about/sustainability/environment"
+    },
+    {
+      "author": "SEEK",
+      "year": 2026,
+      "title": "Environment: emission reduction targets",
+      "url": "https://id.jobstreet.com/about/sustainability/environment"
+    },
+    {
+      "author": "SEEK",
+      "year": 2025,
+      "title": "Climate statement 2025",
+      "url": "https://www.seek.com.au/content/media/SEK-2025-Climate-Statement.pdf"
+    },
+    {
+      "author": "SEEK",
+      "year": 2025,
+      "title": "Sustainability report 2025",
+      "url": "https://au.seek.com/content/media/SEK-2025-Sustainability-Report.pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": 2025,
+      "title": "SEEK Limited public disclosure statement",
+      "url": "https://climateactive.org.au/sites/default/files/2025-01/FINAL%20-%20Public%20Disclosure%20Statement%20-%20Organisation%20-%20Signed.pdf"
+    }
+  ]
+}

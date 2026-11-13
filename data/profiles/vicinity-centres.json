@@ -1,0 +1,157 @@
+{
+  "slug": "vicinity-centres",
+  "headquarters": "Melbourne, Victoria",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.vicinity.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A shopping centre owner and manager with centres such as Chadstone and the Queen Victoria Building. It aims for net zero scope 1 and 2 emissions in the common areas of its wholly owned centres by 2030 and ranks first among listed Oceania companies in GRESB.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Owns, manages and develops shopping centres and outlet centres across Australia, including mixed-use projects, for itself and for partners.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "On track for net zero in common mall areas by 2030 with a 45% cut in emissions intensity, but the target leaves out tenant areas and co-owned centres.",
+      "s": [
+        2,
+        3,
+        6
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions in common mall areas of wholly owned retail assets by 2030",
+      "s": [
+        1,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut emissions intensity of its net zero portfolio 45% from FY2016 by FY2026.",
+        "s": [
+          2,
+          6
+        ]
+      },
+      {
+        "t": "Reported scope 1 emissions of 6,632 t CO2-e and location-based scope 2 emissions of 144,959 t in FY2025.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Reported 217,014 t CO2-e of scope 3 emissions in FY2024.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Planned renewable energy systems across 22 shopping centres in six states.",
+        "s": [
+          7
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Ranked first among listed companies in Oceania in GRESB for 2026.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Spent $7.8 million with Indigenous businesses in FY2026.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "The net zero target covers only common mall areas of wholly owned centres, not tenant spaces or co-owned centres.",
+      "s": [
+        2,
+        6
+      ]
+    },
+    {
+      "t": "Has not published a category-level breakdown of its scope 3 emissions.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Vicinity Centres",
+      "year": 2026,
+      "title": "Our planet",
+      "url": "https://careers.vicinity.com.au/sustainability/planet"
+    },
+    {
+      "author": "Vicinity Centres",
+      "year": 2026,
+      "title": "FY26 annual results (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9fqhb19v8t.pdf"
+    },
+    {
+      "author": "Vicinity Centres",
+      "year": 2025,
+      "title": "Annual report 2025",
+      "url": "https://storage.googleapis.com/shorted-financial-reports/reports/VCX/annual_report_2025-08-20_c195aed8.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2025,
+      "title": "Vicinity Centres GHG emissions",
+      "url": "https://tracenable.com/company/vicinity-centres/ghg-emissions"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2024,
+      "title": "Vicinity Centres 2024 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/vicinity-centres/2024/annual-report"
+    },
+    {
+      "author": "Vicinity Centres",
+      "year": 2026,
+      "title": "2026 capability showcase (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20260916/pdf/0744ffsvscpnb7.pdf"
+    },
+    {
+      "author": "Energy News Bulletin",
+      "year": 2021,
+      "title": "Vicinity pledges to reach net zero emissions by 2030",
+      "url": "https://energynewsbulletin.net/energy-transition/news/1366871/vicinity-pledges-reach-net-zero-emissions-2030"
+    }
+  ]
+}
