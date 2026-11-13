@@ -5,50 +5,190 @@
   "employees": "",
   "website": "https://www.fortescue.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "Australia's third-largest miner, exporting iron ore from the Pilbara. It has the most ambitious operational climate target of any major miner, aiming to stop burning fossil fuels at its Pilbara mines by about 2030, though it has scaled back its green hydrogen plans and its iron ore still creates large emissions when made into steel.", "s": [1, 2, 3]},
-  "does": {"t": "Mines and ships iron ore from the Pilbara, and through Fortescue Energy is building solar, wind and battery projects, electric mining equipment and a green iron pilot.", "s": [1, 4]},
+  "summary": {
+    "t": "Australia's third-largest miner, exporting iron ore from the Pilbara. It has the most ambitious operational climate target of any major miner, aiming to stop burning fossil fuels at its Pilbara mines by about 2030, though it has scaled back its green hydrogen plans and its iron ore still creates large emissions when made into steel.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Mines and ships iron ore from the Pilbara, and through Fortescue Energy is building solar, wind and battery projects, electric mining equipment and a green iron pilot.",
+    "s": [
+      1,
+      4
+    ]
+  },
   "flags": [
-    {"label": "Indigenous rights", "level": "medium", "note": "Long-running native title compensation dispute with the Yindjibarndi people, decided by the Federal Court in 2026 and later settled", "s": [5, 6]}
+    {
+      "label": "Indigenous rights",
+      "level": "medium",
+      "note": "Long-running native title compensation dispute with the Yindjibarndi people, decided by the Federal Court in 2026 and later settled",
+      "s": [
+        5,
+        6
+      ]
+    }
   ],
   "rating": {
-    "climate": "B", "environment": "C", "social": "C", "governance": "C",
-    "why": {"t": "A genuine leader on cutting operational emissions without offsets, building gigawatts of renewables, but customer steelmaking emissions dwarf its own, its hydrogen ambitions have been cut back, and it has had serious disputes with Traditional Owners.", "s": [1, 3, 5]}
+    "climate": "B",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A genuine leader on cutting operational emissions without offsets, building gigawatts of renewables, but customer steelmaking emissions dwarf its own, its hydrogen ambitions have been cut back, and it has had serious disputes with Traditional Owners.",
+      "s": [
+        1,
+        3,
+        5
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "'Real Zero': eliminate scope 1 and 2 emissions from Australian iron ore operations by 2030 (now 2030-31), using offsets only where legally required", "s": [1, 2, 7]},
+    "target": {
+      "t": "'Real Zero': eliminate scope 1 and 2 emissions from Australian iron ore operations by 2030 (now 2030-31), using offsets only where legally required",
+      "s": [
+        1,
+        2,
+        7
+      ]
+    },
     "points": [
-      {"t": "Building more than 1.4 GW of solar and up to 1 GW of wind for its Pilbara operations.", "s": [4]},
-      {"t": "Started building a 690 MW solar farm and 650 MWh battery in 2026.", "s": [5]},
-      {"t": "Plans to deploy 300 to 400 battery-electric mining trucks from 2028 to 2030.", "s": [8]},
-      {"t": "Dropped its goal of 15 million tonnes of green hydrogen a year by 2030 and cancelled hydrogen projects in Queensland, the Northern Territory, NSW and the US.", "s": [3, 9]}
+      {
+        "t": "Building more than 1.4 GW of solar and up to 1 GW of wind for its Pilbara operations.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Started building a 690 MW solar farm and 650 MWh battery in 2026.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Dropped its goal of 15 million tonnes of green hydrogen a year by 2030 and cancelled hydrogen projects in Queensland, the Northern Territory, NSW and the US.",
+        "s": [
+          3,
+          8
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Rejects offsets for its operational target: 'Real Zero' means no burning of diesel or gas.", "s": [1, 7]},
-    {"t": "Achieved first hot metal from its electric smelting green iron pilot.", "s": [4]},
-    {"t": "New native title and co-management agreements with the Puutu Kunti Kurrama and Pinikura people.", "s": [6]}
+    {
+      "t": "Rejects offsets for its operational target: 'Real Zero' means no burning of diesel or gas.",
+      "s": [
+        1,
+        7
+      ]
+    },
+    {
+      "t": "Achieved first hot metal from its electric smelting green iron pilot.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "New native title and co-management agreements with the Puutu Kunti Kurrama and Pinikura people.",
+      "s": [
+        6
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Pushed back its Real Zero target date by a year.", "s": [2]},
-    {"t": "Axed 700 jobs in 2024 when scaling back hydrogen plans.", "s": [9]},
-    {"t": "Its iron ore is mostly used in coal-based blast furnaces, so customer emissions far exceed its own.", "s": [10]}
+    {
+      "t": "Pushed back its Real Zero target date by a year.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Axed 700 jobs in 2024 when scaling back hydrogen plans.",
+      "s": [
+        8
+      ]
+    },
+    {
+      "t": "Its iron ore is mostly used in coal-based blast furnaces, so customer emissions far exceed its own.",
+      "s": [
+        9
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "Founded and chaired by Andrew Forrest.", "s": [3]}]
+    "points": [
+      {
+        "t": "Founded and chaired by Andrew Forrest.",
+        "s": [
+          3
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [7, 8, 9, 13],
+  "sdgs": [
+    7,
+    8,
+    9,
+    13
+  ],
   "references": [
-    {"author": "RenewEconomy", "year": "2025", "title": "Fortescue says rapid push to real zero is paying dividends as technology costs tumble", "url": "https://reneweconomy.com.au/fortescue-says-rapid-push-to-real-zero-is-paying-dividends-as-technology-costs-tumble/amp/"},
-    {"author": "Hydrogen Central", "year": "2025", "title": "Fortescue winds back mentions of hydrogen from climate report after axing major projects", "url": "https://hydrogen-central.com/fortescue-winds-back-mentions-of-hydrogen-from-climate-report-after-axing-major-projects-in-queensland-alaska/"},
-    {"author": "RenewEconomy", "year": "2024", "title": "Andrew Forrest concedes he won't meet green hydrogen targets, but still focused on real zero", "url": "https://reneweconomy.com.au/andrew-forrest-concedes-he-wont-meet-green-hydrogen-targets-but-still-focused-on-real-zero/amp/"},
-    {"author": "RenewEconomy", "year": "2026", "title": "Fortescue achieves first hot metal using electric smelting", "url": "https://reneweconomy.com.au/fortescue-achieves-first-hot-metal-using-electric-smelting-as-it-seeks-to-solve-pilbara-green-iron-puzzle/amp/"},
-    {"author": "Fortescue", "year": "2026", "title": "Real Zero", "url": "https://fortescue.com/en/real-zero"},
-    {"author": "Quartr", "year": "2026", "title": "Fortescue (FMG) Q4 2026 update summary", "url": "https://quartr.com/events/fortescue-limited-fmg-q4-2026-tu_3g3ytVns"},
-    {"author": "Australian Mining", "year": "2025", "title": "Fortescue unveils zero emissions roadmap", "url": "https://www.australianmining.com.au/fortescue-unveils-zero-emissions-roadmap/"},
-    {"author": "AllMind", "year": "2026", "title": "Fortescue advances decarbonisation strategy", "url": "https://allmind.ai/news/a7fdf03f65096f9c9b72a9eefeec88f904a8f97ad0f35a65f1bbcec38b134e62"},
-    {"author": "AAP", "year": "2024", "title": "Trucks, trains and dozers drive Fortescue's 'real zero'", "url": "https://aapnews.aap.com.au/news/trucks-trains-and-dozers-drive-fortescue-s-real-zero"},
-    {"author": "Australian Associated Press (via inkl)", "year": "2025", "title": "Mining boss skewers Trump over moves against renewables", "url": "https://www.inkl.com/news/mining-boss-skewers-trump-over-moves-against-renewables"}
+    {
+      "author": "RenewEconomy",
+      "year": "2025",
+      "title": "Fortescue says rapid push to real zero is paying dividends as technology costs tumble",
+      "url": "https://reneweconomy.com.au/fortescue-says-rapid-push-to-real-zero-is-paying-dividends-as-technology-costs-tumble/amp/"
+    },
+    {
+      "author": "Hydrogen Central",
+      "year": "2025",
+      "title": "Fortescue winds back mentions of hydrogen from climate report after axing major projects",
+      "url": "https://hydrogen-central.com/fortescue-winds-back-mentions-of-hydrogen-from-climate-report-after-axing-major-projects-in-queensland-alaska/"
+    },
+    {
+      "author": "RenewEconomy",
+      "year": "2024",
+      "title": "Andrew Forrest concedes he won't meet green hydrogen targets, but still focused on real zero",
+      "url": "https://reneweconomy.com.au/andrew-forrest-concedes-he-wont-meet-green-hydrogen-targets-but-still-focused-on-real-zero/amp/"
+    },
+    {
+      "author": "RenewEconomy",
+      "year": "2026",
+      "title": "Fortescue achieves first hot metal using electric smelting",
+      "url": "https://reneweconomy.com.au/fortescue-achieves-first-hot-metal-using-electric-smelting-as-it-seeks-to-solve-pilbara-green-iron-puzzle/amp/"
+    },
+    {
+      "author": "Fortescue",
+      "year": "2026",
+      "title": "Real Zero",
+      "url": "https://fortescue.com/en/real-zero"
+    },
+    {
+      "author": "Quartr",
+      "year": "2026",
+      "title": "Fortescue (FMG) Q4 2026 update summary",
+      "url": "https://quartr.com/events/fortescue-limited-fmg-q4-2026-tu_3g3ytVns"
+    },
+    {
+      "author": "Australian Mining",
+      "year": "2025",
+      "title": "Fortescue unveils zero emissions roadmap",
+      "url": "https://www.australianmining.com.au/fortescue-unveils-zero-emissions-roadmap/"
+    },
+    {
+      "author": "AAP",
+      "year": "2024",
+      "title": "Trucks, trains and dozers drive Fortescue's 'real zero'",
+      "url": "https://aapnews.aap.com.au/news/trucks-trains-and-dozers-drive-fortescue-s-real-zero"
+    },
+    {
+      "author": "Australian Associated Press (via inkl)",
+      "year": "2025",
+      "title": "Mining boss skewers Trump over moves against renewables",
+      "url": "https://www.inkl.com/news/mining-boss-skewers-trump-over-moves-against-renewables"
+    }
   ]
 }

@@ -9,8 +9,7 @@
     "t": "Australia's largest toll road operator, also running roads in North America. It met its 2030 operational emissions target years early, but its roads carry heavy car traffic and it has not had its targets revalidated.",
     "s": [
       1,
-      2,
-      3
+      2
     ]
   },
   "does": "Builds, owns and operates toll roads in Sydney, Melbourne, Brisbane, the Washington DC area and Montreal.",
@@ -24,7 +23,7 @@
       "t": "Strong progress on its own small operational footprint, but its business relies on car travel, and its science-based targets have lapsed pending new standards.",
       "s": [
         1,
-        2
+        3
       ]
     }
   },
@@ -32,26 +31,26 @@
     "target": {
       "t": "Cut scope 1 and 2 emissions 50% by 2030 and reach net zero across scopes 1, 2 and 3 by 2050",
       "s": [
-        4
+        3
       ]
     },
     "points": [
       {
         "t": "Reached its 2030 scope 1 and 2 target seven years early, with a 56% cut by FY23.",
         "s": [
-          3
+          2
         ]
       },
       {
         "t": "Its 2030 targets were validated by SBTi in 2020 but have not been revalidated within the required five years.",
         "s": [
-          2
+          1
         ]
       },
       {
         "t": "Estimates and reports the emissions from customer travel on its roads.",
         "s": [
-          4
+          3
         ]
       }
     ]
@@ -60,13 +59,13 @@
     {
       "t": "Engaged 157 major suppliers to report emissions through CDP.",
       "s": [
-        4
+        3
       ]
     },
     {
       "t": "Uses power purchase agreements and renewable certificates to cut electricity emissions.",
       "s": [
-        5
+        4
       ]
     }
   ],
@@ -82,7 +81,7 @@
       {
         "t": "Created a Sustainability Steering Committee of senior executives in May 2025.",
         "s": [
-          2
+          1
         ]
       }
     ]
@@ -94,12 +93,6 @@
     13
   ],
   "references": [
-    {
-      "author": "Transurban",
-      "year": "2025",
-      "title": "ESG benchmarking",
-      "url": "https://www.transurban.com/investor-centre/environmental-social-governance/esg-benchmarking"
-    },
     {
       "author": "Transurban",
       "year": "2025",
