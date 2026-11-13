@@ -1,0 +1,129 @@
+{
+  "slug": "stockland",
+  "headquarters": "Sydney, NSW",
+  "founded": "1952",
+  "employees": "1,561",
+  "website": "https://www.stockland.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's largest property groups, building master-planned communities, apartments and retirement living, and owning shopping centres, offices and logistics sites. It reached net zero operational emissions in 2025, mostly through rooftop solar and renewable power.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Develops housing estates and land lease communities, and owns and manages town centres, workplaces and logistics properties across Australia.",
+  "flags": [],
+  "rating": {
+    "climate": "A",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Met its net zero scope 1 and 2 target in 2025 with only a small amount of offsets, and has set targets for scope 3 emissions too.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2025 (achieved), halve the intensity of its most material scope 3 emissions by 2030, and net zero across all scopes by 2050",
+      "s": [
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached net zero scope 1 and 2 emissions in December 2025 and kept that position through FY2026.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Got there mainly by installing about 75,000 rooftop solar panels on more than 50 buildings and buying renewable electricity, retiring only a small amount of nature-based offsets.",
+        "s": [
+          2,
+          5
+        ]
+      },
+      {
+        "t": "Is one of few property groups with a target for scope 3 emissions.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Delivered 10,000 affordable homes, with a third bought by first-home buyers.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Was named a global sector leader by GRESB and was on the CDP A list from 2016 to 2020.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2026",
+      "title": "Stockland 2026 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/stockland/2026/annual-report"
+    },
+    {
+      "author": "The Fifth Estate",
+      "year": "2026, February",
+      "title": "Stockland achieves net zero scope 1 and 2 emissions: here's how",
+      "url": "https://thefifthestate.com.au/business/investment-deals/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how/"
+    },
+    {
+      "author": "Stockland",
+      "year": "n.d.",
+      "title": "Our ESG strategy",
+      "url": "https://stockland.com.au/sustainability/esg-strategy"
+    },
+    {
+      "author": "World Green Building Council",
+      "year": "n.d.",
+      "title": "Stockland Corporation Ltd",
+      "url": "https://worldgbc.org/signatory/stockland-corporation-ltd/"
+    },
+    {
+      "author": "Pulse",
+      "year": "2026, February 17",
+      "title": "Stockland achieves net zero scope 1 and 2 emissions",
+      "url": "https://www.pulse.bot/climatetech/news/stockland-achieves-net-zero-scope-1-and-2-emissions-heres-how-dc932f48-ec3b-4bf0-a0b7-679e2fdc33c9/"
+    },
+    {
+      "author": "Quartr",
+      "year": "2026",
+      "title": "Stockland (SGP) H2 2026 earnings summary",
+      "url": "https://quartr.com/events/stockland-sgp-h2-2026_FsTiJxMP"
+    },
+    {
+      "author": "Stockland",
+      "year": "2023",
+      "title": "Climate transition action plan 2023",
+      "url": "https://modernslavery.stockland.com.au/globalassets/esg/fy23/stockland-climate-transition-action-plan-2023.pdf"
+    }
+  ]
+}

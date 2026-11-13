@@ -1,0 +1,124 @@
+{
+  "slug": "sonic-healthcare",
+  "headquarters": "Sydney, NSW",
+  "founded": "1987",
+  "employees": "42,000+",
+  "website": "https://www.sonichealthcare.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of the world's largest medical diagnostics companies, running pathology labs and radiology clinics in Australia, Europe, the UK and the US. It is ahead of schedule on its 2030 target to cut operational emissions.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Provides pathology testing, radiology and medical imaging, and runs GP clinics, through brands such as Douglass Hanly Moir and Sullivan Nicolaides in Australia.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A clear target to cut operational emissions that it is ahead on, and has met its gender target for senior executives, though its scope 3 emissions are much larger and still rising.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 43% by 2030 from FY2021, source 80% of energy from certified renewables by 2030, and reach net zero by 2050",
+      "s": [
+        3,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 27% from FY2021 in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Aims to get 80% of its global energy from certified renewable sources by 2030.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Its scope 3 emissions are more than three times its scope 1 and 2 emissions.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Met its 40:40:20 gender target at senior executive level.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Offers employee assistance programs to almost 99% of its workforce.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Has no target for its scope 3 emissions.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    5,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Sonic Healthcare Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/sonic-healthcare/2024/sustainability-report"
+    },
+    {
+      "author": "Sonic Healthcare",
+      "year": "2025, November 20",
+      "title": "2025 annual general meeting [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s7yc30gnskbc.pdf"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "Sonic Healthcare",
+      "url": "https://ditchcarbon.com/organizations/3342"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Sonic Healthcare climate targets",
+      "url": "https://tracenable.com/company/sonic-healthcare/climate-targets"
+    },
+    {
+      "author": "Sonic Healthcare",
+      "year": "2023",
+      "title": "Sustainability report 2023",
+      "url": "https://tdlpathology.com/media/vr0auus3/sr_2023_shl_complete.pdf"
+    }
+  ]
+}

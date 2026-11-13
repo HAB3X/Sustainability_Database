@@ -1,0 +1,118 @@
+{
+  "slug": "pls-group",
+  "headquarters": "Perth, WA",
+  "founded": "2005",
+  "employees": "",
+  "website": "https://pls.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Formerly Pilbara Minerals, a major lithium miner whose Pilgangoora operation in the Pilbara is one of the world's largest hard rock lithium mines. It is moving its power off diesel, though its emissions are still mainly from fossil fuels.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Mines and processes spodumene concentrate, a lithium-bearing mineral used to make batteries, at Pilgangoora in Western Australia, and owns the Colina project in Brazil.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Supplies a key battery mineral and is cutting emissions by replacing diesel power, but its net zero ambition is vague and mining has a large land footprint.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero emissions ambition in the decade starting 2040",
+      "s": [
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut power-related emissions intensity 20% and absolute scope 1 and 2 emissions 7.1% in FY2025.",
+        "s": [
+          1,
+          2
+        ]
+      },
+      {
+        "t": "Replaced much of its diesel power with gas and energised a battery energy storage system at Pilgangoora.",
+        "s": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Women hold 33.3% of executive roles.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Its injury rate fell to 2.79 in FY2025.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net zero goal is an ambition for the 2040s rather than a fixed target.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    8,
+    9
+  ],
+  "references": [
+    {
+      "author": "PLS",
+      "year": "2025, August 25",
+      "title": "FY25 full year results [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n81bkwlmq7jj.pdf"
+    },
+    {
+      "author": "Woodside Energy",
+      "year": "2026, July 15",
+      "title": "Pluto gas powering Western Australian critical mineral production",
+      "url": "https://www.woodside.com/media-centre/news-stories/story/pluto-gas-powering-western-australian-critical-mineral"
+    },
+    {
+      "author": "PLS",
+      "year": "2025, May 22",
+      "title": "Stage 1 of Power Strategy complete at Pilgangoora",
+      "url": "https://pls.com/?p=6296"
+    },
+    {
+      "author": "PLS",
+      "year": "2026",
+      "title": "Annual report 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/07331p4vgk5jjk.pdf"
+    },
+    {
+      "author": "InvestSMART",
+      "year": "2025",
+      "title": "Pilbara Minerals FY25 full year results",
+      "url": "https://investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-pls/2408747"
+    }
+  ]
+}

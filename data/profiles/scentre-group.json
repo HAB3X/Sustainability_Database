@@ -1,0 +1,123 @@
+{
+  "slug": "scentre-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "2014",
+  "employees": "2,799",
+  "website": "https://www.scentregroup.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Owns and runs 42 Westfield shopping centres in Australia and New Zealand. It beat its 2025 emissions goal and aims for net zero operations by 2030 at the centres it fully owns.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Owns, develops and manages Westfield shopping centres, such as Westfield Bondi Junction, Sydney, Chermside and Southland, often in joint ventures with other investors.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has cut its operational emissions faster than planned and buys renewable power, but its net zero goal leaves out scope 3 emissions and centres it only part-owns.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by 2030 across wholly-owned Westfield centres",
+      "s": [
+        2,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 57% since 2014 across wholly-owned centres, beating its 50% target for 2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Signed a deal to power its Queensland centres with 100% renewable electricity from 2025, after moving its New Zealand centres in 2022.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "More than doubled its rooftop solar capacity to 12.2 megawatts in 2023.",
+        "s": [
+          5
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Women hold 50% of board seats.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Reported a 96% employee engagement score in 2025.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net zero target does not cover scope 3 emissions, such as those from tenants.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    12
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Scentre Group 2025 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/scentre-group/2025/annual-report"
+    },
+    {
+      "author": "Scentre Group",
+      "year": "2026, February 24",
+      "title": "2025 full year results [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20260224/pdf/06wng9ld31xkp4.pdf"
+    },
+    {
+      "author": "Scentre Group",
+      "year": "n.d.",
+      "title": "Energy",
+      "url": "https://www.scentregroup.com/sustainability/sustainability-priorities/environment/energy"
+    },
+    {
+      "author": "Scentre Group",
+      "year": "2022, August 2",
+      "title": "Switching to 100% renewable electricity in Queensland",
+      "url": "https://www.scentregroup.com/sustainability/our-stories/switching-to-100-renewable-electricity-in-queensland"
+    },
+    {
+      "author": "Westfield",
+      "year": "2024",
+      "title": "Our sustainability progress",
+      "url": "https://www.westfield.com.au/plentyvalley/news/5vh8tEcxwpy9rPfCX6Ey8z/responsible-business-report-2023-sustainability-progress"
+    }
+  ]
+}

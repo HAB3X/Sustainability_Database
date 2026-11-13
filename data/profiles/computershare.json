@@ -1,0 +1,110 @@
+{
+  "slug": "computershare",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1978",
+  "employees": "",
+  "website": "https://www.computershare.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global share registry and financial administration company that keeps records for listed companies, employee share plans and mortgage servicing. Its net zero targets are validated by the Science Based Targets initiative.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Runs share registers, employee share plans, corporate trust services and shareholder communications for companies around the world.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Science-based targets covering all scopes, with strong cuts in operational emissions, but supply chain emissions are rising and some reduction areas are behind target.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero by 2042; cut scope 1 and 2 emissions 89.3% and scope 3 emissions 32.5% by 2033, validated by the SBTi",
+      "s": [
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Its near-term and net zero targets were validated by the Science Based Targets initiative in July 2024.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Cut scope 1 and 2 emissions by about 66% from its FY2021 baseline by 2024.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Scope 3 emissions were higher in 2024 than in its 2023 baseline year.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Has assessed its 200 largest suppliers on net zero progress.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Links ESG targets to executive pay.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Is behind its reduction targets for procurement and for travel and commuting.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Computershare Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/computershare/2025/sustainability-report"
+    },
+    {
+      "author": "Computershare",
+      "year": "n.d.",
+      "title": "Environment",
+      "url": "https://www.computershare.com/corporate/about-us/esg/environment"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2024",
+      "title": "Computershare climate targets",
+      "url": "https://tracenable.com/company/computershare/climate-targets"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "gpt-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "1971",
+  "employees": "",
+  "website": "https://www.gpt.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A diversified property group that owns and manages offices, shopping centres such as Melbourne Central and Highpoint, and logistics sites. All the assets it owns and manages are certified carbon neutral, though this relies partly on offsets.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Owns, manages and develops retail, office and logistics property across Australia, and runs wholesale property funds for other investors.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "An early leader on carbon neutral buildings, but carbon neutral claims combine emissions cuts with offsets, and its focus has been on operational emissions.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Carbon neutral operations for all GPT managed assets (achieved in 2024) and carbon neutral base building operations for all GPT assets by 2030",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "All assets it owns and manages are certified carbon neutral under Climate Active.",
+        "s": [
+          1,
+          4
+        ]
+      },
+      {
+        "t": "Says carbon neutral means cutting emissions where possible and offsetting the rest.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Has certified some new developments as carbon neutral for their upfront building emissions.",
+        "s": [
+          5
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Many of its office buildings run on 100% renewable electricity.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Carbon neutral certification depends partly on buying carbon offsets rather than cutting emissions.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "GPT Group",
+      "year": "n.d.",
+      "title": "Sustainability",
+      "url": "https://sustainability.gpt.com.au"
+    },
+    {
+      "author": "GPT Group",
+      "year": "n.d.",
+      "title": "Environment",
+      "url": "https://sustainability.gpt.com.au/environment/"
+    },
+    {
+      "author": "GPT Group",
+      "year": "2025",
+      "title": "Climate and nature disclosure statement 2025",
+      "url": "https://sustainability.gpt.com.au/wp-content/uploads/2025/02/GPT0046-GPT-CNDS25_PFO_Web.pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2025",
+      "title": "2 Park Street public disclosure statement",
+      "url": "https://www.climateactive.org.au/sites/default/files/2025-11/2%20Park%20St%20PDS%20v4..pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2025",
+      "title": "Upfront carbon neutral PDS: 2-22 Wattlebird Court, Berrinba",
+      "url": "https://www.climateactive.org.au/sites/default/files/2025-09/Upfront_Carbon_Neutral_PDS_GBCA_2-22_Wattlebird_Court_Berrinba_Queensland.pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2024",
+      "title": "32 Smith Street, Parramatta public disclosure statement",
+      "url": "https://climateactive.org.au/sites/default/files/2024-12/NABERS%20PDS%202024-25%20-%2032%20Smith%20Street%2C%20Parramatta.pdf"
+    }
+  ]
+}

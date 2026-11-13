@@ -1,0 +1,130 @@
+{
+  "slug": "nextdc",
+  "headquarters": "Brisbane, QLD",
+  "founded": "2010",
+  "employees": "381",
+  "website": "https://www.nextdc.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest independent data centre operator, with sites in Brisbane, Canberra, Melbourne, Perth, Sydney and Port Hedland. Demand for AI is pushing its electricity use up fast, and it only confirmed a net zero target in 2026.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Builds and runs data centres where businesses, cloud providers and governments house their servers and connect to networks.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Efficient data centre design and good waste recycling, but a late, distant net zero target for its own operations and a low share of renewable electricity.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by 2050, with a climate transition plan due in FY2027",
+      "s": [
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Confirmed a net zero scope 1 and 2 target for 2050 in FY2026.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Renewable electricity made up about 19% of its supply in FY2024.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Its power usage effectiveness was close to its 1.40 target, better than the industry average of about 1.7.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Diverted about 72% of waste from landfill in FY2025.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "S1 Sydney was Australia's first data centre to gain TRUE zero waste certification.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Reported zero fatalities across its sites and construction projects in FY2025.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Says its path to net zero will not be smooth as customer demand for power grows fast.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    12
+  ],
+  "references": [
+    {
+      "author": "NEXTDC",
+      "year": "2025",
+      "title": "FY25 environmental, social and governance report",
+      "url": "https://nextdc.com/hubfs/ASX%20Announcements/FY25%20Environmental%2c%20Social%20and%20Governance%20Report.pdf"
+    },
+    {
+      "author": "NEXTDC",
+      "year": "2026",
+      "title": "FY26 environmental, social and governance report",
+      "url": "https://bulletin.webull.com/qbd/announcement/20260827/499501109/2234b1a4e7bedddd1cc72f9c725e02f2.pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2026",
+      "title": "NEXTDC FY24 public disclosure statement",
+      "url": "https://www.climateactive.org.au/sites/default/files/2026-02/FY24%20NEXTDC%20PDS%20-%20Organisation%20vA.3%20%281%29.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "NEXTDC Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/nextdc/2025/esg-report"
+    },
+    {
+      "author": "NEXTDC",
+      "year": "2023",
+      "title": "FY23 environmental, social and governance report",
+      "url": "https://www.nextdc.com/hubfs/ASX%20Announcements/2597210-%20NXT%20-%20FY23%20Environmental%2C%20Social%20%26%20Governance%20Report.pdf"
+    }
+  ]
+}
