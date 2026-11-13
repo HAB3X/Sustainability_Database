@@ -126,6 +126,14 @@
    "energy_gj": 31599452,
    "rank": 35
   },
+  "apa-group": {
+   "name": "APA INFRASTRUCTURE LIMITED",
+   "abn": "89 009 666 700",
+   "scope1": 1862642,
+   "scope2": 150470,
+   "energy_gj": 23922231,
+   "rank": 37
+  },
   "woolworths-group": {
    "name": "WOOLWORTHS GROUP LIMITED",
    "abn": "88 000 014 675",
@@ -165,6 +173,14 @@
    "scope2": 468676,
    "energy_gj": 17504002,
    "rank": 56
+  },
+  "coronado-global-resources": {
+   "name": "CORONADO AUSTRALIA HOLDINGS PTY LTD",
+   "abn": "23 623 524 989",
+   "scope1": 1093184,
+   "scope2": 158829,
+   "energy_gj": 5559608,
+   "rank": 57
   },
   "stanmore-resources": {
    "name": "STANMORE RESOURCES LIMITED",

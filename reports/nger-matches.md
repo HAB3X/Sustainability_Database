@@ -1,6 +1,6 @@
 # Government emissions data (2024–25)
 
-Read 398 reporting companies and matched 89 to listed companies.
+Read 398 reporting companies and matched 91 to listed companies.
 
 ## Biggest reporters not matched to a listed company
 
@@ -27,7 +27,6 @@ Many are private or government owned. If one is a listed company (or a subsidiar
 - SHELL ENERGY HOLDINGS AUSTRALIA LIMITED (2,442,364 t)
 - PEABODY AUSTRALIA HOLDCO PTY LTD (2,304,210 t)
 - CONOCOPHILLIPS AUSTRALIA OPERATIONS PTY LTD (2,206,877 t)
-- APA INFRASTRUCTURE LIMITED (2,013,112 t)
 - QGC MIDSTREAM INVESTMENTS PTY LTD (1,861,809 t)
 - EXXONMOBIL AUSTRALIA PTY LTD (1,804,521 t)
 - ADBRI PTY LIMITED (1,699,166 t)
@@ -42,7 +41,6 @@ Many are private or government owned. If one is a listed company (or a subsidiar
 - KESTREL COAL GROUP PTY LTD (1,416,829 t)
 - NSW ELECTRICITY NETWORKS OPERATIONS HOLDINGS PTY LIMITED (1,385,682 t)
 - ENERGY QUEENSLAND LIMITED (1,267,471 t)
-- CORONADO AUSTRALIA HOLDINGS PTY LTD (1,252,013 t)
 - VEOLIA HOLDINGS AUSTRALIA PTY LTD (1,103,838 t)
 - BANPU AUSTRALIA CO. PTY LTD (1,081,536 t)
 - NEWMONT INTERNATIONAL HOLDINGS PTY LTD (1,041,224 t)
@@ -86,3 +84,5 @@ Many are private or government owned. If one is a listed company (or a subsidiar
 - MELBOURNE WATER CORPORATION (397,645 t)
 - SILICON METAL COMPANY OF AUSTRALIA PTY LTD (384,576 t)
 - CSR PTY LTD (380,146 t)
+- KARARA MINING LIMITED (370,094 t)
+- METRO TRAINS AUSTRALIA PTY LTD (363,586 t)
