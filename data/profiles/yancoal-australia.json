@@ -1,0 +1,129 @@
+{
+  "slug": "yancoal-australia",
+  "headquarters": "Sydney, NSW",
+  "founded": "2004",
+  "employees": "3,828",
+  "website": "https://www.yancoal.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's largest coal producers, majority owned by China's Yankuang Energy Group and listed in Sydney and Hong Kong. It produced 67 million tonnes of run-of-mine coal in 2025.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Owns, runs or has stakes in thermal and metallurgical coal mines in New South Wales, Queensland and Western Australia, including Moolarben, Mount Thorley Warkworth and Hunter Valley Operations, and manages mines for its majority shareholder.",
+  "flags": [
+    {
+      "label": "Thermal coal",
+      "level": "high",
+      "note": "Most of its production is thermal coal",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "E",
+    "environment": "D",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A large and growing coal producer with weak climate commitments in the sources we checked and climate lobbying rated among the worst in Australia.",
+      "s": [
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions reduction target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Raised run-of-mine coal production 7% to 67 million tonnes in 2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Reports sustainability progress under its P4 Change 4 Tomorrow strategy.",
+        "s": [
+          1
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Contributed $5.2 billion in direct economic value and $2.68 million to community programs in 2025.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "InfluenceMap rated its climate policy engagement E+.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    8
+  ],
+  "references": [
+    {
+      "author": "Yancoal Australia",
+      "year": "2026",
+      "title": "P4 report 2025",
+      "url": "https://www.yancoal.com.au/wp-content/uploads/2026/04/Yancoal-P4-Report-2025.pdf"
+    },
+    {
+      "author": "Bulletin Express",
+      "year": "2026, February 25",
+      "title": "Yancoal Australia releases 2025 financial and production results",
+      "url": "https://www.itiger.com/news/1171159474"
+    },
+    {
+      "author": "Yancoal Australia",
+      "year": "2026",
+      "title": "Annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20260423/pdf/06ysxlfpft1brn.pdf"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Yancoal Australia Ltd 2025 P4 report",
+      "url": "https://www.sustainabilityreports.com/yancoal-australia/2025/p4-report"
+    }
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band E+, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      4
+    ]
+  }
+}

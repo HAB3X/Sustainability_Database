@@ -1,0 +1,200 @@
+{
+  "slug": "whitehaven-coal",
+  "headquarters": "Sydney, NSW",
+  "founded": "1999",
+  "employees": "3,349",
+  "website": "https://whitehavencoal.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A coal miner that grew sharply after buying the Blackwater and Daunia mines in Queensland in 2024, lifting its production by 60%. It is one of three Australian companies responsible for most of the emissions from fossil fuel expansion plans held by typical super funds.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines thermal coal at Maules Creek, Narrabri and other mines in the Gunnedah Basin of New South Wales, and metallurgical (steelmaking) coal at Blackwater and Daunia in Queensland. It is pursuing projects such as Narrabri Stage 3 and Winchester South.",
+  "flags": [
+    {
+      "label": "Thermal coal",
+      "level": "high",
+      "note": "Mines and sells thermal coal from its New South Wales mines, and is developing new coal projects",
+      "s": [
+        1,
+        4
+      ],
+      "expansion": {
+        "t": "Named by Market Forces among companies with the biggest coal, oil and gas expansion plans",
+        "s": [
+          3
+        ]
+      }
+    }
+  ],
+  "rating": {
+    "climate": "E",
+    "environment": "D",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Its only climate target is an intensity target set to meet legal obligations, met partly with carbon credits, while it expands coal production.",
+      "s": [
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut net scope 1 emissions intensity 32% by FY2030 (from FY2023), in line with its Safeguard Mechanism obligations, using site abatement and carbon credits",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Its target covers emissions intensity at four mines and will be met partly with carbon credits.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Has no target for scope 3 emissions from burning the coal it sells.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Lifted run-of-mine production 60% to 39.1 million tonnes in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "An independent analysis warns its Safeguard liabilities will grow because of methane at Narrabri and rising diesel use.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "n",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Says scope 2 emissions from its New South Wales operations count as zero because it buys certified carbon neutral electricity.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Its legacy business recorded its best injury rate, 3.3, in FY2024.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Market Forces named it, with Woodside and Santos, as responsible for most projected emissions from fossil fuel expansion plans in typical super fund portfolios.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "InfluenceMap rated its climate policy engagement E-, among the worst in Australia.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [
+    {
+      "t": "Women made up 21.7% of employees in FY2025.",
+      "s": [
+        9
+      ]
+    }
+  ],
+  "sdgs": [
+    7,
+    8
+  ],
+  "references": [
+    {
+      "author": "Whitehaven Coal",
+      "year": "2025",
+      "title": "Sustainability report 2025",
+      "url": "https://whitehavencoal.com.au/wp-content/uploads/2025/09/WHC_SR2025_FINAL2_WEB.pdf"
+    },
+    {
+      "author": "Mining Magazine",
+      "year": "2025",
+      "title": "Whitehaven boasts soaring coal production",
+      "url": "https://miningmagazine.com.au/whitehaven-boasts-soaring-coal-production/"
+    },
+    {
+      "author": "Market Forces",
+      "year": "n.d.",
+      "title": "The Climate Wreckers Index",
+      "url": "https://www.marketforces.org.au/campaigns/super/climatewreckersindex/"
+    },
+    {
+      "author": "Whitehaven Coal",
+      "year": "n.d.",
+      "title": "Climate",
+      "url": "https://whitehavencoal.com.au/climate"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Whitehaven Coal Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/whitehaven-coal/2025/annual-report"
+    },
+    {
+      "author": "Climate Energy Finance and CarbonBridge",
+      "year": "2025, December 19",
+      "title": "Whitehaven climate risk assessment",
+      "url": "https://climateenergyfinance.org/wp-content/uploads/2025/12/CarbonBridge-and-CEF_Whitehaven-Climate-Risk-Assessment-Report_19Dec2025.pdf"
+    },
+    {
+      "author": "Whitehaven Coal",
+      "year": "2024, September 25",
+      "title": "Whitehaven Coal's sustainability report 2024",
+      "url": "https://whitehavencoal.com.au/whitehaven-coals-sustainability-report-2024/"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Anti-climate voices within corporate Australia dominating policy debate",
+      "url": "https://influencemap.org/pressrelease/Anti-climate-Voices-within-Corporate-Australia-Dominating-Policy-Debate-f7828213102216b568f5cb51e73cdf00"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Whitehaven Coal Ltd 2025 sustainability report (summary)",
+      "url": "https://www.sustainabilityreports.com/whitehaven-coal/2025/sustainability-report"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
+    }
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band E-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      10
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "aurizon-holdings",
+  "headquarters": "Brisbane, QLD",
+  "founded": "2010",
+  "employees": "",
+  "website": "https://www.aurizon.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major Australian rail freight operator, which hauls coal, iron ore, grain and other bulk goods, and runs the Central Queensland Coal Network. Coal haulage is a big part of its earnings, and it is working to move more freight from road to rail.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs freight trains for coal, iron ore, minerals and farm products, and owns and manages the Central Queensland Coal Network rail lines.",
+  "flags": [
+    {
+      "label": "Thermal coal",
+      "level": "medium",
+      "note": "Coal haulage is a significant part of its earnings",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "A credible operational net zero goal with renewable power deals and battery train trials, but heavy dependence on hauling coal.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero operational (scope 1 and 2) emissions by 2050",
+      "s": [
+        2,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Partnered with BHP to move copper freight in South Australia from road to rail.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Signed a deal with CleanCo to power the Central Queensland Coal Network with renewable electricity.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Built Australia's first battery-powered freight locomotive as a prototype.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions were about 974,000 tonnes in 2025.",
+        "s": [
+          5
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "One freight train can replace many semi-trailer trucks, cutting road emissions.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its target does not cover scope 3 emissions.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Aurizon Holdings Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/aurizon-holdings/2025/sustainability-report"
+    },
+    {
+      "author": "Queensland Government",
+      "year": "2025, November 11",
+      "title": "Media statement: CleanCo and Aurizon partnership",
+      "url": "https://statements.qld.gov.au/statements/103901"
+    },
+    {
+      "author": "KnowESG",
+      "year": "2026",
+      "title": "Aurizon Holdings Ltd ESG ratings",
+      "url": "https://knowesg.com/esg-ratings/aurizon-holdings-ltd"
+    },
+    {
+      "author": "Mining Magazine",
+      "year": "2025, November 13",
+      "title": "New partnership to lower emissions for Queensland exports",
+      "url": "https://miningmagazine.com.au/new-partnership-to-lower-emissions-for-queensland-exports/"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Aurizon Holdings climate targets and emissions",
+      "url": "https://tracenable.com/company/aurizon-holdings/climate-targets"
+    },
+    {
+      "author": "Aurizon",
+      "year": "2023",
+      "title": "Sustainability report 2023",
+      "url": "https://m.marketscreener.com/quote/stock/AURIZON-HOLDINGS-LIMITED-12081981/news/Aurizon-Full-report-44986457/"
+    }
+  ]
+}

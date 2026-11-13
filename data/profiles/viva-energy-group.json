@@ -1,0 +1,147 @@
+{
+  "slug": "viva-energy-group",
+  "headquarters": "Melbourne, VIC",
+  "founded": "",
+  "employees": "",
+  "website": "https://www.vivaenergy.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Owns the Geelong oil refinery, one of Australia's two remaining refineries, and supplies Shell-branded fuel and runs convenience stores. The refinery makes up almost all of its own emissions, and its target for the refinery is weak.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Refines crude oil at Geelong, imports and distributes fuels, supplies Shell-branded service stations, and runs convenience stores.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "high",
+      "note": "Refines crude oil and sells petrol, diesel and jet fuel",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Net zero targets for its smaller businesses, but only a 10% intensity cut for the refinery that produces almost all its emissions, and that intensity had risen by 2023.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2030 for non-refining operations, a 10% cut in Geelong Refinery emissions intensity by 2030 (from 2019), and an ambition for net zero scope 1 and 2 by 2050",
+      "s": [
+        2,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "The Geelong Refinery produces 97% of its scope 1 and 2 emissions.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "The World Benchmarking Alliance found its emissions intensity had risen 3% from 2019 despite its target, and that it has no scope 3 target.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Plans to offset emissions from its proposed gas import terminal.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "p",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Uses mostly recycled water at the Geelong Refinery.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "The refinery's energy management system is ISO 50001 certified.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its targets do not cover emissions from the fuel it sells, which are far larger than its own.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    12
+  ],
+  "references": [
+    {
+      "author": "Viva Energy",
+      "year": "2026",
+      "title": "Annual report 2025",
+      "url": "https://www.vivaenergy.com.au/ArticleDocuments/1492/Viva Energy 2025 Annual Report.pdf.aspx"
+    },
+    {
+      "author": "Fuels and Lubes",
+      "year": "2021",
+      "title": "Australia's Viva Energy announces net-zero ambition",
+      "url": "https://fuelsandlubes.com/?p=179138"
+    },
+    {
+      "author": "Viva Energy",
+      "year": "2023",
+      "title": "Sustainability report 2022",
+      "url": "https://www.vivaenergy.com.au/ArticleDocuments/1241/Viva Energy SR 2022 FINAL.pdf.aspx"
+    },
+    {
+      "author": "World Benchmarking Alliance",
+      "year": "2023",
+      "title": "Viva Energy Group assessment",
+      "url": "https://assets.worldbenchmarkingalliance.org/app/uploads/2023/05/Viva-Energy-Group.pdf"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2025",
+      "title": "Viva Energy Avgas FY24 public disclosure statement",
+      "url": "https://www.climateactive.org.au/sites/default/files/2025-09/FINAL%20-%20Viva%20Energy%20-%20Avgas%20%20-%20FY24%20-%20SIGNED.pdf"
+    },
+    {
+      "author": "Viva Energy",
+      "year": "n.d.",
+      "title": "Gas Terminal Project: greenhouse gases",
+      "url": "https://www.vivaenergy.com.au/energy-hub/gas-terminal-project/approvals-process-and-ees/greenhouse-gases"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "orica",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1874",
+  "employees": "",
+  "website": "https://www.orica.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major global maker of commercial explosives and blasting systems for mining, quarrying and construction. Its Kooragang Island plant in Newcastle cut nearly half its emissions with new nitrous oxide abatement technology.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Makes ammonium nitrate and explosives, blasting technology and mining chemicals such as sodium cyanide, with plants at Kooragang Island in New South Wales, Yarwun in Queensland and overseas.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Large verified emissions cuts at its biggest Australian plants, well ahead of its 2030 target, though its products serve coal mining among other customers.",
+      "s": [
+        1,
+        2
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut net scope 1 and 2 emissions 45% by 2030 (from 2019) and an ambition to reach net zero by 2050",
+      "s": [
+        1,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Gross scope 1 and 2 emissions were 51% below 2019 levels in 2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its Kooragang Island abatement project had removed one million tonnes of emissions by February 2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "The project cuts about 567,000 tonnes a year, 48% of the site's emissions.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Has rolled out the same technology at its Yarwun nitric acid plants in Queensland.",
+        "s": [
+          5
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Recorded zero fatalities and its lowest serious injury rate in 2025.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Was named Australia's most sustainable company for impact at the 2024 AFR Sustainability Leaders Awards.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net zero goal is described as an ambition rather than a firm target.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Orica",
+      "year": "2025, November 13",
+      "title": "Highest earnings in 13 years",
+      "url": "https://www.orica.com/resource-hub/news/2025/highest-earnings-in-13-years"
+    },
+    {
+      "author": "Clean Energy Finance Corporation",
+      "year": "2025, February 3",
+      "title": "Orica eliminates one million tonnes of greenhouse gas emissions from Newcastle site",
+      "url": "https://www.cefc.com.au/media/media-release/orica-eliminates-one-million-tonnes-of-greenhouse-gas-emissions-from-newcastle-site"
+    },
+    {
+      "author": "The Chemical Engineer",
+      "year": "2025",
+      "title": "Orica saves 1m t of emissions at Australian explosives site",
+      "url": "https://www.thechemicalengineer.com/news/orica-saves-1m-t-of-emissions-at-australian-explosives-site/"
+    },
+    {
+      "author": "Australian Manufacturing",
+      "year": "2021",
+      "title": "Orica partners with government to reduce site GHG emissions by 48%",
+      "url": "https://www.australianmanufacturing.com.au/orica-partners-with-government-to-reduce-site-ghg-emissions-by-48-using-australian-first-abatement-technology/"
+    },
+    {
+      "author": "Clean Energy Finance Corporation",
+      "year": "2025",
+      "title": "Orica slashes emissions with world-leading tech",
+      "url": "https://www.cefc.com.au/case-studies/orica-slashes-emissions-with-world-leading-tech/"
+    }
+  ]
+}

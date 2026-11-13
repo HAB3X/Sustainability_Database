@@ -1,0 +1,156 @@
+{
+  "slug": "alcoa",
+  "headquarters": "Pittsburgh, Pennsylvania, USA (Australian operations based in Perth)",
+  "founded": "1888",
+  "employees": "",
+  "website": "https://www.alcoa.com/australia",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A US aluminium company whose Australian arm mines bauxite in Western Australia's Northern Jarrah Forest and refines it into alumina, about half of Australia's output. Its forest clearing and rehabilitation record are under heavy scrutiny.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines bauxite at Huntly and Willowdale and refines it into alumina at Pinjarra and Wagerup in Western Australia. Its Kwinana refinery is curtailed.",
+  "flags": [
+    {
+      "label": "Land and biodiversity",
+      "level": "high",
+      "note": "Clears jarrah forest for bauxite mining, including habitat of threatened species",
+      "s": [
+        3,
+        4
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "D",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A major emitter whose growth plans would clear more native forest, though new federal conditions cap clearing and require offsets.",
+      "s": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No Australian emissions target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Analysis of documents lodged with the WA Environmental Protection Authority estimates its expansion plans could lead to more than 1.3 billion tonnes of emissions over their life, mostly from smelting overseas.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Alumina refining is energy intensive, with emissions from refinery boilers and calciners and from diesel used in mining.",
+        "s": [
+          6
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "A 2026 federal agreement caps clearing at 800 hectares a year and lifts rehabilitation to 1,000 hectares a year by 2027.",
+      "s": [
+        7
+      ]
+    },
+    {
+      "t": "Is investing more than $15 million to 2029 in research on the Northern Jarrah Forest.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Agreed to pay $55 million to address past clearing of protected species habitat.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Critics say none of the forest it has mined over 60 years has yet met the agreed rehabilitation completion criteria.",
+      "s": [
+        9
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    15
+  ],
+  "references": [
+    {
+      "author": "Alcoa",
+      "year": "2024",
+      "title": "Pinjarra alumina refinery revised proposal: executive summary",
+      "url": "https://epa.wa.gov.au/sites/default/files/PER_documentation2/Pinjarra%20Alumina%20Refinery%20Revised%20Proposal_ERD%20Exec%20Summary.pdf"
+    },
+    {
+      "author": "Alcoa",
+      "year": "2025",
+      "title": "Annual environmental review 2024",
+      "url": "https://fr-ca.alcoa.com/australia/en/pdf/Alcoa-Annual-Environmental-Review-2024.pdf"
+    },
+    {
+      "author": "Department of Industry, Science and Resources",
+      "year": "2026",
+      "title": "Disclosure log 2026-0035",
+      "url": "https://www.industry.gov.au/sites/default/files/2026-04/disclosure-log-2026-0035-300349m.pdf"
+    },
+    {
+      "author": "Mining.com.au",
+      "year": "2026",
+      "title": "Alcoa faces tighter WA bauxite controls",
+      "url": "https://mining.com.au/alcoa-faces-tighter-wa-bauxite-controls/"
+    },
+    {
+      "author": "AlCircle",
+      "year": "2025",
+      "title": "Balancing growth and green: Alcoa's WA expansion plans",
+      "url": "https://www.alcircle.com/news/balancing-growth-and-green-alcoas-wa-expansion-plans-put-bauxite-and-climate-goals-in-spotlight-115131"
+    },
+    {
+      "author": "Alcoa",
+      "year": "2025",
+      "title": "HMT-06: Greenhouse gases",
+      "url": "https://aacom.apps.alcoa.com/australia/en/sustainability/environmental-assessments/pdfs/HMT-06--Greenhouse-Gases.pdf"
+    },
+    {
+      "author": "Market Chameleon",
+      "year": "2026, February 18",
+      "title": "Alcoa secures long-term certainty in Western Australia",
+      "url": "https://marketchameleon.com/articles/b/2026/2/18/alcoa-secures-long-term-certainty-in-western-australia-with-strategic-environmental-assessment-agreement"
+    },
+    {
+      "author": "Business Wire",
+      "year": "2026, February 17",
+      "title": "Alcoa furthers approvals modernization with Australian Government",
+      "url": "https://www.businesswire.com/news/home/20260217815955/en/Alcoa-Furthers-Approvals-Modernization-with-Australian-Government"
+    },
+    {
+      "author": "Boiling Cold",
+      "year": "2025",
+      "title": "Alcoa CEO repeats misleading spin about its jarrah forest rehabilitation",
+      "url": "https://www.boilingcold.com.au/alcoa-ceo-says-bauxite-miner-can-handle-later-wa-approvals/"
+    }
+  ]
+}

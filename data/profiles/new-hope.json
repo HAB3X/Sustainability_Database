@@ -1,0 +1,126 @@
+{
+  "slug": "new-hope",
+  "headquarters": "Brisbane, QLD",
+  "founded": "1952",
+  "employees": "",
+  "website": "https://newhopegroup.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A Queensland coal miner that runs the Bengalla mine in the Hunter Valley and the New Acland mine on the Darling Downs, whose Stage 3 expansion is ramping up. It also owns port and farming businesses.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines thermal coal at Bengalla in New South Wales (80% share) and New Acland in Queensland, runs the Queensland Bulk Handling port terminal, holds stakes in other coal mines and runs cattle and farming operations.",
+  "flags": [
+    {
+      "label": "Thermal coal",
+      "level": "high",
+      "note": "Coal mining at Bengalla and New Acland is its main business",
+      "s": [
+        1,
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "E",
+    "environment": "D",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A coal miner that has grown production through the New Acland Stage 3 expansion and has no emissions reduction target in the sources we checked.",
+      "s": [
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions reduction target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Published its first voluntary climate disclosure aligned with the new Australian Sustainability Reporting Standards in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "New Acland Stage 3, a new stage of mining that Market Forces opposed, is ramping up.",
+        "s": [
+          2,
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "A state decision let New Acland scale back Stage 3's footprint, avoiding extra land disturbance from a rail loop.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Rehabilitates mined land and runs agricultural businesses beside its mines.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Market Forces has long criticised it for planning new and expanded coal mines that it says are inconsistent with the Paris Agreement.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    2,
+    8
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "New Hope Co Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/new-hope-corp/2025/sustainability-report"
+    },
+    {
+      "author": "New Hope Group",
+      "year": "n.d.",
+      "title": "News",
+      "url": "https://newhopegroup.com.au/news/page/2/"
+    },
+    {
+      "author": "New Hope Group",
+      "year": "2025, November 17",
+      "title": "Quarterly activities report: 31 October 2025",
+      "url": "https://newhopegroup.com.au/wp-content/uploads/2025/11/Quarterly-Activities-Report-31-October-2025.pdf"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2019, March",
+      "title": "Out of line, out of time",
+      "url": "https://www.marketforces.org.au/wp-content/uploads/2019/03/Out-of-line-out-of-time-WEB.pdf"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "beach-energy",
+  "headquarters": "Adelaide, SA",
+  "founded": "1961",
+  "employees": "",
+  "website": "https://beachenergy.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "An oil and gas producer with operations in the Cooper, Otway, Bass and Perth basins and in New Zealand. It runs the Moomba carbon capture and storage project with Santos and is developing more gas supply.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Produces natural gas, oil and LPG from the Cooper and Eromanga basins, the Otway and Bass basins in south-east Australia, the Waitsia gas project in Western Australia, and Kupe in New Zealand.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "high",
+      "note": "Its whole business is producing oil and gas",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A gas producer with an intensity target and carbon capture, but only an aspiration for net zero and no target for emissions from the gas it sells.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut equity scope 1 and 2 emissions intensity 35% by 2030 (from 2018) and an aspiration for net zero scope 1 and 2 by 2050",
+      "s": [
+        2,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Moomba CCS can store all the vented reservoir carbon dioxide from the Moomba Gas Plant and puts it on track for its 2030 target.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Met its methane intensity target of less than 0.2%, with FY2025 methane intensity of 0.05%.",
+        "s": [
+          5,
+          6
+        ]
+      },
+      {
+        "t": "Has no target for scope 3 emissions from customers burning its gas.",
+        "s": [
+          2
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "n",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Its 2024 annual report says its decarbonisation goals align with the intent of the Paris Agreement.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net zero goal is an aspiration, not a firm target.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Beach Energy",
+      "year": "n.d.",
+      "title": "About Beach",
+      "url": "https://beachenergy.com.au/about-beach/"
+    },
+    {
+      "author": "Beach Energy",
+      "year": "n.d.",
+      "title": "Reducing emissions",
+      "url": "https://beachenergy.com.au/reducing-emissions/"
+    },
+    {
+      "author": "Beach Energy",
+      "year": "2025, January 22",
+      "title": "Second quarter FY25 activities report [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20250122/pdf/06dqxz1xjmt9m9.pdf"
+    },
+    {
+      "author": "Beach Energy",
+      "year": "2022",
+      "title": "Sustainability report 2022",
+      "url": "https://www.beachenergy.com.au/wp-content/uploads/Beach2022SustainabilityReport.pdf"
+    },
+    {
+      "author": "Beach Energy",
+      "year": "2024",
+      "title": "Annual report 2024",
+      "url": "https://beachenergy.com.au/wp-content/uploads/BPT_2024_Beach_Energy_Ltd_Annual_Report.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Beach Energy Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/beach-energy/2025/annual-report"
+    }
+  ]
+}
