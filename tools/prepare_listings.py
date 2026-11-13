@@ -40,7 +40,7 @@ ACRONYMS = {"AGL","ANZ","APA","ALS","IGO","QBE","IAG","AMP","ASX","NIB","REA","G
             "VEEM","WA","WA1","WAM","WCM","XRF","CBA","NAB","ORG","QAN","TLS","WES","WOW","COL","MQG","CAR","SEEK",
             "GQG","DXN","EQT","CPT","H2G","H3","HMC","IMDEX","IODM","LCL","MGX","N1","NT","NH3","OD6","PC","PDI","PTR",
             "QX","RLF","S32","SIV","SQX","TG","US1","VHM","VRX","X2M","XPON","XREF","3D","3P","4DS","5G","6K","8I","DPM","EMC","EQ","PT","GMG","ATM"}
-NAME_FIXES = {"RIO Tinto": "Rio Tinto", "Wisetech": "WiseTech", "Seek Limited": "SEEK Limited", "Resmed": "ResMed", "Jb Hi-Fi": "JB Hi-Fi", "Bluescope": "BlueScope", "Nextdc": "NEXTDC"}
+NAME_FIXES = {"RIO Tinto": "Rio Tinto", "Wisetech": "WiseTech", "Seek Limited": "SEEK Limited", "Resmed": "ResMed", "Jb Hi-Fi": "JB Hi-Fi", "Downer Edi": "Downer EDI", "Bluescope": "BlueScope", "Nextdc": "NEXTDC"}
 SMALL = {"AND","OF","THE","DE","Y","FOR"}
 
 def tidy_name(raw, code=None):
@@ -82,10 +82,17 @@ with open(os.path.join(RAW, "asx.csv"), encoding="utf-8-sig") as fh:
     asx = [r for r in csv.reader(fh) if len(r) == 3 and r[1] != "ASX code"]
 nzx = list(csv.DictReader(open(os.path.join(RAW, "nzx.csv"), encoding="utf-8")))
 
+# The ASX download also carries companies quoted on the National Stock Exchange of Australia (NSX).
+# Those are listed under NSX in pacific.csv instead, so drop them here when code and name agree.
+NSX_PATH = os.path.join(RAW, "nsx.csv")
+NSX = {r["code"]: r["name"] for r in csv.DictReader(open(NSX_PATH, encoding="utf-8"))} if os.path.exists(NSX_PATH) else {}
+
 kept, excluded = [], []
 for name, code, gics in asx:
     reason = None
-    if code in NOT_COMPANIES: reason = NOT_COMPANIES[code]
+    nsx_name = NSX.get(code) or NSX.get(code[:3])
+    if nsx_name and key(nsx_name).split(" ")[0] == key(name).split(" ")[0]: reason = "Quoted on the NSX, not the ASX (listed under NSX)"
+    elif code in NOT_COMPANIES: reason = NOT_COMPANIES[code]
     elif re.search(r"\bETF\b", name): reason = "Exchange traded fund"
     elif SECURITISATION.search(name) and gics in ("Not Applic", "Class Pend"): reason = "Securitisation or debt trust"
     if reason:

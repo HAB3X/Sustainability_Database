@@ -4,7 +4,7 @@
 Every page on the site is generated from the files in data/:
   data/listings/companies.csv     every listed ASX/NZX company (see tools/prepare_listings.py)
   data/listings/asx_details.json  ASX descriptions, websites, addresses and indices (tools/fetch_asx.py)
-  data/listings/pacific.csv       companies on the PNGX and Fiji's SPX
+  data/listings/pacific.csv       companies on the NSX, PNGX and Fiji's SPX
   data/profiles/<slug>.json       researched profiles (listed or private businesses)
   data/sectors.json               what matters for each industry group
 
@@ -464,7 +464,7 @@ def page(rel, title, body, *, current="", description="", search=True, og_type="
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; {YEAR} Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX ({ASX_LIST_DATE}), NZX ({NZX_LIST_DATE}), PNGX and SPX ({PACIFIC_LIST_DATE}). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX ({ASX_LIST_DATE}), NZX ({NZX_LIST_DATE}), NSX, PNGX and SPX ({PACIFIC_LIST_DATE}). Profiles are general information, not financial advice.
         · <a href="{root}about_us.html#downloads">Download the data</a> · <a href="https://github.com/{REPO}">Source on GitHub</a></p>
     </div>
   </footer>
@@ -550,7 +550,7 @@ def exchange_refs(c):
                      "url": f"https://www.nzx.com/instruments/{c['nzx']}"})
     if c.get("other") and c.get("exchange_url"):
         ex = c["other"].split(":")[0]
-        refs.append({"author": {"PNGX": "PNGX Markets", "SPX": "South Pacific Stock Exchange"}.get(ex, ex), "year": "2026",
+        refs.append({"author": {"PNGX": "PNGX Markets", "SPX": "South Pacific Stock Exchange", "NSX": "National Stock Exchange of Australia"}.get(ex, ex), "year": "2026",
                      "title": f"{c['name']} listing", "url": c["exchange_url"]})
     if c.get("nger") and NGER.get("page"):
         refs.append(nger_ref())
@@ -972,7 +972,7 @@ def directory():
     flag_opts = "".join(f'<option value="{FLAG_SLUG[k]}">{e(k)}</option>' for k in FLAG_TYPES)
     sel = 'class="control"'
     body = f"""<div class="page-title"><div><h1>Directory</h1>
-<p class="page-subtitle">Every company listed on the ASX, NZX, PNGX and SPX, plus researched private businesses. {len(companies):,} entries, {len(FULL)} with full profiles.</p></div></div>
+<p class="page-subtitle">Every company listed on the ASX, NZX, NSX, PNGX and SPX, plus researched private businesses. {len(companies):,} entries, {len(FULL)} with full profiles.</p></div></div>
 <section class="card">
   <div class="controls">
     <input type="search" id="dir-filter" class="control grow" placeholder="Filter by name or code" aria-label="Filter by name or code">
@@ -1137,7 +1137,7 @@ def about():
   <h2><i class="fas fa-database"></i> Where the company list comes from</h2>
   <ul>
     <li>The official ASX list of listed companies (as at {ASX_LIST_DATE}), refreshed automatically each month, with descriptions, websites and addresses from each company's ASX listing.</li>
-    <li>The NZX Main Board ({NZX_LIST_DATE}), PNGX Markets and the South Pacific Stock Exchange in Fiji ({PACIFIC_LIST_DATE}).</li>
+    <li>The NZX Main Board ({NZX_LIST_DATE}), the National Stock Exchange of Australia (NSX), PNGX Markets and the South Pacific Stock Exchange in Fiji ({PACIFIC_LIST_DATE}).</li>
     <li>Sectors use the GICS industry group published by the ASX. Companies on other exchanges were assigned a group based on their main business.</li>
     <li>Companies listed on more than one exchange have a single page showing every code.</li>
     <li>{excluded} securities that are not operating companies (ETFs, bond and note issuers, securitisation trusts and government borrowers) are left out.</li>
@@ -1249,7 +1249,7 @@ def screener():
       <label class="field"><span>Name or code</span><input type="search" class="control" id="sc-q" placeholder="For example BHP or bank"></label>
       <label class="field"><span>Sector</span><select class="control" id="sc-sector"><option value="">All sectors</option>{sector_opts}</select></label>
       <label class="field"><span>Size</span><select class="control" id="sc-index"><option value="">All sizes</option><option value="20">ASX 20</option><option value="50">ASX 50</option><option value="100">ASX 100</option><option value="200">ASX 200</option><option value="300">ASX 300</option></select></label>
-      <label class="field"><span>Exchange</span><select class="control" id="sc-ex"><option value="">Any exchange</option><option>ASX</option><option>NZX</option><option>PNGX</option><option>SPX</option><option value="Private">Private companies</option></select></label>
+      <label class="field"><span>Exchange</span><select class="control" id="sc-ex"><option value="">Any exchange</option><option>ASX</option><option>NZX</option><option>NSX</option><option>PNGX</option><option>SPX</option><option value="Private">Private companies</option></select></label>
       <label class="check"><input type="checkbox" id="sc-rated" checked> Researched companies only</label>
     </fieldset>
   </div>

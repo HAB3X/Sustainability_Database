@@ -94,13 +94,15 @@ def list_changes(codes):
         print(f"NZX market page gave only {len(found)} codes; not writing a report.")
         return
     ours = set(codes)
-    new = sorted(set(found) - ours)
+    ignored_path = os.path.join(ROOT, "data", "listings", "nzx_ignored.json")
+    ignored = json.load(open(ignored_path, encoding="utf-8")) if os.path.exists(ignored_path) else {}
+    new = sorted(set(found) - ours - set(ignored))
     gone = sorted(ours - set(found))
     os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
     lines = ["# NZX Main Board changes", "",
              f"Checked {len(found)} codes on {MARKET_URL}. Our list has {len(ours)} companies.", "",
              "## On the NZX but not in our list", "",
-             "Add operating companies to data/listings/raw/nzx.csv (and a sector to nzx_sectors.json). Ignore funds and other non-company securities.", ""]
+             "Add operating companies to data/listings/raw/nzx.csv (and a sector to nzx_sectors.json). Codes already checked and ruled out (funds, warrants) are kept in data/listings/nzx_ignored.json and not shown again.", ""]
     lines += [f"- {c} {found[c]}" for c in new] or ["None."]
     lines += ["", "## In our list but not on the NZX page (possibly delisted or renamed)", ""]
     lines += [f"- {c}" for c in gone] or ["None."]

@@ -6,10 +6,11 @@
   "website": "https://www.lnw.com",
   "last_reviewed": "13 November 2026",
   "summary": {
-    "t": "A global gaming company, formerly Scientific Games, that makes poker machines, casino table products and online and social games. Gambling is its core business.",
+    "t": "A global gaming company, formerly Scientific Games, that makes poker machines, casino table products and online and social games. It dropped its Nasdaq listing to become solely listed on the ASX in November 2025. Gambling is its core business.",
     "s": [
       1,
-      2
+      2,
+      7
     ]
   },
   "does": "Designs and supplies slot machines, casino systems and table game products, and runs online casino and social gaming apps such as SciPlay.",
@@ -136,6 +137,12 @@
       "year": "2025",
       "title": "Form 10-K for fiscal year 2024",
       "url": "https://www.sec.gov/Archives/edgar/data/750004/000075000425000016/lnw-20241231.htm"
+    },
+    {
+      "author": "ASX",
+      "year": "2026, July 16",
+      "title": "ASX delivers strongest listings result since FY22 [Media release]",
+      "url": "https://www.asx.com.au/content/dam/asx/about/media-releases/2026/16-july-media-release-asx-delivers-strongest-listings-result-since-fy22.pdf"
     }
   ]
 }

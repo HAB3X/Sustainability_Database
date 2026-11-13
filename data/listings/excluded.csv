@@ -1,8 +1,10 @@
 exchange,code,name,reason
+ASX,ACT,ACTCELERATE INTERNATIONAL GROUP LTD,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,AFT,AFG 2023-1 TRUST IN RESPECT OF SERIES 2023-1,Securitisation or debt trust
 ASX,AF4,AFG 2024-1 TRUST IN RESPECT OF SERIES 2024-1,Securitisation or debt trust
 ASX,AF6,AFG 2025-1 TRUST IN RESPECT OF SERIES 2025-1,Securitisation or debt trust
 ASX,AF5,AFG 2025-1NC TRUST IN RESPECT OF SERIES 2025-1NC,Securitisation or debt trust
+ASX,AC1,AIR CHANGE INTERNATIONAL LIMITED.,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,AC2,ALLIED CREDIT ABS TRUST 2025-1P,Securitisation or debt trust
 ASX,AC3,ALLIED CREDIT ABS TRUST 2025-2,Securitisation or debt trust
 ASX,AC4,ALLIED CREDIT ABS TRUST 2026-1,Securitisation or debt trust
@@ -12,10 +14,12 @@ ASX,AF9,ANGLE ASSET FINANCE - RADIAN TRUST 2026-1,Securitisation or debt trust
 ASX,AP2,APA INFRASTRUCTURE LIMITED,Notes issuer (APA subsidiary)
 ASX,AO2,APOLLO SERIES 2017-2 TRUST,Securitisation or debt trust
 ASX,AO3,APOLLO SERIES 2018-1 TRUST,Securitisation or debt trust
+ASX,AR2,ARRIS HOLDINGS BERHAD,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,ATB,ASIAN DEVELOPMENT BANK,Development bank debt issuer
 ASX,UUU,ASX COMPANY ADVISORS ELODGEMENT,Exchange administrative code
 ASX,ANV,AUSNET SERVICES HOLDINGS PTY LTD,Notes issuer (AusNet)
 ASX,AN3,AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED.,Notes issuer (ANZ subsidiary)
+ASX,AAT,AUSTRALIAN ADVENTURE TOURISM GROUP LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,XCL,AUSTRALIAN COMMONWEALTH GOVERNMENT LOANS,Government bonds
 ASX,AXX,AUSTRALIAN COMPETITION & CONSUMER COMMISSION,Regulator code
 ASX,AIC,AUSTRALIAN SECURITIES & INVESTMENT COMMISSION,Regulator code
@@ -40,7 +44,9 @@ ASX,X2C,CHI-X AUSTRALIA 200 MARKET CAPITALISATION PRICE RETURN INDEX,Index
 ASX,GSB,COMMONWEALTH OF AUSTRALIA.,Government bonds
 ASX,GSI,COMMONWEALTH OF AUSTRALIA..,Government bonds
 ASX,CB1,COVENTRY BOND TRUST 2026-1,Securitisation or debt trust
+ASX,CRG,CRIGEN RESOURCES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,CPL,CSL FINANCE PLC,Debt issuer (CSL subsidiary)
+ASX,DNK,DANAKALI LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,DA8,DRIVER AUSTRALIA EIGHT TRUST,Securitisation or debt trust
 ASX,D11,DRIVER AUSTRALIA ELEVEN TRUST,Securitisation or debt trust
 ASX,DAM,DRIVER AUSTRALIA MASTER TRUST,Securitisation or debt trust
@@ -51,10 +57,14 @@ ASX,EMI,EMIRATES NBD PJSC,Foreign bank debt issuer
 ASX,FM3,FIRSTMAC MORTGAGE FUNDING TRUST NO. 4 SERIES 1-2020,Securitisation or debt trust
 ASX,FM5,FIRSTMAC MORTGAGE FUNDING TRUST NO.4 SERIES 2-2020,Securitisation or debt trust
 ASX,FM1,FIRSTMAC MORTGAGE FUNDING TRUST NO.4 SERIES 4-2019,Securitisation or debt trust
+ASX,FCF,FREMANTLE COMMUNITY FINANCIAL SERVICES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
+ASX,GM1,GLADIATOR METALS CORP.,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,ETP,GLOBAL X METAL SECURITIES AUSTRALIA LIMITED,Exchange traded product
 ASX,GOL,GLOBAL X PHYSICAL GOLD STRUCTURED,Exchange traded product
+ASX,GD8,GO-DX CORPORATION (AUST) LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,HC1,HOUSEHOLD CAPITAL 2025-1 RMBS TRUST,Securitisation or debt trust
 ASX,IF1,"IBERDROLA FINANZAS, S.A.U.",Debt issuer
+ASX,IIC,ILLUMINATOR INVESTMENT COMPANY LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,IBK,INDUSTRIAL BANK OF KOREA.,Foreign bank debt issuer
 ASX,IFX,INTERNATIONAL FINANCE CORPORATION,Development bank debt issuer
 ASX,IAA,ISHARES ASIA 50 ETF,Exchange traded fund
@@ -80,6 +90,7 @@ ASX,LR7,LA TROBE FINANCIAL CAPITAL MARKETS TRUST 2025-1,Securitisation or debt t
 ASX,LR8,LA TROBE FINANCIAL CAPITAL MARKETS TRUST 2026-1,Securitisation or debt trust
 ASX,LR9,LA TROBE FINANCIAL CAPITAL MARKETS TRUST 2026-2,Securitisation or debt trust
 ASX,LA1,LA TROBE FINANCIAL CAPITAL MARKETS TRUST 2026-3,Securitisation or debt trust
+ASX,LSJ,LAISHI LIQUOR LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,LCN,LATITUDE AUSTRALIA CREDIT CARD LOAN NOTE TRUST,Securitisation or debt trust
 ASX,LC3,LATITUDE AUSTRALIA PERSONAL LOANS SERIES 2025-2 TRUST,Securitisation or debt trust
 ASX,LP1,LIBERTY PRIME SERIES 2021-1,Securitisation or debt trust
@@ -98,10 +109,12 @@ ASX,MZ1,MEDALLION TRUST SERIES 2017-1,Securitisation or debt trust
 ASX,MZ2,MEDALLION TRUST SERIES 2017-2,Securitisation or debt trust
 ASX,MM2,MME AUTOPAY ABS 2024-1 TRUST,Securitisation or debt trust
 ASX,MM5,MME AUTOPAY ABS 2025-1 TRUST,Securitisation or debt trust
+ASX,NNO,NANOPAC INNOVATION LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,NRO,NATIONAL RMBS TRUST 2018-1 IN RESPECT OF SERIES 2018-1,Securitisation or debt trust
 ASX,NRP,NATIONAL RMBS TRUST 2022-1 IN RESPECT OF SERIES 2022-1,Securitisation or debt trust
 ASX,RM1,NATIONAL RMBS TRUST 2024-1,Securitisation or debt trust
 ASX,NBS,NATIONWIDE BUILDING SOCIETY.,Foreign building society debt issuer
+ASX,NCR,NCR RESOURCES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,XNC,NEW SOUTH WALES TREASURY CORPORATION,State government borrowing authority
 ASX,NW1,NOW TRUST 2024-1,Securitisation or debt trust
 ASX,NFN,NUFARM FINANCE (NZ) LIMITED,Debt issuer (Nufarm subsidiary)
@@ -116,18 +129,23 @@ ASX,PA5,PANORAMA AUTO TRUST 2025-1,Securitisation or debt trust
 ASX,PA6,PANORAMA AUTO TRUST 2025-3,Securitisation or debt trust
 ASX,PA7,PANORAMA AUTO TRUST 2026-1,Securitisation or debt trust
 ASX,PA8,PANORAMA AUTO TRUST 2026-2,Securitisation or debt trust
+ASX,PMI,PEGMONT MINES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,PEP,PEPPER RESIDENTIAL SECURITIES TRUST NO. 39,Securitisation or debt trust
 ASX,PR4,PEPPER RESIDENTIAL SECURITIES TRUST NO. 40,Securitisation or debt trust
 ASX,PR5,PEPPER RESIDENTIAL SECURITIES TRUST NO. 41,Securitisation or debt trust
 ASX,PU6,PEPPER SPARKZ TRUST NO.6,Securitisation or debt trust
 ASX,PU8,PEPPER SPARKZ TRUST NO.8,Securitisation or debt trust
 ASX,PU9,PEPPER SPARKZ TRUST NO.9,Securitisation or debt trust
+ASX,PEQ,PRITCHARD EQUITY LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
+ASX,PRL,PROVINCE RESOURCES LTD,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,PUT,PUMA SERIES 2023-1 TRUST,Securitisation or debt trust
 ASX,PUU,PUMA SERIES 2024-1 TRUST,Securitisation or debt trust
 ASX,PS2,PUMA SERIES 2024-2 TRUST,Securitisation or debt trust
 ASX,PUV,PUMA SERIES 2025-1 TRUST,Securitisation or debt trust
+ASX,PYX,PYX RESOURCES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,QNB,QNB FINANCE LTD,Foreign bank debt issuer
 ASX,XQL,QUEENSLAND TREASURY CORPORATION,State government borrowing authority
+ASX,RRA,RED RIDGE AUSTRALASIA LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,RA3,RESIMAC SERIES 2024-1NC,Securitisation or debt trust
 ASX,RAR,RUSSELL INVESTMENTS AUSTRALIAN RESPONSIBLE INVESTMENT ETF,Exchange traded fund
 ASX,RDV,RUSSELL INVESTMENTS HIGH DIVIDEND AUSTRALIAN SHARES ETF,Exchange traded fund
@@ -141,6 +159,8 @@ ASX,SH2,SAPPHIRE XXXIV SERIES 2026-1 TRUST,Securitisation or debt trust
 ASX,SP9,SAPPHIRE XXXV SERIES 2026-2 TRUST,Securitisation or debt trust
 ASX,SCW,SCENTRE GROUP TRUST 1,Stapled entity of Scentre Group
 ASX,SCA,SCENTRE GROUP TRUST 1 AND SCENTRE GROUP TRUST 2,Notes issuer (Scentre subsidiary)
+ASX,SPS,SENTERPRISYS LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
+ASX,SOX,SENTINEL EXPLORATION LTD,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,BA2,SERIES 2019-1 REDS TRUST,Securitisation or debt trust
 ASX,WE1,SERIES 2019-1 WST TRUST,Securitisation or debt trust
 ASX,WSE,SERIES 2021-1 WST TRUST,Securitisation or debt trust
@@ -156,6 +176,7 @@ ASX,SLF,STATE STREET SPDR S&P/ASX 200 LISTED PROPERTY ETF,Exchange traded fund
 ASX,OZR,STATE STREET SPDR S&P/ASX 200 RESOURCES ETF,Exchange traded fund
 ASX,SFY,STATE STREET SPDR S&P/ASX 50 ETF,Exchange traded fund
 ASX,SSO,STATE STREET SPDR S&P/ASX SMALL ORDINARIES ETF,Exchange traded fund
+ASX,SUG,SUGAR TERMINALS LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,TES,TEST SECURITY,Test security
 ASX,TT1,THINK TANK RESIDENTIAL SERIES 2024-1 TRUST,Securitisation or debt trust
 ASX,TT2,THINK TANK RESIDENTIAL SERIES 2025-2 TRUST,Securitisation or debt trust
@@ -169,7 +190,9 @@ ASX,AQT,VANECK MSCI AUSTRALIAN QUALITY PLUS ETF,Exchange traded fund
 ASX,GRN,VANECK MSCI AUSTRALIAN SUSTAINABLE EQUITY ETF,Exchange traded fund
 ASX,MVE,VANECK S&P/ASX MIDCAP ETF,Exchange traded fund
 ASX,MVS,VANECK SMALL COMPANIES MASTERS ETF,Exchange traded fund
+ASX,VGX,VGX LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,VCD,VICINITY CENTRES TRUST,Stapled entity of Vicinity Centres
+ASX,VIP,VIP GLOVES LTD,"Quoted on the NSX, not the ASX (listed under NSX)"
 ASX,VPG,VODAFONE GROUP PLC.,Debt issuer
 ASX,WEF,WEA FINANCE LLC AND WESTFIELD UK & EUROPE FINANCE PLC,Debt issuer
 ASX,WEN,WESTFIELD UK & EUROPE FINANCE PLC,Debt issuer
