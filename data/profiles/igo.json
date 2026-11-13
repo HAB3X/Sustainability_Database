@@ -1,0 +1,152 @@
+{
+  "slug": "igo",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.igo.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A battery metals miner with the Nova nickel mine, a share of the Greenbushes lithium mine and the Kwinana lithium hydroxide refinery. It says its Nova mine reached net zero scope 1 and 2 emissions in FY2025 using cuts plus carbon credits.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines nickel, copper and cobalt at Nova in Western Australia, holds an interest in the Greenbushes lithium mine and the Kwinana lithium refinery, and explores for battery metals.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Met a short-term net zero target at Nova, but only with carbon credits, and its 2035 goal covers only operated assets and not scope 3.",
+      "s": [
+        2,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions across operated assets by 2035, after a net zero target for Nova by FY2025",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Nova reached net zero scope 1 and 2 emissions in FY2025 through emissions cuts and the voluntary cancellation of Australian Carbon Credit Units.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Says net zero includes using offsets as needed and has committed to use only Australian Carbon Credit Units.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Reported 133,741 t CO2-e of operated scope 1 and 2 emissions and 136,749 t of scope 3 emissions in FY2024.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Expanded the Nova solar farm and added a battery, letting the site run on 100% renewable power for 8 to 9 hours a day in spring and summer.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Trialled battery electric vehicles and an all-electric drill underground at Nova.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Expected its rehabilitation provisions across Nova, Forrestania and Cosmos to rise by $50 million to $70 million.",
+      "s": [
+        8
+      ]
+    },
+    {
+      "t": "Its net zero goal covers only operated assets, so non-operated interests such as Greenbushes fall outside it.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "IGO 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/igo-ltd/2025/sustainability-report"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "IGO 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/igo-ltd/2025/annual-report"
+    },
+    {
+      "author": "TipRanks",
+      "year": 2025,
+      "title": "IGO Limited 2025 annual report highlights sustainability and growth",
+      "url": "https://www.tipranks.com/news/company-announcements/igo-limited-2025-annual-report-highlights-sustainability-and-growth"
+    },
+    {
+      "author": "IGO",
+      "year": 2025,
+      "title": "Transitioning to a low carbon future",
+      "url": "https://igo5.live.irmau.com/site/caring/transitioning-to-a-low-carbon-future"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2024,
+      "title": "IGO 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/igo-ltd/2024/sustainability-report"
+    },
+    {
+      "author": "IGO",
+      "year": 2023,
+      "title": "Sustainability report 2023",
+      "url": "https://igo.com.au/site/PDF/4f1ed4b5-f486-463c-90c1-d6a0984c7205/2023SustainabilityReport"
+    },
+    {
+      "author": "Australian Mining Review",
+      "year": 2025,
+      "title": "Nova sets its sights on sustainability",
+      "url": "https://australianminingreview.com.au/issues/nova-sets-its-sights-on-sustainability/"
+    },
+    {
+      "author": "IGO",
+      "year": 2025,
+      "title": "Quarterly activities report for the period ended 30 June 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250730/pdf/06m92l8wvl3860.pdf"
+    }
+  ]
+}

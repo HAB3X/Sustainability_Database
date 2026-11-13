@@ -1,0 +1,129 @@
+{
+  "slug": "challenger",
+  "headquarters": "Sydney, New South Wales",
+  "founded": 1985,
+  "employees": null,
+  "website": "https://www.challenger.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A retirement income and investment company that sells annuities and manages funds. It reached net zero for its own scope 1 and 2 emissions in FY2025, while most of its footprint sits in its investment portfolio.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Issues lifetime and term annuities through Challenger Life and manages investments for institutional and retail clients through its funds management arm, with about $126 billion under management.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Reached net zero for its small operational footprint and measures more financed emissions, but has no interim target for its investment portfolio.",
+      "s": [
+        1,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions from FY2025 and a long-term net zero target for scope 3 emissions by 2050",
+      "s": [
+        4,
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached net zero across its scope 1 and 2 emissions for the first time in FY2025.",
+        "s": [
+          1,
+          2
+        ]
+      },
+      {
+        "t": "Expanded its measurement of scope 3 emissions across its investment portfolio in FY2024.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Ran a climate risk work program to prepare for Australia's mandatory climate reporting.",
+        "s": [
+          2
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "p",
+      "absolute": "p"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Has been a signatory to the UN-backed Principles for Responsible Investment.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "There is no published interim target to cut the emissions of its investment portfolio before 2050.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "Challenger 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/challenger/2025/sustainability-report"
+    },
+    {
+      "author": "Challenger",
+      "year": 2025,
+      "title": "2025 annual report (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250819/pdf/06n0kf6b00b11j.pdf"
+    },
+    {
+      "author": "Challenger",
+      "year": 2025,
+      "title": "About us",
+      "url": "https://www.challenger.com.au/about-us"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2024,
+      "title": "Challenger 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/challenger/2024/sustainability-report"
+    },
+    {
+      "author": "Challenger",
+      "year": 2024,
+      "title": "Sustainability report 2024",
+      "url": "https://www.legacy.challenger.com.au/-/media/challenger/documents/financial-information/challenger-2024-sustainability-report.pdf"
+    },
+    {
+      "author": "Challenger IM",
+      "year": 2026,
+      "title": "2025 responsible investment report",
+      "url": "https://www.fidante.com/au/ChallengerRI"
+    }
+  ]
+}

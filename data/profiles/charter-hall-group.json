@@ -1,0 +1,156 @@
+{
+  "slug": "charter-hall-group",
+  "headquarters": "Sydney, New South Wales",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.charterhall.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A property fund manager that owns and runs offices, warehouses, shopping centres and social infrastructure for itself and outside investors. It says its whole platform has operated at net zero for scope 1 and 2 emissions since 1 July 2025.",
+    "s": [
+      1,
+      3,
+      5
+    ]
+  },
+  "does": "Manages and invests in office, industrial and logistics, retail and social infrastructure property in Australia through listed and unlisted funds and partnerships.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Cut scope 1 and 2 emissions 77% from FY2017 and reached net zero five years early, with offsets covering only a small residual share, and it now has a scope 3 goal too.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions from 2025 for assets under its operational control, and net zero scope 3 emissions before 2050 with an interim target",
+      "s": [
+        2,
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 77% from its FY2017 baseline by FY2025.",
+        "s": [
+          1,
+          4
+        ]
+      },
+      {
+        "t": "Nature-based carbon offsets covered 9% of scope 1 and 2 emissions to reach its net zero target.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Brought its scope 1 and 2 net zero target forward five years, from 2030 to 2025, in 2022.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Set a long-term target to reach net zero scope 3 emissions before 2050, covering upfront carbon in new buildings and tenant energy.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Had 86 MW of solar installed by FY2025, with 80% supplying tenants directly.",
+        "s": [
+          7
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Uses 100% renewable electricity across Australian assets under its operational control.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Relies on offsets only for a small residual share of its operational emissions.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net zero target covers only assets under its operational control, so emissions from buildings that tenants control sit outside it.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Charter Hall Group",
+      "year": 2025,
+      "title": "Annual report 2025 (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4366c2lskx9.pdf"
+    },
+    {
+      "author": "Charter Hall",
+      "year": 2025,
+      "title": "Environment",
+      "url": "https://www.charterhall.com.au/sustainability/environment"
+    },
+    {
+      "author": "Charter Hall Group",
+      "year": 2025,
+      "title": "Sustainability report 2025 (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4ty3n0qkxwk.pdf"
+    },
+    {
+      "author": "Charter Hall",
+      "year": 2025,
+      "title": "Charter Hall Group 2025 full year results",
+      "url": "https://www.charterhall.com.au/News/news-article/2025/08/21/charter-hall-group-2025-full-year-results"
+    },
+    {
+      "author": "Charter Hall",
+      "year": 2026,
+      "title": "Sustainability",
+      "url": "https://prod-corporate-cdn.charterhall.com.au/sustainability/"
+    },
+    {
+      "author": "Charter Hall",
+      "year": 2025,
+      "title": "Environment (accelerated target)",
+      "url": "https://prod-corporate-cdn.charterhall.com.au/sustainability/environment/"
+    },
+    {
+      "author": "Charter Hall Group",
+      "year": 2025,
+      "title": "2025 annual general meeting addresses",
+      "url": "https://financialreports.eu/filings/charter-hall-group/agm-information/2025/37605788/"
+    }
+  ]
+}
