@@ -56,6 +56,22 @@ def main():
     except (OSError, ValueError):
         old = {}
 
+    # Links a person has confirmed by hand (data/link_overrides.json). Trusted for a year, then checked again.
+    try:
+        overrides = json.load(open(os.path.join(ROOT, "data", "link_overrides.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        overrides = {}
+
+    def confirmed(url):
+        o = overrides.get(url)
+        if not o:
+            return False
+        try:
+            when = datetime.datetime.strptime(o["checked"], "%d %B %Y").date()
+        except (KeyError, ValueError):
+            return False
+        return (datetime.date.today() - when).days <= 365
+
     urls = sorted(used)
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(check, urls))
@@ -64,7 +80,9 @@ def main():
         prev = old.get(url, {})
         entry = {"state": state, "code": code, "checked": TODAY, "profiles": used[url]}
         # Only call a link broken after two checks in a row, so a brief outage does not flag it.
-        if state == "broken" and prev.get("state") not in ("broken", "broken-once"):
+        if state in ("broken", "blocked") and confirmed(url):
+            entry["state"] = "confirmed"
+        elif state == "broken" and prev.get("state") not in ("broken", "broken-once"):
             entry["state"] = "broken-once"
         links[url] = entry
     report = {"checked": TODAY, "links": links}
@@ -72,20 +90,21 @@ def main():
         json.dump(report, fh, indent=1, ensure_ascii=False)
 
     os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
-    groups = {"broken": [], "broken-once": [], "blocked": []}
+    groups = {"broken": [], "broken-once": [], "blocked": [], "confirmed": []}
     for url, x in links.items():
         if x["state"] in groups:
             groups[x["state"]].append((url, x))
     lines = [f"# Source link check, {TODAY}", "",
              f"Checked {len(links)} links used in {len({s for v in used.values() for s in v})} profiles.", ""]
     for key, title in (("broken", "Broken (replace these)"), ("broken-once", "Failed once (will be marked broken if it fails again next month)"),
-                       ("blocked", "Blocked automated checking (open by hand to confirm)")):
+                       ("blocked", "Blocked automated checking (open by hand to confirm, then add to data/link_overrides.json)"),
+                       ("confirmed", "Confirmed by hand in the last year")):
         lines += [f"## {title}", ""]
         lines += [f"- {u} ({x['code']}) in {', '.join(x['profiles'])}" for u, x in groups[key]] or ["None."]
         lines.append("")
     with open(os.path.join(ROOT, "reports", "link-report.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
-    print(f"{len(links)} links: {len(groups['broken'])} broken, {len(groups['broken-once'])} failed once, {len(groups['blocked'])} blocked.")
+    print(f"{len(links)} links: {len(groups['broken'])} broken, {len(groups['broken-once'])} failed once, {len(groups['blocked'])} blocked, {len(groups['confirmed'])} confirmed by hand.")
 
 
 if __name__ == "__main__":

@@ -26,19 +26,11 @@
    ]
   },
   "https://aifs.gov.au/media/new-research-shows-stronger-interventions-pokies-gamblers-needed": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
     "aristocrat-leisure"
-   ]
-  },
-  "https://allmind.ai/news/a7fdf03f65096f9c9b72a9eefeec88f904a8f97ad0f35a65f1bbcec38b134e62": {
-   "state": "broken-once",
-   "code": 410,
-   "checked": "13 November 2026",
-   "profiles": [
-    "fortescue"
    ]
   },
   "https://alsglobal.com/-/media/ALSGlobal/News/News-Articles/Enviromail-Australia/EMA-149/EnviroMail-149-Australia-Net-Zero.pdf": {
@@ -146,7 +138,7 @@
    ]
   },
   "https://aristocratleisurelimited.gcs-web.com/static-files/a32f55c3-022c-41e9-8fd5-6d121e15b075": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -169,16 +161,8 @@
     "resmed"
    ]
   },
-  "https://au.finance.yahoo.com/news/investors-revolt-climate-woodside-expands-220000899.html": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "woodside-energy-group"
-   ]
-  },
   "https://au.goodman.com/sitemap": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -186,7 +170,7 @@
    ]
   },
   "https://australia-corp.com/co/australian-stitch-pty-ltd": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -338,7 +322,7 @@
    ]
   },
   "https://document.resmed.com/documents/global/SustainabilityReport_10.31.25_FINAL.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -346,7 +330,7 @@
    ]
   },
   "https://document.resmed.com/documents/uk/Resmed-UK-PPN-0621-Carbon-Reduction-Plan-2025-SIGNED.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -417,14 +401,6 @@
     "fayt-the-label"
    ]
   },
-  "https://faytthelabel.com/pages/fayt": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "fayt-the-label"
-   ]
-  },
   "https://faytthelabel.com/pages/fayt-x-thread-together": {
    "state": "ok",
    "code": 200,
@@ -458,7 +434,7 @@
    ]
   },
   "https://financialreports.eu/filings/als-limited/agm-information/2025/37436369/": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -466,7 +442,7 @@
    ]
   },
   "https://financialreports.eu/filings/santos-limited/agm-information/2025/38219079/": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -522,7 +498,7 @@
    ]
   },
   "https://in.marketscreener.com/news/amcor-2025-sustainability-report-ce7d5ddfd889f023": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -626,7 +602,7 @@
    ]
   },
   "https://michaelwest.com.au/?p=436310": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -658,7 +634,7 @@
    ]
   },
   "https://news.nab.com.au/news/nabs-approach-to-fossil-fuel-funding": {
-   "state": "broken-once",
+   "state": "confirmed",
    "code": 404,
    "checked": "13 November 2026",
    "profiles": [
@@ -711,22 +687,6 @@
    "checked": "13 November 2026",
    "profiles": [
     "rea-group"
-   ]
-  },
-  "https://production.ditchcarbon.com/organizations/rea": {
-   "state": "broken-once",
-   "code": "address not found",
-   "checked": "13 November 2026",
-   "profiles": [
-    "rea-group"
-   ]
-  },
-  "https://production.ditchcarbon.com/organizations/resmed": {
-   "state": "broken-once",
-   "code": "address not found",
-   "checked": "13 November 2026",
-   "profiles": [
-    "resmed"
    ]
   },
   "https://quartr.com/events/fortescue-limited-fmg-q4-2026-tu_3g3ytVns": {
@@ -858,7 +818,7 @@
    ]
   },
   "https://www.agl.com.au/content/dam/digital/agl/documents/about-agl/who-we-are/our-commitments/250813-climate-transitionaction-plan-2025-final.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -866,7 +826,7 @@
    ]
   },
   "https://www.alsenvironmental.co.uk/media-uk/pdf/modern-slavery-statement-2025_final.pdf": {
-   "state": "broken-once",
+   "state": "confirmed",
    "code": 404,
    "checked": "13 November 2026",
    "profiles": [
@@ -1026,7 +986,7 @@
    ]
   },
   "https://www.bhp.com/-/media/project/bhp1ip/bhp-com-en/documents/sustainability/2026/260722_directclimatepolicyadvocacy.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -1034,7 +994,7 @@
    ]
   },
   "https://www.bhp.com/AR2026_OFR6": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -1042,7 +1002,7 @@
    ]
   },
   "https://www.bhp.com/ctap2024": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 403,
    "checked": "13 November 2026",
    "profiles": [
@@ -1082,7 +1042,7 @@
    ]
   },
   "https://www.businesswire.com/news/home/20220608005159/en/": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1090,7 +1050,7 @@
    ]
   },
   "https://www.businesswire.com/news/home/20240829298558/en/Brambles-2024-Sustainability-Review-Advancing-Regenerative-Supply-Networks": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1098,7 +1058,7 @@
    ]
   },
   "https://www.businesswire.com/news/home/20250128309501/en/Brambles-Ranks-No.-4-in-Corporate-Knights%E2%80%99-Global-100-List-of-Most-Sustainable-Companies": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1130,7 +1090,7 @@
    ]
   },
   "https://www.climateactive.org.au/sites/default/files/2025-07/PDS%20-%20REA%20Group%20FY24%20Feb2025%20%28v9%29.docx_DM.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1138,7 +1098,7 @@
    ]
   },
   "https://www.climateactive.org.au/sites/default/files/2026-01/Goodman%20FY2024%20-%20CA%20PDS%20%20%28v9%29_Signed.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1146,7 +1106,7 @@
    ]
   },
   "https://www.climateactive.org.au/sites/default/files/2026-06/CBA%20FY25%20PDS%20-%20Organisation%20%28v10%29%20-%20V12%20Signed%20%282%29.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1185,16 +1145,8 @@
     "commonwealth-bank-of-australia"
    ]
   },
-  "https://www.craincurrency.com/node/1024141": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "wisetech-global"
-   ]
-  },
   "https://www.csl.com/-/media/shared/documents/annual-report/csl-annual-report-2025.pdf": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 429,
    "checked": "13 November 2026",
    "profiles": [
@@ -1202,7 +1154,7 @@
    ]
   },
   "https://www.csl.com/sustainability/environment": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": 429,
    "checked": "13 November 2026",
    "profiles": [
@@ -1386,7 +1338,7 @@
    ]
   },
   "https://www.nasdaq.com/press-release/brambles-renews-regenerative-ambition-launch-2030-sustainability-program-2025-09-10": {
-   "state": "blocked",
+   "state": "confirmed",
    "code": "The read operation timed out",
    "checked": "13 November 2026",
    "profiles": [
@@ -1420,14 +1372,6 @@
   "https://www.nsrltd.com/media/vemd3ef5/2-2025-annual-report-double-page-21-08-2025.pdf": {
    "state": "ok",
    "code": 200,
-   "checked": "13 November 2026",
-   "profiles": [
-    "northern-star-resources"
-   ]
-  },
-  "https://www.nsrltd.com/media/ytfnuq3u/fy25-climate-change.pdf": {
-   "state": "broken-once",
-   "code": 404,
    "checked": "13 November 2026",
    "profiles": [
     "northern-star-resources"
@@ -1679,14 +1623,6 @@
    "checked": "13 November 2026",
    "profiles": [
     "telstra-group"
-   ]
-  },
-  "https://www.transurban.com/investor-centre/environmental-social-governance/esg-benchmarking": {
-   "state": "broken-once",
-   "code": 404,
-   "checked": "13 November 2026",
-   "profiles": [
-    "transurban-group"
    ]
   },
   "https://www.webull.com.au/news-detail/15183720171103232": {

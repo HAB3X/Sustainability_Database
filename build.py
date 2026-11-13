@@ -392,8 +392,6 @@ def page(rel, title, body, *, current="", description="", search=True, og_type="
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <script>try{{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}}catch(_){{document.documentElement.setAttribute("data-theme","light")}}</script>
-  <link rel="stylesheet" href="{root}assets/vendor/fontawesome/css/fontawesome.min.css">
-  <link rel="stylesheet" href="{root}assets/vendor/fontawesome/css/solid.min.css">
   <link rel="stylesheet" href="{root}assets/css/site.css">
 </head>
 <body data-root="{root}">
@@ -412,7 +410,7 @@ def page(rel, title, body, *, current="", description="", search=True, og_type="
   </header>
   <main class="wrap" id="main" tabindex="-1">
 {search_box(compact=True) if search else ""}
-{body.replace('<i class="fas ', '<i aria-hidden="true" class="fas ')}
+{re.sub(r'<i class="fas [^"]*"></i>\s?', '', body)}
   </main>
   <footer class="site-footer">
     <div class="wrap">
@@ -650,7 +648,7 @@ def company_page(c):
 </nav>
 <section class="card" id="summary">
   <h2><i class="fas fa-bolt"></i> In short</h2>
-  <p style="font-size:19px;line-height:1.5">{cited(p["summary"])}</p>
+  <p class="lead-text">{cited(p["summary"])}</p>
   {flags_html}
 </section>
 {rating_html}
@@ -663,8 +661,8 @@ def company_page(c):
 <section class="card" id="assessment">
   <h2><i class="fas fa-scale-balanced"></i> Strengths and concerns</h2>
   <div class="two-col">
-    <div><h3 style="margin-top:.5rem;color:var(--no-text)"><i class="fas fa-circle-check"></i> Strengths</h3>{ul(p.get("strengths")) or '<p class="missing">None recorded yet.</p>'}</div>
-    <div><h3 style="margin-top:.5rem;color:var(--yes-text)"><i class="fas fa-triangle-exclamation"></i> Concerns</h3>{ul(p.get("concerns")) or '<p class="missing">None recorded yet.</p>'}</div>
+    <div><h3><i class="fas fa-circle-check"></i> Strengths</h3>{ul(p.get("strengths")) or '<p class="missing">None recorded yet.</p>'}</div>
+    <div><h3><i class="fas fa-triangle-exclamation"></i> Concerns</h3>{ul(p.get("concerns")) or '<p class="missing">None recorded yet.</p>'}</div>
   </div>
   <h3>Involvement flags</h3>
   {flags_section}
@@ -716,7 +714,7 @@ def company_rows(rows, root):
             f'<tr data-name="{e(c["name"].lower())} {e(c["asx"].lower())} {e(c["nzx"].lower())} {e(c.get("other", "").lower())}" '
             f'data-sector="{e(SECTOR[c["sector"]]["slug"])}" data-full="{1 if c["profile"] else 0}" data-flags="{flags}" '
             f'data-index="{INDEX_SHORT.get(c["index"], "")}" data-grade="{GRADE_NUM[c["rating"]["overall"]] if c["rating"] and not c["profile"].get("example") else 0}">'
-            f'<td><a href="{root}companies/{c["slug"]}.html">{e(c["name"])}</a></td>'
+            f'<td><a href="{root}companies/{c["slug"]}.html">{e(c["name"])}</a><span class="row-code">{e(codes_text(c))}</span></td>'
             f'<td>{e(codes_text(c))}</td>'
             f'<td><a href="{root}sectors/{SECTOR[c["sector"]]["slug"]}.html">{e(SECTOR[c["sector"]]["short"])}</a></td>'
             f'<td>{rating_cell(c)}</td><td>{profile_cell(c)}</td></tr>')
@@ -811,7 +809,7 @@ def screens():
         table = (f'<div class="table-wrap"><table><thead><tr><th>Company</th><th>Code</th><th>Exposure</th><th>Detail</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if hits else '<p class="missing">No researched companies flagged yet.</p>')
         sections.append(f'<section class="card" id="{FLAG_SLUG[label]}"><h2><i class="fas fa-flag"></i> {e(label)}</h2><p class="section-lede">{e(desc)}.</p>{table}</section>')
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Flags</h1>
+    body = f"""<div class="page-title"><div><h1>Flags</h1>
 <p class="page-subtitle">Find companies involved in activities many people want to avoid. Only researched companies are screened, so a company missing from a list may simply not be researched yet.</p></div></div>
 <nav class="toc">{"".join(f'<a href="#{FLAG_SLUG[k]}">{e(k)}</a>' for k in FLAG_TYPES)}</nav>
 {"".join(sections)}"""
@@ -824,7 +822,7 @@ def directory():
                       for s in sorted(sectors, key=lambda s: s["short"]) if s["companies"])
     flag_opts = "".join(f'<option value="{FLAG_SLUG[k]}">{e(k)}</option>' for k in FLAG_TYPES)
     sel = 'class="control"'
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Directory</h1>
+    body = f"""<div class="page-title"><div><h1>Directory</h1>
 <p class="page-subtitle">Every company listed on the ASX, NZX, PNGX and SPX, plus researched private businesses. {len(companies):,} entries, {len(FULL)} with full profiles.</p></div></div>
 <section class="card">
   <div class="controls">
@@ -882,7 +880,7 @@ def home():
   <p class="lede">Plain-English sustainability profiles of every listed company in Oceania. Ratings, flags and sources, without the marketing.</p>
   {search_box()}
 </section>
-<div class="grid stats" style="text-align:center">
+<div class="grid stats">
   <div class="tile"><p class="stat-number">{listed:,}</p><p class="tile-meta">listed companies covered</p></div>
   <div class="tile"><p class="stat-number">{len(FULL)}</p><p class="tile-meta">full researched profiles</p></div>
   <div class="tile"><p class="stat-number">{len(FLAG_TYPES)}</p><p class="tile-meta">screens for coal, gambling and more</p></div>
@@ -899,7 +897,7 @@ def home():
 <h2 class="section-title">Browse by sector</h2>
 <p class="section-lede">Every company, grouped by industry, with what matters most in each. <a href="sectors/index.html">All sectors ›</a></p>
 <div class="grid">{sector_tiles}</div>
-<section class="card" style="margin-top:56px">
+<section class="card" style="margin-top:64px">
   <h2><i class="fas fa-route"></i> How to read a profile</h2>
   <ul>
     <li><strong>Rating:</strong> an overall grade from A (best) to E (worst), built from climate, environment, people and governance. <a href="about_us.html#ratings">How ratings work</a>.</li>
@@ -928,7 +926,7 @@ def about():
         ("People and society", "Workers and supply chains, customers, product harm (for example gambling or alcohol), communities and First Nations rights."),
         ("Governance", "Board independence, executive pay, shareholder rights, transparency, misconduct and the ISS governance score."),
     ])
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>About</h1>
+    body = f"""<div class="page-title"><div><h1>About</h1>
 <p class="page-subtitle">A free, open source database that shows how companies in Australia, New Zealand and the Pacific affect people and the planet, based on evidence rather than branding.</p></div></div>
 <section class="card">
   <h2><i class="fas fa-seedling"></i> What sustainability means here</h2>
@@ -1005,7 +1003,7 @@ def frameworks():
     cards = "".join(
         f'<section class="card"><h2><i class="fas {icon}"></i> {e(name)}</h2><p class="small-note" style="margin-top:-.4rem">{e(kind)}</p><p>{e(text)}</p></section>'
         for name, icon, kind, text in items)
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Frameworks</h1>
+    body = f"""<div class="page-title"><div><h1>Frameworks</h1>
 <p class="page-subtitle">The standards and models companies use to report on sustainability, and what each one actually measures.</p></div></div>
 {cards}"""
     return rel, page(rel, "Frameworks", body, current=rel)
@@ -1053,7 +1051,7 @@ def screener():
         f'<label class="check"><input type="checkbox" name="avoid" value="{FLAG_SLUG[k]}"> {e(k)}</label>' for k in FLAG_TYPES)
     presets = "".join(f'<button type="button" class="chip-btn" data-preset="{i}" title="{e(d)}">{e(n)}</button>'
                       for i, (n, d, _) in enumerate(SCREENER_PRESETS))
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Screener</h1>
+    body = f"""<div class="page-title"><div><h1>Screener</h1>
 <p class="page-subtitle">Find companies that match your values. Set minimum ratings, choose activities to avoid, and narrow by sector, size and exchange.</p></div></div>
 <section class="card" aria-labelledby="sc-filters-h">
   <h2 id="sc-filters-h" class="sr-only">Filters</h2>
@@ -1065,7 +1063,7 @@ def screener():
     </fieldset>
     <fieldset><legend>Avoid these activities</legend>
       <div class="check-grid">{flag_checks}</div>
-      <label class="field" style="margin-top:.6rem"><span>Count a company as involved when its exposure is</span>
+      <label class="field" style="margin-top:.6rem"><span>Count as involved when exposure is</span>
         <select class="control" id="sc-level"><option value="any">Any level</option><option value="medium">Medium or high</option><option value="high">High only</option></select></label>
     </fieldset>
     <fieldset><legend>Company</legend>
@@ -1192,10 +1190,10 @@ def compare():
         f'<select class="control grow" id="cmp-{i}" aria-label="Company {i + 1}"><option value="">{"Choose a company" if i < 2 else "Add a third (optional)"}</option>{opts}</select>'
         for i in range(3))
     pillar_labels = json.dumps([label for _, label in PILLARS])
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Compare</h1>
+    body = f"""<div class="page-title"><div><h1>Compare</h1>
 <p class="page-subtitle">Put up to three rated companies side by side. Only companies with a full, rated profile can be compared.</p></div></div>
 <section class="card">
-  <div class="controls">{selects}</div>
+  <div class="controls compare-controls">{selects}</div>
   <div class="table-wrap" style="margin-top:1rem"><table class="compare-table" id="cmp-table"></table></div>
   <p class="small-note" id="cmp-note"></p>
 </section>
