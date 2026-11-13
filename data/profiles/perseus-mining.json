@@ -21,17 +21,17 @@
     "social": "B",
     "governance": "B",
     "why": {
-      "t": "Reports a 2030 target to cut scope 1 and 2 emissions and has a climate policy, but intensity has barely moved and it has no net zero goal.",
+      "t": "Has a climate policy and reports emissions with assurance, but intensity has barely moved and it has no dated target or net zero goal.",
       "s": [
-        4,
         2,
-        5
+        4,
+        6
       ]
     }
   },
   "climate": {
     "target": {
-      "t": "A 46% cut in scope 1 and 2 emissions by 2030 from 2022 levels, as reported by DitchCarbon",
+      "t": "No dated emissions target. Its climate policy sets a pathway to cut scope 1 and 2 emissions through efficiency and low-emission technology once commercially viable",
       "s": [
         4
       ]
@@ -46,28 +46,22 @@
       {
         "t": "Reported scope 1 emissions of 215,219 t CO2-e and scope 2 emissions of 56,237 t in 2024.",
         "s": [
-          6
+          5
         ]
       },
       {
         "t": "Its climate policy says it will cut scope 1 and 2 emissions through efficiency and will adopt renewables and electrification as they become commercially viable.",
         "s": [
-          5
+          4
         ]
       },
       {
         "t": "Extended third-party limited assurance to cover its greenhouse gas and energy data.",
         "s": [
-          7
+          6
         ]
       }
-    ],
-    "check": {
-      "net_zero": "n",
-      "scope3": "n",
-      "interim": "y",
-      "absolute": "y"
-    }
+    ]
   },
   "strengths": [
     {
@@ -79,13 +73,13 @@
     {
       "t": "Reached 96% local employment and over 81% local procurement in FY2022.",
       "s": [
-        8
+        7
       ]
     }
   ],
   "concerns": [
     {
-      "t": "Gold mining is energy intensive, and its climate policy ties emissions cuts to commercial viability rather than firm dates.",
+      "t": "Gold mining is energy intensive, and without a dated target there is no firm commitment to cut its emissions.",
       "basis": "assessment"
     }
   ],
@@ -117,12 +111,6 @@
       "year": 2025,
       "title": "Perseus Mining releases 2025 sustainability report",
       "url": "https://www.tipranks.com/news/company-announcements/perseus-mining-releases-2025-sustainability-report"
-    },
-    {
-      "author": "DitchCarbon",
-      "year": 2026,
-      "title": "Perseus Mining public profile",
-      "url": "https://production.ditchcarbon.com/organizations/90069"
     },
     {
       "author": "Perseus Mining",
