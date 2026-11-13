@@ -1,0 +1,146 @@
+{
+  "slug": "dexus",
+  "headquarters": "Sydney, New South Wales",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.dexus.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A property group that owns and manages offices, industrial estates and shopping centres, and runs funds for other investors. It says it has kept its managed buildings at net zero for scope 1, 2 and some scope 3 emissions, using 100% renewable power plus carbon offsets.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Owns, develops and manages office, industrial, retail and healthcare property in Australia, and manages about $50 billion of property and infrastructure for outside investors.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Runs its managed buildings on 100% renewable electricity and has already passed its 2030 target to cut scope 1 and 2 emissions by 70%, but the net zero claim leans on offsets.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Keep net zero across scope 1, 2 and some scope 3 emissions in the managed portfolio, cut scope 1 and 2 emissions 70% by 2030 from 2018 and cut scope 3 emissions 25% by 2030",
+      "s": [
+        1,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Kept net zero emissions across scope 1, 2 and some scope 3 emissions in FY2025, and sourced 100% renewable energy for the managed portfolio.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Released an updated Climate Transition Action Plan in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its net emissions figure includes carbon offsets bought and retired under the Climate Active standard.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Reported about 108,000 tonnes of scope 1, 2 and 3 emissions in FY2025. Operational waste made up about 65% of its reported scope 3 emissions.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions are already well below its 2030 target of a 70% cut from 2018.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "p",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "The listed trust and three of its funds kept 5-star GRESB ratings in the half year to December 2025.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Uses 100% renewable electricity in its managed portfolio.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "The net zero claim depends partly on buying carbon offsets rather than only cutting emissions.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Only some scope 3 emissions are counted in its net zero claim, so tenant and construction emissions may be left out.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Dexus",
+      "year": 2025,
+      "title": "2025 annual results (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n28xsxmvxp5t.pdf"
+    },
+    {
+      "author": "Dexus",
+      "year": 2025,
+      "title": "2025 annual results presentation and property synopsis",
+      "url": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2922n28wkxm.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2025,
+      "title": "Dexus climate targets",
+      "url": "https://tracenable.com/company/dexus/climate-targets"
+    },
+    {
+      "author": "GreenTechLead",
+      "year": 2025,
+      "title": "Dexus sustainability report 2025: renewable energy share hits 83%",
+      "url": "https://greentechlead.com/sustainability/dexus-sustainability-report-2025-renewable-energy-share-hits-83-as-ghg-emissions-reach-108246-tonnes-co2-e-54834"
+    },
+    {
+      "author": "Dexus",
+      "year": 2026,
+      "title": "2026 half year results (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wff3d8fjr3t3.pdf"
+    }
+  ]
+}

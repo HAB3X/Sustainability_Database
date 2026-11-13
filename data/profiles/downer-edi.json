@@ -1,0 +1,137 @@
+{
+  "slug": "downer-edi",
+  "headquarters": "Sydney, New South Wales",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.downergroup.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "An infrastructure services company that maintains roads, railways, trains, utilities and public facilities in Australia and New Zealand. It has science-based targets for its own emissions but none for its much larger supply chain emissions.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Builds and maintains roads, rail networks, trains and trams, power, water and telecommunications networks, and provides facilities services to governments and businesses in Australia and New Zealand.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has a 50% by 2032 cut and net zero 2050 for scope 1 and 2 using SBTi tools, but its scope 3 emissions, mostly from purchased goods, have no target.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut absolute scope 1 and 2 emissions 50% by 2032 from 2020, and reach net zero scope 1 and 2 emissions by 2050",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Set its near-term target with the SBTi near-term tool and its net zero target with the SBTi net zero tool.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions were about a quarter below its 2020 baseline of about 396,000 tonnes in 2025.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Tightened its earlier goal of net zero in the second half of the century to net zero by 2050 in FY2021.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Said in 2021 that most of its scope 3 emissions come from purchased goods and services.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Its 2025 sustainability figures were given limited assurance by PwC.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Said in 2021 it intended to set a scope 3 target in FY2022, but its current targets still cover only scope 1 and 2.",
+      "s": [
+        6,
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Downer",
+      "year": 2025,
+      "title": "Climate change and decarbonisation",
+      "url": "https://downergroup.co.nz/sustainability/climate-change-and-decarbonisation/"
+    },
+    {
+      "author": "Downer",
+      "year": 2025,
+      "title": "Climate change and decarbonisation (Australia)",
+      "url": "https://downergroup.com/sustainability/climate-change-and-decarbonisation/"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2025,
+      "title": "Downer EDI climate targets",
+      "url": "https://tracenable.com/company/downer-edi/climate-targets"
+    },
+    {
+      "author": "Downer",
+      "year": 2025,
+      "title": "Sustainability report 2025",
+      "url": "https://downergroup.com/sustainability/sustainability-report-2025/"
+    },
+    {
+      "author": "Downer",
+      "year": 2021,
+      "title": "TCFD disclosure: 2021 sustainability report",
+      "url": "https://www.downergroup.com/Content/cms/Documents/TCFD_disclosures/TCFD_Disclosure_-_2021_Sustainability_Report.pdf"
+    },
+    {
+      "author": "Downer",
+      "year": 2021,
+      "title": "Environment: decarbonisation",
+      "url": "https://sustainability.downergroup.com/2021/environment-decarbonisation.html"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "cleanaway-waste-management",
+  "headquarters": "Melbourne, Victoria",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.cleanaway.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A waste, recycling and liquid waste company that runs landfills, recycling plants and collection trucks. Methane from its landfills makes it a large emitter, and it is working to capture more of that gas for power.",
+    "s": [
+      1,
+      2,
+      5
+    ]
+  },
+  "does": "Collects, sorts, recycles, treats and disposes of household, commercial, industrial, liquid and hazardous waste across Australia, and runs landfills that turn captured gas into electricity.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has a net zero 2050 goal for scope 1 and 2 and is cutting landfill methane, but emissions stay above one million tonnes a year and scope 3 has no target.",
+      "s": [
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by 2050, with 2030 cuts of 34% for methane and 43% for carbon dioxide",
+      "s": [
+        1,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Gross scope 1 and 2 emissions were 1,134 kt CO2-e in FY2025, and its latest figure is 1,018 kt.",
+        "s": [
+          2,
+          5
+        ]
+      },
+      {
+        "t": "Captured 266.9 million cubic metres of landfill gas and generated 219.1 GWh of energy from it in the latest year.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Beat its stretch long-term incentive target in FY2025, with gross scope 1 methane at 83% of its FY2022 baseline.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Its 2050 target for methane is a 57% cut rather than net zero.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Estimated its upstream scope 3 emissions for the first time at about 484 kt CO2-e, using FY2024 data.",
+        "s": [
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "The Clean Energy Finance Corporation committed new funding in late 2025 to help cut landfill methane.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Its sustainability data receives limited assurance from Ernst & Young.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its net emissions in FY2025 relied on 460 kt of third-party carbon offsets.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "There is no scope 3 target yet, even though it now measures upstream scope 3 emissions.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    11,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Cleanaway",
+      "year": 2025,
+      "title": "Sustainability at Cleanaway",
+      "url": "https://www.cleanaway.com.au/sustainability"
+    },
+    {
+      "author": "Cleanaway",
+      "year": 2025,
+      "title": "ESG data book 2025",
+      "url": "https://bulletin.webull.com/qbd/announcement/20251118/499501340/8da4cea0fad9cc46a6446278ff0e5dd3.pdf"
+    },
+    {
+      "author": "Cleanaway",
+      "year": 2025,
+      "title": "Sustainability report",
+      "url": "https://www.cleanaway.com.au/?p=189243"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "Cleanaway Waste Management 2025 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/cleanaway-waste-management/2025/annual-report"
+    },
+    {
+      "author": "Cleanaway",
+      "year": 2026,
+      "title": "Sustainability performance",
+      "url": "https://www.cleanaway.com.au/sustainability-performance"
+    },
+    {
+      "author": "Clean Energy Finance Corporation",
+      "year": 2025,
+      "title": "Cleanaway targets cleaner ways to reduce waste sector emissions",
+      "url": "https://www.cefc.com.au/case-studies/cleanaway-targets-cleaner-ways-to-reduce-waste-sector-emissions/"
+    }
+  ]
+}

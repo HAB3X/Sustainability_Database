@@ -1,0 +1,162 @@
+{
+  "slug": "dyno-nobel",
+  "headquarters": "Melbourne, Victoria",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.dynonobel.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "An explosives maker for mining, formerly called Incitec Pivot. Making ammonium nitrate releases nitrous oxide, a strong greenhouse gas, and the company has fitted abatement units that remove most of it at two big plants.",
+    "s": [
+      3,
+      4,
+      5
+    ]
+  },
+  "does": "Makes ammonia, ammonium nitrate and explosives and supplies blasting services to mines and quarries in Australia, the Americas and other regions. It is selling or closing its old fertiliser business.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Met its 2025 target and set new absolute targets of 25% by 2030 and 50% by 2036, but its net zero goal is only an ambition and it remains a heavy emitter.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 25% by 2030 and 50% by 2036 from 2020, with an ambition of net zero by 2050 or sooner",
+      "s": [
+        1,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Met its short-term target of a 5% absolute cut in scope 1 and 2 emissions by 2025 against its 2020 baseline.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Set a new 25% by 2030 target and a 50% by 2036 target in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its tertiary abatement units remove more than 95% of nitrous oxide from nitric acid production.",
+        "s": [
+          3,
+          4
+        ]
+      },
+      {
+        "t": "The Moranbah and Louisiana, Missouri abatement projects are expected to cut about 750 kt CO2-e a year.",
+        "s": [
+          7
+        ]
+      },
+      {
+        "t": "Set new scope 3 targets at business unit level in 2025.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "p",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Was included in the S&P Global Sustainability Yearbook 2025.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Spent $20 million on nitrous oxide abatement at its Moranbah plant in Queensland.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Net zero by 2050 is described as an ambition rather than a firm target.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Plans to close the Phosphate Hill site by 30 September 2026 if no buyer is found, which raises jobs and site clean-up questions.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Dyno Nobel",
+      "year": 2025,
+      "title": "Dyno Nobel releases FY25 results",
+      "url": "https://www.dynonobel.com.au/media/news/dyno-nobel-releases-fy25-results/"
+    },
+    {
+      "author": "Dyno Nobel",
+      "year": 2025,
+      "title": "FY25 results (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20251110/pdf/06rq4ds77tyw7k.pdf"
+    },
+    {
+      "author": "Dyno Nobel",
+      "year": 2025,
+      "title": "Louisiana, Missouri emissions reduction project",
+      "url": "https://dynonobel.com/globalassets/dyno-nobel-shared-assets/resource-hub/media-releases/news-release_louisiana-mo-emissions-reduction-project.pdf"
+    },
+    {
+      "author": "Incitec Pivot",
+      "year": 2024,
+      "title": "Dyno Nobel invests $20m in Moranbah plant to lower GHG emissions",
+      "url": "https://incitecpivot.com.au/news/media/dyno-nobel-invests-$20m-in-moranbah-plant-to-lower-ghg-emissions"
+    },
+    {
+      "author": "Kalkine Media",
+      "year": 2025,
+      "title": "Dyno Nobel embraces sustainable future with new name",
+      "url": "https://kalkinemedia.com/au/news/market-updates/dyno-nobel-embraces-sustainable-future-with-new-name-and-robust-environmental-initiatives"
+    },
+    {
+      "author": "Dyno Nobel",
+      "year": 2025,
+      "title": "Chair and CEO addresses to the 2025 annual general meeting",
+      "url": "https://bulletin.webull.com/qbd/announcement/20251218/499501877/685a54b61089ce1a1925163f2d8c650c.pdf"
+    },
+    {
+      "author": "Planet Tracker",
+      "year": 2026,
+      "title": "Dyno Nobel engagement sheet",
+      "url": "https://planet-tracker.org/wp-content/uploads/2026/02/Dyno-Nobel-CTA-Engagement-Sheet.pdf"
+    }
+  ]
+}
