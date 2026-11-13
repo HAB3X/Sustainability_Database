@@ -1,0 +1,570 @@
+{
+ "AFC": {
+  "address": "PO Box 230122, Botany, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.afcnz.com"
+ },
+ "AFI": {
+  "address": "Mail Box 146, 101 Collins Street, Melbourne, VIC 3000",
+  "headquarters": "Melbourne, VIC",
+  "website": "http://www.afi.com.au/"
+ },
+ "AFT": {
+  "address": "Level 1, 129 Hurstmere Road, Takapuna, Auckland 0622",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.aftpharm.com"
+ },
+ "AGL": {
+  "address": "Chief Financial Officer, PO Box 105 675, Auckland 1143",
+  "headquarters": "Auckland, NZ",
+  "website": "https://accordant.nz/"
+ },
+ "AIA": {
+  "address": "PO Box 73020 Auckland Airport         Manukau 2150",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.aucklandairport.co.nz/"
+ },
+ "AIR": {
+  "address": "Private Bag 92007 Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.airnewzealand.com/"
+ },
+ "ALF": {
+  "address": "Level 4, 131 Queen Street, Auckland CBD",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.alliedfarmers.co.nz"
+ },
+ "ANZ": {
+  "address": "ANZ Centre, Level 9, 833 Collins Street, Melbourne 3008",
+  "headquarters": "Melbourne, VIC",
+  "website": "http://www.anz.com.au/"
+ },
+ "AOF": {
+  "address": "78 Apollo Drive, Rosedale, Auckland 0632",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.wdtl.com/"
+ },
+ "APL": {
+  "address": "PO Box 37953, Parnell, Auckland 1151",
+  "headquarters": "Auckland, NZ",
+  "website": "https://assetplusnz.co.nz/"
+ },
+ "ARB": {
+  "address": "PO Box 68249 Wellesley Street Auckland 1145",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.arborgenholdings.com"
+ },
+ "ARG": {
+  "address": "PO Box 90214, Auckland 1142",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.argosy.co.nz/"
+ },
+ "ATM": {
+  "address": "PO Box 163, Shortland Street, Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.thea2milkcompany.com"
+ },
+ "BAI": {
+  "address": "PO Box 105 745, Auckland 1143",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.beingai.group/"
+ },
+ "BFG": {
+  "address": "PO Box 147320, Ponsonby, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.burgerfuel.com/"
+ },
+ "BGP": {
+  "website": "http://www.briscoegroup.co.nz/"
+ },
+ "BLT": {
+  "address": "399 Moray Place, Dunedin Central Dunedin 9016",
+  "headquarters": "Dunedin, NZ",
+  "website": "http://www.blis.co.nz/"
+ },
+ "BPG": {
+  "address": "C- Duncan Cotterill Level 7, 50 Customhouse Quay Wellington 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.blackpearl.com"
+ },
+ "BRW": {
+  "address": "PO Box 97-040 South Auckland Auckland 2241",
+  "headquarters": "Auckland, NZ",
+  "website": "https://bremworth.co.nz/investor-centre"
+ },
+ "CCC": {
+  "address": "2/105 Jervois Rd, Herne Bay, Auckland 1011, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.cookscoffeecompany.com/"
+ },
+ "CDI": {
+  "address": "PO Box 3248 Shortland Street Auckland 1140",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.cdlinvestments.co.nz/"
+ },
+ "CEN": {
+  "address": "PO Box 10 742 The Terrace Wellington 6143",
+  "headquarters": "Wellington, NZ",
+  "website": "http://www.contactenergy.co.nz/"
+ },
+ "CHI": {
+  "address": "Private Bag 9024 Whangarei 0148",
+  "headquarters": "Whangarei, NZ",
+  "website": "https://www.channelnz.com"
+ },
+ "CMO": {
+  "address": "PO Box 6159 Te Aro Wellington 6141",
+  "headquarters": "Wellington, NZ",
+  "website": "http://www.colmotor.co.nz/"
+ },
+ "CNU": {
+  "address": "Level 10, 1 Willis Street, Wellington, New Zealand",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.chorus.co.nz"
+ },
+ "CRP": {
+  "address": "Level 1, 93 The Terrace, Wellington 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.rockphosphate.co.nz"
+ },
+ "CVT": {
+  "address": "Private Bag 1 Te Puke 3153",
+  "website": "http://www.comvita.co.nz/"
+ },
+ "DGL": {
+  "address": "PO Box 91681 Victoria Street West Auckland 1142",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.delegat.co.nz/"
+ },
+ "EBO": {
+  "address": "PO Box 411 Christchurch 8140",
+  "headquarters": "Christchurch, NZ",
+  "website": "https://investor.ebosgroup.com/"
+ },
+ "ENS": {
+  "address": "16 Hugo Johnston Drive, Penrose, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.enprisegroup.com"
+ },
+ "ERD": {
+  "address": "260 Oteha Valley Road, Albany, Auckland 0632",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.eroad.co.nz"
+ },
+ "FBU": {
+  "address": "Private Bag 92114, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.fletcherbuilding.com/"
+ },
+ "FCG": {
+  "address": "Private Bag 92032, Auckland Mail Centre, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.fonterra.com/"
+ },
+ "FPH": {
+  "address": "PO Box 14348 Panmure Auckland 1741",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.fphcare.co.nz/"
+ },
+ "FRW": {
+  "address": "DX Box CX 10120, Freightways House, 32 Botha Road, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.freightways.co.nz/"
+ },
+ "FWL": {
+  "address": "PO Box 67 Renwick, Marlborough",
+  "website": "http://www.foleywines.co.nz/"
+ },
+ "GEN": {
+  "address": "PO Box 1314, Shortland Street, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.gencap.co.nz"
+ },
+ "GNE": {
+  "address": "Level 6, 155 Fanshawe Street, Auckland 1010, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.genesisenergy.co.nz/"
+ },
+ "GNZ": {
+  "address": "P O Box 90940, Auckland Mail Centre, Auckland 1142",
+  "headquarters": "Auckland, NZ",
+  "website": "https://nz.goodman.com/"
+ },
+ "GTK": {
+  "address": "17 Hargreaves Street, St Marys Bay, Auckland 1011",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.gentrack.com"
+ },
+ "GXH": {
+  "address": "Millennium Centre, 602 Great South Rd, Ellerslie, Auckland 1051",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.greencrosshealth.co.nz"
+ },
+ "HGH": {
+  "address": "Level Three Heartland House, 35 Teed Street, New Market, Auckland 1023",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.heartlandgroup.info/"
+ },
+ "HLG": {
+  "address": "PO Box 91148 Auckland Mail Centre Auckland 1141",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.hallensteinglasson.co.nz/"
+ },
+ "IFT": {
+  "address": "PO Box 320 Wellington 6140",
+  "headquarters": "Wellington, NZ",
+  "website": "http://www.infratil.com/"
+ },
+ "IKE": {
+  "address": "Level 2, 79 Boulcott Street, Wellington Central, 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.ikegps.com"
+ },
+ "IPL": {
+  "address": "Level 12, 34 Shortland Street, Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.investoreproperty.co.nz"
+ },
+ "IPR": {
+  "address": "Level 5, 50 Customhouse Quay, Wellington 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.iperion.co.nz"
+ },
+ "KMD": {
+  "address": "223 Tuam Street, Christchurch 8011",
+  "headquarters": "Christchurch, NZ",
+  "website": "https://www.kmdbrands.com/"
+ },
+ "KPG": {
+  "address": "Level 7, Vero Centre, 48 Shortland Street",
+  "website": "https://www.kp.co.nz"
+ },
+ "LIC": {
+  "address": "Private Bag 3016 Hamilton",
+  "headquarters": "Hamilton, NZ",
+  "website": "http://www.lic.co.nz/"
+ },
+ "LOC": {
+  "address": "Level 17, PwC Tower 15 Customs Street West Auckland, 1010 New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://locatetech.nz/"
+ },
+ "LOD": {
+  "address": "Level 1, 111 Hurstmere Road, Takapuna, Auckland 0622",
+  "headquarters": "Auckland, NZ",
+  "website": "https://lodestone.co.nz/"
+ },
+ "MCK": {
+  "address": "PO Box 5640 Wellesley Street Auckland 1141",
+  "headquarters": "Auckland, NZ",
+  "website": "https://mckhotels.co.nz/investors/"
+ },
+ "MCY": {
+  "address": "33 Broadway, Newmarket, Auckland 1023",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.mercury.co.nz"
+ },
+ "MEE": {
+  "address": "Level 1, 25 Broadway, Newmarket, Auckland 1141",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.metoday.com"
+ },
+ "MEL": {
+  "address": "Level 2, 98 Customhouse Quay, Wellington, 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "http://www.meridianenergy.co.nz/"
+ },
+ "MEX": {
+  "address": "3 Richardson Street, West Perth WA 6005",
+  "headquarters": "Perth, WA",
+  "website": "https://www.mineralsexploration.com.au"
+ },
+ "MFB": {
+  "address": "Level 3, 56 Parnell Road, Parnell, Auckland, 1052",
+  "headquarters": "Auckland, NZ",
+  "website": "https://investors.myfoodbag.co.nz/"
+ },
+ "MFT": {
+  "address": "PO Box 14-038 Panmure Auckland 1741",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.mainfreight.com/"
+ },
+ "MHJ": {
+  "address": "34 Southgate Avenue, Cannon Hill, Queensland, 4170",
+  "website": "https://investor.michaelhill.com"
+ },
+ "MKR": {
+  "address": "Level 4 Grafton Bond Building, 201 Kent Street, Sydney",
+  "headquarters": "Sydney, NSW",
+  "website": "https://manukaresources.com.au/"
+ },
+ "MLN": {
+  "address": "Private Bag 93502, Takapuna, Auckland 0740",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.marlin.co.nz/"
+ },
+ "MOV": {
+  "address": "24-30 Paraite Road, Bell Block, New Plymouth, 4312, New Zealand",
+  "headquarters": "New Plymouth, NZ",
+  "website": "https://www.movelogistics.com/"
+ },
+ "MPG": {
+  "address": "PO Box 58-144, Botany, Auckland 2163",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.metroglass.co.nz"
+ },
+ "NPH": {
+  "address": "Breakwater Road, PO Box 947, Napier 4140",
+  "headquarters": "Napier, NZ",
+  "website": "https://www.napierport.co.nz"
+ },
+ "NTL": {
+  "address": "2b Gibraltar Cres, Parnell, Auckland 1052",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.newtalismangoldmines.co.nz/"
+ },
+ "NZK": {
+  "address": "PO Box 1180, Nelson 7040",
+  "headquarters": "Nelson, NZ",
+  "website": "https://www.kingsalmon.co.nz"
+ },
+ "NZL": {
+  "address": "Duncan Cotterill, Level 5, 50 Customhouse Quay, Wellington 6011",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.nzrlc.co.nz"
+ },
+ "NZM": {
+  "address": "Private Bag 92198, Victoria Street West, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.nzme.co.nz"
+ },
+ "NZX": {
+  "address": "PO Box 2959 Wellington 6140",
+  "headquarters": "Wellington, NZ"
+ },
+ "OCA": {
+  "address": "188 Quay Street, Auckland 1010, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.oceaniahealthcare.co.nz"
+ },
+ "PCT": {
+  "address": "Level 12, PwC Tower, 188 Quay Street, Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.precinct.co.nz"
+ },
+ "PEB": {
+  "address": "PO Box 56 Dunedin 9016",
+  "headquarters": "Dunedin, NZ",
+  "website": "http://www.pacificedgedx.com"
+ },
+ "PFI": {
+  "address": "PO Box 1147, Shortland Street, Auckland 1140",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.pfi.co.nz/"
+ },
+ "PGW": {
+  "address": "PO Box 292 Christchurch 8042",
+  "headquarters": "Christchurch, NZ",
+  "website": "http://www.pggwrightson.co.nz/"
+ },
+ "PHL": {
+  "address": "c/- Duncan Cotterill, Level 5, 50 Customhouse Quay, Wellington Central, Wellington 6011 New Zealand",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.promisia.co.nz/"
+ },
+ "POT": {
+  "address": "Private Bag 12504 Tauranga Mail Centre Tauranga 3143",
+  "headquarters": "Tauranga, NZ",
+  "website": "http://www.port-tauranga.co.nz/"
+ },
+ "PYS": {
+  "address": "85 The Esplanade Petone Lower Hutt 5012",
+  "headquarters": "Lower Hutt, NZ",
+  "website": "https://www.paysauce.com/"
+ },
+ "RAD": {
+  "address": "Level 4, 56 Parnell Road, Parnell, Auckland, 1052",
+  "headquarters": "Auckland, NZ",
+  "website": "https://radiuscare.co.nz/"
+ },
+ "RGI": {
+  "address": "1500-1055 West Georgia St., Vancouver, British Columbia, V6E 4N7, Canada",
+  "website": "https://ruagold.com/"
+ },
+ "RUA": {
+  "address": "704 Te Araroa Road RD3 Ruatoria 4083 New Zealand",
+  "website": "https://www.ruabio.com"
+ },
+ "RYM": {
+  "address": "PO Box 771 Christchurch 8140",
+  "headquarters": "Christchurch, NZ",
+  "website": "http://www.rymanhealthcare.co.nz/"
+ },
+ "SAN": {
+  "address": "PO Box 443, Shortland Street, Auckland 1140",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.sanford.co.nz/"
+ },
+ "SCL": {
+  "address": "52 Cashel Street, Christchurch Central, Christchurch 8013",
+  "headquarters": "Christchurch, NZ",
+  "website": "https://www.scalescorporation.co.nz"
+ },
+ "SCT": {
+  "address": "Private Bag 1960 Dunedin 9054",
+  "headquarters": "Dunedin, NZ",
+  "website": "http://www.scott.co.nz/"
+ },
+ "SDL": {
+  "address": "PO Box 301248, Albany, Auckland 0752",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.solutiondynamics.com/"
+ },
+ "SEK": {
+  "address": "PO Box 47, Te Puke 3153",
+  "website": "http://www.seeka.co.nz/"
+ },
+ "SKC": {
+  "address": "PO Box 6443 Wellesley Street Auckland 1141",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.skycity.co.nz/"
+ },
+ "SKL": {
+  "address": "Level 3, 205 Great South Road, Greenlane, Auckland 1051",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.skellerupholdings.com"
+ },
+ "SKO": {
+  "address": "Level 2, Unit 20 125 The Strand Parnell Auckland 1010 New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.serko.com"
+ },
+ "SKT": {
+  "address": "PO Box 9059 Newmarket Auckland 1149",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.sky.co.nz"
+ },
+ "SMI": {
+  "address": "Level 1, 371 Queen Street Brisbane, Queensland",
+  "headquarters": "Brisbane, QLD",
+  "website": "https://www.santanaminerals.com"
+ },
+ "SML": {
+  "address": "1028 Heslerton Road, RD13, Rakaia 7783",
+  "website": "https://www.synlait.com"
+ },
+ "SPG": {
+  "address": "Level 12, 34 Shortland Street, Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.strideproperty.co.nz"
+ },
+ "SPK": {
+  "address": "Level 1 50 Albert Street Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.sparknz.co.nz"
+ },
+ "SPN": {
+  "address": "PO Box 1 Bluff 9842",
+  "website": "http://www.southport.co.nz/"
+ },
+ "STU": {
+  "address": "PO Box 58880, Botany, Auckland 2163, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.steelandtube.co.nz/"
+ },
+ "SUM": {
+  "address": "PO Box 5187, Wellington 6140",
+  "headquarters": "Wellington, NZ",
+  "website": "https://www.summerset.co.nz"
+ },
+ "SVR": {
+  "address": "PO Box 106233, Auckland 1010, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.savorgroup.co.nz/"
+ },
+ "TAH": {
+  "address": "536 Kennedy Road, Greenmeadows, Napier",
+  "headquarters": "Napier, NZ",
+  "website": "http://www.thirdagehealth.co.nz/"
+ },
+ "TCM": {
+  "address": "Level 26 PwC Tower, 15 Customs Street West, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.taikocm.co.nz"
+ },
+ "TGG": {
+  "address": "PO Box 56, Shortland Street, Auckland 1140",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.tandg.global"
+ },
+ "THL": {
+  "address": "470 Oruarangi Road, Mangere, Auckland 2022, PO Box 4293, Auckland 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.thlonline.com/"
+ },
+ "TRA": {
+  "address": "PO Box 1232, Shortland Street, Auckland 1140",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.turnersautogroup.co.nz/"
+ },
+ "TRU": {
+  "address": "c/- HLB Mann Judd Limited, Level 6, Equitable House, 57 Symonds Street, Grafton, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.truscreen.com"
+ },
+ "TWL": {
+  "address": "31 Northcroft Street, Takapuna, Auckland",
+  "headquarters": "Auckland, NZ",
+  "website": "https://tradewindow.io/"
+ },
+ "TWR": {
+  "address": "Level 5, 136 Fanshawe Street, Auckland 1010, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.tower.co.nz"
+ },
+ "VCT": {
+  "address": "PO Box 99882 Newmarket Auckland 1149",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.vector.co.nz/"
+ },
+ "VGL": {
+  "address": "Shed 12, City Works Depot, 90 Wellesley Street West, Auckland 1010, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.vista.co"
+ },
+ "VHP": {
+  "address": "Level 17, HSBC Tower, 188 Quay Street, Auckland Central 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.vitalhealthcareproperty.co.nz/"
+ },
+ "VNT": {
+  "address": "Level 27 155 Miller Street North Sydney NSW 2060",
+  "headquarters": "Sydney, NSW",
+  "website": "https://www.ventia.co.nz/"
+ },
+ "VSL": {
+  "address": "29 Neales Road, East Tamaki, Auckland 2013, New Zealand",
+  "headquarters": "Auckland, NZ",
+  "website": "https://vulcan.co/"
+ },
+ "WBC": {
+  "address": "Level 18, 275 Kent Street Sydney NSW, AUSTRALIA",
+  "headquarters": "Sydney, NSW",
+  "website": "http://www.westpac.com.au/"
+ },
+ "WCO": {
+  "address": "16 Branston Street, Hornby, Christchurch, 8024",
+  "headquarters": "Christchurch, NZ",
+  "website": "https://wasteco.co.nz/"
+ },
+ "WHS": {
+  "address": "26 The Warehouse Way, Northcote PO Box 33-470, Takapuna Auckland 0740",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.thewarehouse.co.nz/"
+ },
+ "WIN": {
+  "address": "Level 2, 11 Westhaven Drive, Cracker Bay, Auckland, 1010",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.winton.nz/"
+ }
+}
