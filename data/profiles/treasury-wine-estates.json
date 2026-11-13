@@ -1,0 +1,147 @@
+{
+  "slug": "treasury-wine-estates",
+  "headquarters": "Melbourne, VIC",
+  "founded": "2011",
+  "employees": "",
+  "website": "https://www.tweglobal.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global wine company owning brands such as Penfolds, 19 Crimes and Wolf Blass. It now runs on 100% renewable electricity and has cut its operational emissions by about two thirds since 2021.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Grows grapes and makes and sells wine under brands including Penfolds, Wolf Blass, Lindeman's, 19 Crimes, Squealing Pig and Beringer, with vineyards and wineries in Australia, the US, New Zealand and Europe.",
+  "flags": [
+    {
+      "label": "Alcohol",
+      "level": "high",
+      "note": "Makes and sells wine",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Strong progress on operational emissions and water stewardship, but it sells alcohol and is reviewing some climate adaptation targets.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2030, with 100% renewable electricity (achieved)",
+      "s": [
+        2,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Switched to 100% renewable electricity across its global operations at the end of 2024, using on-site solar, renewable certificates and power purchase agreements.",
+        "s": [
+          2,
+          4
+        ]
+      },
+      {
+        "t": "Cut operational emissions 65% since 2021, with scope 1 emissions falling from 21.5 to 16.5 kilotonnes in FY2026.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Says its $100 million climate adaptation target is under review.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Installed smart water meters at all production sites in high and medium risk catchments.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Removed 5,000 tonnes of glass from its products by lightweighting bottles.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Opened a $15 million facility for no and low-alcohol wine.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its shift to small-batch luxury wine has made its water and energy use less efficient.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    6,
+    12,
+    15
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Treasury Wine Estates 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/treasury-wine-estates/2025/cultivating-a-brighter-future-report"
+    },
+    {
+      "author": "Wine Industry Advisor",
+      "year": "2025, October 9",
+      "title": "Treasury Wine Estates releases Cultivating a Brighter Future report",
+      "url": "https://wineindustryadvisor.com/2025/10/09/treasury-wine-estates-releases-cultivating-a-brighter-future-report/"
+    },
+    {
+      "author": "Food & Drink Business",
+      "year": "2026",
+      "title": "TWE cuts emissions, increases water and energy intensity",
+      "url": "https://www.foodanddrinkbusiness.com.au/news/twe-cuts-emissions-increases-water-and-energy-intensity"
+    },
+    {
+      "author": "Treasury Wine Estates",
+      "year": "2025",
+      "title": "Cultivating a brighter future report 2025",
+      "url": "https://a.storyblok.com/f/171317/x/c3d39083c7/2025_twe_sustainability_report.pdf"
+    },
+    {
+      "author": "Simply Wall St",
+      "year": "2025",
+      "title": "How investors are reacting to Treasury Wine Estates' net zero push",
+      "url": "https://simplywall.st/stocks/au/food-beverage-tobacco/asx-twe/treasury-wine-estates-shares/news/how-investors-are-reacting-to-treasury-wine-estates-asxtwe-n"
+    }
+  ]
+}

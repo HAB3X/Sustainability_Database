@@ -1,0 +1,137 @@
+{
+  "slug": "cochlear",
+  "headquarters": "Sydney, NSW",
+  "founded": "1981",
+  "employees": "",
+  "website": "https://www.cochlear.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global leader in implantable hearing devices, including cochlear implants and bone conduction systems. It runs its manufacturing almost entirely on renewable electricity and has net zero targets for its operations by 2030.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Designs and makes cochlear implants, sound processors and bone conduction hearing implants, with manufacturing in Australia, Sweden, China and Malaysia.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A science-aligned net zero plan covering its whole value chain, near-100% renewable power in manufacturing, and products that help people hear.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2030 and across the value chain by 2050, aligned with a science-based approach",
+      "s": [
+        2,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached 99% renewable energy at its manufacturing sites in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Disclosed its full scope 3 emissions inventory for the first time in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Aims to reduce emissions at source and limit its reliance on carbon offsets.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Cut business flight emissions 50% compared with FY2019.",
+        "s": [
+          5
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Women make up 44% of its board.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Spent over $290 million, 12% of revenue, on research and development in FY2025.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    9,
+    12
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Cochlear Ltd 2025 integrated report",
+      "url": "https://www.sustainabilityreports.com/cochlear/2025/annual-report-1"
+    },
+    {
+      "author": "Cochlear",
+      "year": "2025, December",
+      "title": "Environmental policy",
+      "url": "https://assets.cochlear.com/api/public/content/11194169203e47e39387e27773680e3b"
+    },
+    {
+      "author": "Cochlear",
+      "year": "2025",
+      "title": "Modern slavery statement 2025",
+      "url": "https://assets.cochlear.com/api/public/content/75d59787744f493eab59075f238afe32"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2026",
+      "title": "Cochlear Ltd 2026 annual report",
+      "url": "https://www.sustainabilityreports.com/cochlear/2026/annual-report"
+    },
+    {
+      "author": "Cochlear",
+      "year": "2026",
+      "title": "Carbon reduction plan",
+      "url": "https://assets.cochlear.com/api/public/content/1e5637b8249f4534948b97e34b143e6b"
+    },
+    {
+      "author": "InvestSMART",
+      "year": "2025, October 23",
+      "title": "Cochlear 2025 AGM",
+      "url": "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-coh/2440615"
+    }
+  ]
+}

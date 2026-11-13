@@ -1,0 +1,144 @@
+{
+  "slug": "ramsay-health-care",
+  "headquarters": "Sydney, NSW",
+  "founded": "1964",
+  "employees": "",
+  "website": "https://www.ramsayhealth.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major private hospital operator with hospitals in Australia, the UK and, through Ramsay Santé, Europe. It has cut operational emissions, but in 2026 it weakened its long-term climate goal.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs private hospitals, day surgeries and mental health clinics in Australia, the UK and, through its stake in Ramsay Santé, France, Sweden, Norway, Denmark and Italy, plus pharmacies.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A science-aligned 2030 target that it is on track for, but in August 2026 it narrowed its net zero goal from the whole value chain by 2040 to its own operations by 2050.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 42% by FY2030 (from 2020) and net zero scope 1 and 2 by 2050, updated in August 2026 from a previous net zero value chain goal for 2040",
+      "s": [
+        3,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 28% from its 2020 baseline by FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Changed its long-term goal in August 2026 to net zero scope 1 and 2 emissions by 2050, replacing its earlier goal of net zero across its value chain by 2040.",
+        "s": [
+          3,
+          4
+        ]
+      },
+      {
+        "t": "Cut emissions from desflurane, a potent anaesthetic gas, by 38% in a year.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Plans to install 10 MW of renewable energy at its sites by FY2029.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Won a national Banksia Award for sustainability leadership and linked 91% of its loans to sustainability performance.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Has removed more than 100 million soft plastic items from landfill.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Weakened its long-term net zero commitment in 2026.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Ramsay Health Care 2025 impact report",
+      "url": "https://www.sustainabilityreports.com/ramsay-health-care/2025/impact-report"
+    },
+    {
+      "author": "Ramsay Health Care",
+      "year": "2025",
+      "title": "Impact report highlights 60 years of caring",
+      "url": "https://www.ramsayhealth.com.au/News/General-News/New-Impact-Report-highlights-60-years-of-caring-for-people-planet-and-community"
+    },
+    {
+      "author": "Ramsay Health Care",
+      "year": "n.d.",
+      "title": "Caring for our planet",
+      "url": "https://www.ramsayhealth.com/en/sustainability/caring-for-our-planet/"
+    },
+    {
+      "author": "Ramsay Health Care UK",
+      "year": "2022",
+      "title": "Ramsay Health Care commits to net zero by 2040",
+      "url": "https://ramsayhealth.co.uk/about/news/ramsay-health-care-commits-to-net-zero-by-2040"
+    },
+    {
+      "author": "Ramsay Health Care",
+      "year": "2023",
+      "title": "Ramsay on track with net zero ambition and sustainability goals",
+      "url": "https://www.ramsayhealth.com.au/News/General-News/Ramsay-on-track-with-net-zero-ambition-sustainability-goals"
+    },
+    {
+      "author": "Ramsay Health Care",
+      "year": "n.d.",
+      "title": "Ramsay reaches 100 million soft plastic items removed from landfill",
+      "url": "https://www.ramsayhealth.com.au/News/General-News/Ramsay-reaches-100-million-soft-plastic-items-removed-from-landfill"
+    }
+  ]
+}

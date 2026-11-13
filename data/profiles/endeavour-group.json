@@ -1,0 +1,147 @@
+{
+  "slug": "endeavour-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "",
+  "employees": "",
+  "website": "https://www.endeavourgroup.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Runs Dan Murphy's and BWS, and owns 351 pub hotels through ALH, many with poker machines. Alcohol and gambling are core to its business.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs Dan Murphy's and BWS liquor stores, owns wineries through Pinnacle Drinks, and operates 351 licensed venues through ALH Hotels, offering electronic gaming, sports bars, restaurants and accommodation.",
+  "flags": [
+    {
+      "label": "Alcohol",
+      "level": "high",
+      "note": "Sells and makes alcohol through Dan Murphy's, BWS and its wineries",
+      "s": [
+        1,
+        3
+      ]
+    },
+    {
+      "label": "Gambling",
+      "level": "high",
+      "note": "Operates gaming machines in its ALH Hotels venues",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "D",
+    "governance": "C",
+    "why": {
+      "t": "Has renewable electricity and net zero goals, but its business is built on selling alcohol and running poker machines.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "100% renewable electricity by 2030 and net zero scope 1 and 2 emissions by 2050",
+      "s": [
+        1,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Committed to 100% renewable electricity by 2030 and net zero emissions by 2050 in its first sustainability strategy.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Reported about 365,924 tonnes of emissions, with emissions per million dollars of revenue down from 47.36 to 44.59 between 2022 and 2024.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Has solar systems at 277 sites and is introducing lightweight glass bottles.",
+        "s": [
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Reached Bronze Tier employer status in the Australian Workplace Equality Index two years ahead of target.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Runs electronic gaming machines across its 351 hotel venues.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Alcohol and poker machines are leading causes of preventable harm in Australia, and they are central to its revenue.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Endeavour Group",
+      "year": "2021, October 18",
+      "title": "Sustainability strategy 2030 [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20211018/pdf/451rck4j1wds5g.pdf"
+    },
+    {
+      "author": "Kalkine",
+      "year": "2025",
+      "title": "Endeavour Group low carbon research report",
+      "url": "https://kalkine.com.au/report/endeavour-group-limited-22"
+    },
+    {
+      "author": "Endeavour Group",
+      "year": "2026",
+      "title": "Annual report 2026 [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/07332wjryngb8d.pdf"
+    },
+    {
+      "author": "Kalkine",
+      "year": "2025",
+      "title": "Endeavour Group report",
+      "url": "https://kalkine.co.uk/report/endeavour-group-limited-23/"
+    },
+    {
+      "author": "Endeavour Group",
+      "year": "2024",
+      "title": "Sustainability report 2024",
+      "url": "https://endeavourgroup.com.au/wp-content/uploads/2024/09/2024-Endeavour-Group-Sustainability-Report-v2.pdf"
+    }
+  ]
+}
