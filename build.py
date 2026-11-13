@@ -352,7 +352,7 @@ def listing_text(c):
 # ---------------------------------------------------------------- layout
 
 NAV = [("index.html", "Home"), ("directory.html", "Directory"), ("sectors/index.html", "Sectors"),
-       ("screens.html", "Screens"), ("compare.html", "Compare"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
+       ("screener.html", "Screener"), ("screens.html", "Flags"), ("compare.html", "Compare"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
 
 
 def search_box(compact=False):
@@ -806,11 +806,11 @@ def screens():
         table = (f'<div class="table-wrap"><table><thead><tr><th>Company</th><th>Code</th><th>Exposure</th><th>Detail</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if hits else '<p class="missing">No researched companies flagged yet.</p>')
         sections.append(f'<section class="card" id="{FLAG_SLUG[label]}"><h2><i class="fas fa-flag"></i> {e(label)}</h2><p class="section-lede">{e(desc)}.</p>{table}</section>')
-    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Screens</h1>
+    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Flags</h1>
 <p class="page-subtitle">Find companies involved in activities many people want to avoid. Only researched companies are screened, so a company missing from a list may simply not be researched yet.</p></div></div>
 <nav class="toc">{"".join(f'<a href="#{FLAG_SLUG[k]}">{e(k)}</a>' for k in FLAG_TYPES)}</nav>
 {"".join(sections)}"""
-    return rel, page(rel, "Screens", body, current=rel)
+    return rel, page(rel, "Flags", body, current=rel)
 
 
 def directory():
@@ -887,9 +887,9 @@ def home():
   <a href="directory.html?full=1">See all {len(FULL)} full profiles ›</a></p>
 <div class="grid">{tiles}</div>
 <div class="grid" style="margin-top:22px">
-  <a class="tile" href="directory.html?sort=best"><div class="tile-icon"><i class="fas fa-arrow-up-wide-short"></i></div><h3>Highest rated</h3><p>Researched companies sorted from A to E.</p><span class="tile-link">Browse ›</span></a>
+  <a class="tile" href="screener.html"><div class="tile-icon"><i class="fas fa-filter"></i></div><h3>Screener</h3><p>Find companies that match your values: minimum ratings, activities to avoid, sector and size.</p><span class="tile-link">Open the screener ›</span></a>
   <a class="tile" href="compare.html"><div class="tile-icon"><i class="fas fa-code-compare"></i></div><h3>Compare companies</h3><p>Put up to three companies side by side.</p><span class="tile-link">Compare ›</span></a>
-  <a class="tile" href="screens.html"><div class="tile-icon"><i class="fas fa-flag"></i></div><h3>Screens</h3><p>Find companies involved in coal, gambling, weapons and more.</p><span class="tile-link">See screens ›</span></a>
+  <a class="tile" href="screens.html"><div class="tile-icon"><i class="fas fa-flag"></i></div><h3>Flags</h3><p>See which researched companies are involved in coal, gambling, weapons and more.</p><span class="tile-link">See flags ›</span></a>
 </div>
 <h2 class="section-title">Browse by sector</h2>
 <p class="section-lede">Every company, grouped by industry, with what matters most in each. <a href="sectors/index.html">All sectors ›</a></p>
@@ -900,7 +900,8 @@ def home():
     <li><strong>Rating:</strong> an overall grade from A (best) to E (worst), built from climate, environment, people and governance. <a href="about_us.html#ratings">How ratings work</a>.</li>
     <li><strong>Full profile:</strong> a short summary, strengths and concerns, flags, climate targets and governance, with numbered sources.</li>
     <li><strong>Basic listing:</strong> every other listed company, with its exchange description and what to look for in its sector.</li>
-    <li><strong>Screens:</strong> lists of researched companies involved in coal, gambling, weapons and other activities. <a href="screens.html">See screens</a>.</li>
+    <li><strong>Flags:</strong> lists of researched companies involved in coal, gambling, weapons and other activities. <a href="screens.html">See flags</a>.</li>
+    <li><strong>Screener:</strong> filter every company by rating, activities to avoid, sector, size and exchange. <a href="screener.html">Open the screener</a>.</li>
   </ul>
 </section>"""
     return rel, page(rel, SITE_NAME, body, current=rel, search=False)
@@ -945,7 +946,7 @@ def about():
     <li><strong>Rating:</strong> the overall grade and the four area grades, with a reason.</li>
     <li><strong>Key facts:</strong> listing, sector, headquarters, size, climate target and governance score.</li>
     <li><strong>Strengths and concerns:</strong> the main positives and problems, side by side.</li>
-    <li><strong>Flags:</strong> involvement in screened activities, also listed on the <a href="screens.html">Screens</a> page.</li>
+    <li><strong>Flags:</strong> involvement in screened activities, also listed on the <a href="screens.html">Flags</a> page and usable in the <a href="screener.html">Screener</a>.</li>
     <li><strong>Sources:</strong> numbered references in APA 7th style. A number after a claim, like [2], links to its source.</li>
   </ul>
   <p>Where information has not been found, the profile says <em>Not yet recorded</em> rather than guessing.</p>
@@ -1003,6 +1004,165 @@ def frameworks():
 <p class="page-subtitle">The standards and models companies use to report on sustainability, and what each one actually measures.</p></div></div>
 {cards}"""
     return rel, page(rel, "Frameworks", body, current=rel)
+
+
+SCREENER_PRESETS = [
+    ("Ethical starter", "Rated B or better, with no fossil fuels, gambling, tobacco or weapons",
+     {"min": "B", "avoid": ["thermal-coal", "oil-and-gas", "gambling", "tobacco", "weapons-and-defence"], "level": "any"}),
+    ("Climate leaders", "Climate rated A or B", {"climate": "B"}),
+    ("Fossil free", "No involvement in coal, oil and gas or fossil fuel finance",
+     {"avoid": ["thermal-coal", "oil-and-gas", "fossil-fuel-finance"], "level": "any"}),
+    ("Good governance", "Governance rated A or B", {"governance": "B"}),
+    ("Lowest rated", "Rated D or E overall", {"max": "D", "sort": "grade-asc"}),
+]
+
+
+def screener():
+    rel = "screener.html"
+    rows = []
+    for c in companies:
+        p = c["profile"] or {}
+        if p.get("example"):
+            continue
+        ex = [x for x, code in (("ASX", c["asx"]), ("NZX", c["nzx"])) if code]
+        if c.get("other"):
+            ex.append(c["other"].split(":")[0])
+        if c["private"]:
+            ex.append("Private")
+        r = p.get("rating") or {}
+        rows.append({
+            "n": c["name"], "s": c["slug"], "c": codes_text(c), "x": ex,
+            "sec": SECTOR[c["sector"]]["slug"], "i": INDEX_SHORT.get(c["index"], ""),
+            "g": c["rating"]["overall"] if c["rating"] else "", "cap": 1 if c["rating"] and c["rating"]["capped"] else 0,
+            "p": [r.get(k, "") for k, _ in PILLARS] if c["rating"] else [],
+            "f": [[FLAG_SLUG[f["label"]], f.get("level", "")] for f in p.get("flags") or []],
+            "r": 1 if p else 0,
+        })
+    sector_names = {s["slug"]: s["short"] for s in sectors}
+    sector_opts = "".join(f'<option value="{s["slug"]}">{e(s["short"])}</option>' for s in sorted(sectors, key=lambda s: s["short"]) if s["companies"])
+    grade_opts = lambda label: f'<option value="">{label}</option>' + "".join(f'<option value="{g}">{g}{"" if g == "A" else " or better"}</option>' for g in "ABCD")
+    pillar_selects = "".join(
+        f'<label class="field"><span>{e(label)}</span><select class="control" id="sc-{k}">{grade_opts("Any")}</select></label>'
+        for k, label in PILLARS)
+    flag_checks = "".join(
+        f'<label class="check"><input type="checkbox" name="avoid" value="{FLAG_SLUG[k]}"> {e(k)}</label>' for k in FLAG_TYPES)
+    presets = "".join(f'<button type="button" class="chip-btn" data-preset="{i}" title="{e(d)}">{e(n)}</button>'
+                      for i, (n, d, _) in enumerate(SCREENER_PRESETS))
+    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Screener</h1>
+<p class="page-subtitle">Find companies that match your values. Set minimum ratings, choose activities to avoid, and narrow by sector, size and exchange.</p></div></div>
+<section class="card" aria-labelledby="sc-filters-h">
+  <h2 id="sc-filters-h" class="sr-only">Filters</h2>
+  <div class="preset-row"><span class="small-note">Quick start:</span> {presets} <button type="button" class="chip-btn ghost" id="sc-reset">Clear all</button> <a class="jump-link" href="#sc-results-h">Jump to results ›</a></div>
+  <div class="screener-grid">
+    <fieldset><legend>Ratings</legend>
+      <label class="field"><span>Overall</span><select class="control" id="sc-min">{grade_opts("Any")}<option value="max-D">D or E only</option></select></label>
+      {pillar_selects}
+    </fieldset>
+    <fieldset><legend>Avoid these activities</legend>
+      <div class="check-grid">{flag_checks}</div>
+      <label class="field" style="margin-top:.6rem"><span>Count a company as involved when its exposure is</span>
+        <select class="control" id="sc-level"><option value="any">Any level</option><option value="medium">Medium or high</option><option value="high">High only</option></select></label>
+    </fieldset>
+    <fieldset><legend>Company</legend>
+      <label class="field"><span>Name or code</span><input type="search" class="control" id="sc-q" placeholder="For example BHP or bank"></label>
+      <label class="field"><span>Sector</span><select class="control" id="sc-sector"><option value="">All sectors</option>{sector_opts}</select></label>
+      <label class="field"><span>Size</span><select class="control" id="sc-index"><option value="">All sizes</option><option value="20">ASX 20</option><option value="50">ASX 50</option><option value="100">ASX 100</option><option value="200">ASX 200</option><option value="300">ASX 300</option></select></label>
+      <label class="field"><span>Exchange</span><select class="control" id="sc-ex"><option value="">Any exchange</option><option>ASX</option><option>NZX</option><option>PNGX</option><option>SPX</option><option value="Private">Private companies</option></select></label>
+      <label class="check"><input type="checkbox" id="sc-rated" checked> Researched companies only</label>
+    </fieldset>
+  </div>
+</section>
+<section class="card" aria-labelledby="sc-results-h">
+  <div class="results-head"><h2 id="sc-results-h" style="margin:0">Results</h2>
+    <p id="sc-count" class="small-note" aria-live="polite" style="margin:0"></p>
+    <span class="grow"></span>
+    <button type="button" class="chip-btn" id="sc-copy">Copy link</button>
+    <button type="button" class="chip-btn" id="sc-csv">Download results</button></div>
+  <p class="small-note" id="sc-note"></p>
+  <div class="table-wrap"><table class="screener-table">
+    <thead><tr><th><button type="button" data-k="name">Company</button></th><th>Code</th><th><button type="button" data-k="sector">Sector</button></th>
+    <th><button type="button" data-k="grade">Overall</button></th>{"".join(f'<th class="pillar"><button type="button" data-k="p{i}" title="{e(l)}">{e(l.split()[0])}</button></th>' for i, (_, l) in enumerate(PILLARS))}<th>Flags</th></tr></thead>
+    <tbody id="sc-body"></tbody></table></div>
+  <p class="small-note" style="margin-top:1rem">Only researched companies have ratings and flags. Unresearched companies can only be screened by name, sector, size and exchange,
+  so an unresearched company passing an "avoid" filter does not mean it is free of that activity. <a href="about_us.html#ratings">How ratings work</a>.</p>
+</section>
+<script>
+(function(){{
+  var D={json.dumps(rows, ensure_ascii=False, separators=(",", ":"))};
+  var SEC={json.dumps(sector_names, ensure_ascii=False, separators=(",", ":"))};
+  var FL={json.dumps({FLAG_SLUG[k]: k for k in FLAG_TYPES}, separators=(",", ":"))};
+  var PRE={json.dumps([x[2] for x in SCREENER_PRESETS], separators=(",", ":"))};
+  var G="EDCBA", RANK={{"20":1,"50":2,"100":3,"200":4,"300":5}}, LV={{"low":1,"medium":2,"high":3}}, PK=["climate","environment","social","governance"];
+  function $(id){{return document.getElementById(id);}}
+  var el={{min:$("sc-min"),level:$("sc-level"),q:$("sc-q"),sector:$("sc-sector"),index:$("sc-index"),ex:$("sc-ex"),rated:$("sc-rated")}};
+  PK.forEach(function(k){{el[k]=$("sc-"+k);}});
+  var checks=[].slice.call(document.querySelectorAll('input[name="avoid"]'));
+  var sortKey="grade",sortDir=-1,shown=[];
+  function gnum(g){{return g?G.indexOf(g)+1:0;}}
+  function esc(x){{var d=document.createElement("div");d.textContent=x==null?"":String(x);return d.innerHTML;}}
+  function badge(g,cls){{return g?'<span class="grade small grade-'+g.toLowerCase()+'" title="Rating '+g+'">'+g+'</span>':'<span class="missing small-note">'+(cls||"")+'</span>';}}
+  function state(){{var st={{}};["min","level","q","sector","index","ex"].concat(PK).forEach(function(k){{if(el[k].value&&!(k==="level"&&el[k].value==="any"))st[k]=el[k].value;}});
+    var av=checks.filter(function(c){{return c.checked;}}).map(function(c){{return c.value;}});if(av.length)st.avoid=av.join(",");
+    if(!el.rated.checked)st.all="1";if(!(sortKey==="grade"&&sortDir===-1))st.sort=sortKey+(sortDir<0?"-desc":"-asc");return st;}}
+  function apply(st){{["min","level","q","sector","index","ex"].concat(PK).forEach(function(k){{el[k].value=st[k]||(k==="level"?"any":"");}});
+    var av=(st.avoid||"").split(",");checks.forEach(function(c){{c.checked=av.indexOf(c.value)>-1;}});el.rated.checked=!st.all;
+    if(st.sort){{var m=st.sort.match(/^(.*)-(asc|desc)$/);if(m){{sortKey=m[1];sortDir=m[2]==="asc"?1:-1;}}}}else{{sortKey="grade";sortDir=-1;}}}}
+  function run(){{
+    var q=el.q.value.trim().toLowerCase(),min=el.min.value,lvl={{any:1,medium:2,high:3}}[el.level.value],
+        av=checks.filter(function(c){{return c.checked;}}).map(function(c){{return c.value;}}),ratingFilter=!!min||PK.some(function(k){{return el[k].value;}});
+    shown=D.filter(function(c){{
+      if(el.rated.checked&&!c.r)return false;
+      if(q&&(c.n+" "+c.c).toLowerCase().indexOf(q)<0)return false;
+      if(el.sector.value&&c.sec!==el.sector.value)return false;
+      if(el.index.value&&!(RANK[c.i]&&RANK[c.i]<=RANK[el.index.value]))return false;
+      if(el.ex.value&&c.x.indexOf(el.ex.value)<0)return false;
+      if(ratingFilter&&!c.g)return false;
+      if(min==="max-D"){{if(gnum(c.g)>2)return false;}}else if(min&&gnum(c.g)<gnum(min))return false;
+      for(var i=0;i<4;i++){{var v=el[PK[i]].value;if(v&&gnum(c.p[i])<gnum(v))return false;}}
+      for(var j=0;j<c.f.length;j++){{if(av.indexOf(c.f[j][0])>-1&&(LV[c.f[j][1]]||1)>=lvl)return false;}}
+      return true;}});
+    shown.sort(function(a,b){{var d=0;
+      if(sortKey==="name")d=a.n.localeCompare(b.n);
+      else if(sortKey==="sector")d=SEC[a.sec].localeCompare(SEC[b.sec]);
+      else{{var x=sortKey==="grade"?a.g:a.p[+sortKey.slice(1)],y=sortKey==="grade"?b.g:b.p[+sortKey.slice(1)];
+        if(!x||!y)return x===y?a.n.localeCompare(b.n):(x?-1:1);d=gnum(x)-gnum(y);}}
+      return (d*sortDir)||a.n.localeCompare(b.n);}});
+    var rated=shown.filter(function(c){{return c.g;}}).length;
+    $("sc-count").textContent=shown.length.toLocaleString()+(shown.length===1?" company":" companies")+(rated&&rated<shown.length?" ("+rated+" rated)":"");
+    $("sc-note").textContent=av.length&&!el.rated.checked?"Avoid filters can only remove researched companies.":"";
+    var html=shown.slice(0,500).map(function(c){{
+      return '<tr><td><a href="companies/'+c.s+'.html">'+esc(c.n)+'</a></td><td class="nowrap">'+esc(c.c).replace(/ · /g,"<br>")+'</td><td><a href="sectors/'+c.sec+'.html">'+esc(SEC[c.sec])+'</a></td>'+
+        '<td>'+badge(c.g,"Not rated")+(c.cap?' <span class="small-note" title="Capped at D for high exposure to a harmful activity">capped</span>':'')+'</td>'+
+        [0,1,2,3].map(function(i){{return '<td class="pillar">'+badge(c.p[i])+'</td>';}}).join("")+
+        '<td>'+(c.f.length?c.f.map(function(f){{return '<span class="badge '+({{high:"yes",medium:"partial",low:"no"}}[f[1]]||"partial")+'">'+esc(FL[f[0]])+'</span>';}}).join(" "):(c.r?'<span class="missing small-note">None found</span>':''))+'</td></tr>';}}).join("");
+    if(!shown.length)html='<tr><td colspan="9" class="missing">No companies match. Try loosening a filter.</td></tr>';
+    if(shown.length>500)html+='<tr><td colspan="9" class="small-note">Showing the first 500. Narrow the filters or download the full results.</td></tr>';
+    $("sc-body").innerHTML=html;
+    [].forEach.call(document.querySelectorAll(".screener-table th button"),function(b){{var th=b.parentNode;
+      if(b.dataset.k===sortKey)th.setAttribute("aria-sort",sortDir<0?"descending":"ascending");else th.removeAttribute("aria-sort");}});
+    try{{var st=state(),qs=new URLSearchParams(st).toString();history.replaceState(null,"",qs?"?"+qs:location.pathname);}}catch(_){{}}
+  }}
+  [].forEach.call(document.querySelectorAll(".screener-table th button"),function(b){{b.addEventListener("click",function(){{
+    var k=b.dataset.k;if(sortKey===k)sortDir=-sortDir;else{{sortKey=k;sortDir=(k==="name"||k==="sector")?1:-1;}}run();}});}});
+  Object.keys(el).forEach(function(k){{el[k].addEventListener("input",run);el[k].addEventListener("change",run);}});
+  checks.forEach(function(c){{c.addEventListener("change",run);}});
+  [].forEach.call(document.querySelectorAll("[data-preset]"),function(b){{b.addEventListener("click",function(){{
+    var p=PRE[+b.dataset.preset],st={{}};if(p.min)st.min=p.min;if(p.max)st.min="max-"+p.max;PK.forEach(function(k){{if(p[k])st[k]=p[k];}});
+    if(p.avoid)st.avoid=p.avoid.join(",");if(p.level)st.level=p.level;if(p.sort)st.sort=p.sort==="grade-asc"?"grade-asc":p.sort;apply(st);run();}});}});
+  $("sc-reset").addEventListener("click",function(){{apply({{}});run();}});
+  $("sc-copy").addEventListener("click",function(){{var b=this;try{{navigator.clipboard.writeText(location.href).then(function(){{b.textContent="Link copied";setTimeout(function(){{b.textContent="Copy link";}},1600);}});}}catch(_){{}}}});
+  $("sc-csv").addEventListener("click",function(){{
+    var q=function(v){{v=v==null?"":String(v);return /[",\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}};
+    var lines=[["Company","Codes","Sector","Overall","Climate","Environment","People and society","Governance","Flags","Profile"].join(",")].concat(shown.map(function(c){{
+      return [c.n,c.c,SEC[c.sec],c.g,c.p[0],c.p[1],c.p[2],c.p[3],c.f.map(function(f){{return FL[f[0]]+" ("+f[1]+")";}}).join("; "),new URL("companies/"+c.s+".html",location.href).href].map(q).join(",");}}));
+    var blob=new Blob(["\\ufeff"+lines.join("\\n")],{{type:"text/csv"}}),a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);a.download="screener-results.csv";document.body.appendChild(a);a.click();a.remove();}});
+  try{{var init=Object.fromEntries(new URLSearchParams(location.search));if(Object.keys(init).length)apply(init);}}catch(_){{}}
+  run();
+}})();
+</script>"""
+    return rel, page(rel, "Screener", body, current=rel,
+                     description="Screen every listed company in Australia, New Zealand and the Pacific by sustainability rating, activities to avoid, sector and size.")
 
 
 def compare():
@@ -1170,7 +1330,7 @@ def main():
     for d in ("companies", "sectors", "businesses"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
 
-    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens(), compare()]
+    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens(), compare(), screener()]
     outputs += [sector_page(s) for s in sectors if s["companies"]]
     outputs += [company_page(c) for c in companies]
     for rel, content in outputs:

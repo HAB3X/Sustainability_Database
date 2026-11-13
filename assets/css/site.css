@@ -666,3 +666,30 @@ th[aria-sort="descending"] button::after { content: "\2193"; color: var(--text);
 .compare-table th[scope="col"] .small-note { font-weight: 400; }
 [data-theme="dark"] .pill, [data-theme="dark"] .skip-link { background: #0064d2; }
 .tile .stat-number { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin: 0; line-height: 1.1; color: var(--text); }
+
+/* ---------- Screener ---------- */
+.screener-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+.screener-grid fieldset { border: 1px solid var(--hairline-soft); border-radius: 14px; padding: 0.9rem 1rem 1rem; margin: 0; min-width: 0; }
+.screener-grid legend { font-weight: 600; padding: 0 0.35rem; }
+.field { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 0.6rem; font-size: 14px; color: var(--muted); }
+.field .control { width: 100%; box-sizing: border-box; }
+.check-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0.35rem 0.8rem; }
+.check-grid .check { font-size: 14px; }
+.screener-grid > fieldset > .check { margin-top: 0.8rem; }
+.preset-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.chip-btn { border: 1px solid var(--hairline); background: var(--chip); color: var(--chip-text); border-radius: 999px;
+  padding: 0.4rem 0.85rem; font: inherit; font-size: 14px; cursor: pointer; }
+.chip-btn:hover { border-color: var(--accent); }
+.chip-btn.ghost { background: transparent; }
+.results-head { display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap; }
+.results-head .grow { flex: 1; }
+.screener-table th button { all: unset; cursor: pointer; font: inherit; text-transform: inherit; letter-spacing: inherit; color: inherit; }
+.screener-table th button:hover { color: var(--text); }
+.screener-table th button::after { content: " \2195"; font-size: 11px; color: var(--faint); }
+.screener-table th[aria-sort="ascending"] button::after { content: " \2191"; color: var(--text); }
+.screener-table th[aria-sort="descending"] button::after { content: " \2193"; color: var(--text); }
+.screener-table td.pillar, .screener-table th.pillar { text-align: center; }
+.screener-table .badge { margin: 0 0.2rem 0.2rem 0; }
+.screener-table td.nowrap { white-space: nowrap; }
+.jump-link { font-size: 14px; margin-left: auto; }
+#sc-results-h { scroll-margin-top: 70px; }
