@@ -1,0 +1,150 @@
+{
+  "slug": "south32",
+  "headquarters": "Perth, WA",
+  "founded": "2015",
+  "employees": "About 8,900 (June 2025)",
+  "website": "https://www.south32.net",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global miner and metals producer spun out of BHP, making aluminium, alumina, copper, manganese and zinc. It has sold its coal businesses, but its South African aluminium smelter runs on coal power and drives most of its emissions.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines bauxite and refines alumina at Worsley in Western Australia, smelts aluminium in South Africa, Mozambique and Brazil, and has stakes in copper, manganese, zinc and silver projects.",
+  "flags": [
+    {
+      "label": "Land and biodiversity",
+      "level": "medium",
+      "note": "Worsley Alumina mine expansion and large mining footprints"
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Has exited coal and has a 2035 target, but has no short-term target and depends on decarbonising a coal-powered smelter it does not control the power for.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Halve operational emissions by FY35 (from FY21) and reach net zero across scopes 1, 2 and 3 by 2050",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Operational emissions were 20.7 million tonnes CO2e and scope 3 emissions 22.7 million tonnes in FY25.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Hillside Aluminium accounts for about 60% of operational emissions because it uses coal-heavy grid power.",
+        "s": [
+          2,
+          5
+        ]
+      },
+      {
+        "t": "Worsley Alumina has cut emissions 12% since FY21 by converting boilers and is studying steam electrification.",
+        "s": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Sold its South African coal, Illawarra coal and manganese smelting businesses.",
+      "s": [
+        7
+      ]
+    },
+    {
+      "t": "Received $4.4 million from ARENA to study electrifying steam at Worsley.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Has no short-term emissions target.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Recorded one fatality in FY25.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "South32",
+      "year": "2025",
+      "title": "Climate change",
+      "url": "https://www.south32.net/sustainability/climate-change"
+    },
+    {
+      "author": "Australasian Centre for Corporate Responsibility",
+      "year": "2022",
+      "title": "South32: Climate transition action plan analysis",
+      "url": "https://accr.org.au/research/south32-climate-transition-action-plan-analysis"
+    },
+    {
+      "author": "AL Circle",
+      "year": "2025",
+      "title": "South Africa's largest aluminium smelter targets greener future",
+      "url": "https://www.alcircle.com/news/south-africas-largest-aluminium-smelter-targets-greener-future-with-decarbonisation-drive-113413"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "South32 Ltd 2025 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/south32/2025/annual-report"
+    },
+    {
+      "author": "Quartr",
+      "year": "2026",
+      "title": "South32 ESG update summary",
+      "url": "https://quartr.com/events/south32-limited-s32-esg-update_3YjtYGaT"
+    },
+    {
+      "author": "ARENA",
+      "year": "2025, May 27",
+      "title": "South32 to explore emission reduction options in alumina refining",
+      "url": "https://aluminium.org.au/wp-content/uploads/2025/06/ARENA-Media-Release_South32_27052025.pdf"
+    },
+    {
+      "author": "South32",
+      "year": "2025",
+      "title": "FY25 annual reporting suite",
+      "url": "https://south32.net/investors/annual-reporting-suite/fy25"
+    }
+  ]
+}

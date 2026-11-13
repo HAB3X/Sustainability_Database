@@ -1,0 +1,137 @@
+{
+  "slug": "qantas-airways",
+  "headquarters": "Sydney, NSW",
+  "founded": "1920",
+  "employees": "About 27,000 (2025)",
+  "website": "https://www.qantas.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest airline group, including Jetstar. Flying is hard to decarbonise, and its plan relies heavily on sustainable aviation fuel and carbon offsets, which campaigners have challenged as misleading.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs Qantas and Jetstar domestic and international passenger flights, Qantas Freight and the Qantas Frequent Flyer loyalty program.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Has interim targets and is building a sustainable fuel supply, but its emissions are large and growing with travel, and its net zero plan depends on fuels and offsets that are not yet available at scale.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut net scope 1 and 2 emissions 25% by 2030 (from 2019), use 10% sustainable aviation fuel by 2030, and reach net zero by 2050",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Its emissions were about 17.6 million tonnes CO2 in 2024, according to a complaint to the ACCC.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Imported nearly 2 million litres of sustainable aviation fuel in May 2025, enough to cut about 3,400 tonnes of CO2.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Aims for about 60% sustainable aviation fuel by 2050.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Targets zero single-use plastics by 2027 and zero onshore general waste to landfill by 2030.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Runs a coalition that helps companies pay for sustainable aviation fuel.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Environmental lawyers asked the ACCC to investigate its 'fly carbon neutral' product and net zero claims as possible greenwashing.",
+      "s": [
+        2,
+        3
+      ]
+    },
+    {
+      "t": "Analysts argue its 2050 goal no longer lines up with keeping warming below 2°C.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Qantas",
+      "year": "n.d.",
+      "title": "Managing climate risk",
+      "url": "https://qantas.com/at/en/qantas-group/sustainability/our-planet/managing-climate-risk.html"
+    },
+    {
+      "author": "Australian Aviation",
+      "year": "2024, October 16",
+      "title": "Environmental lawyers accuse Qantas of 'greenwashing'",
+      "url": "https://australianaviation.com.au/?p=1398178"
+    },
+    {
+      "author": "Peters & Peters",
+      "year": "2024",
+      "title": "Climate Integrity complaint about Qantas",
+      "url": "https://petersandpeters.com/?p=10238"
+    },
+    {
+      "author": "VisaVerge",
+      "year": "2025",
+      "title": "Qantas boosts investment in sustainable aviation fuel",
+      "url": "https://www.visaverge.com/news/qantas-boosts-investment-in-sustainable-aviation-fuel-with-au100-million-commitment/"
+    },
+    {
+      "author": "Bioenergy Australia",
+      "year": "2025, May 14",
+      "title": "Australia's largest import of sustainable aviation fuel lands in Sydney",
+      "url": "https://www.bioenergyaustralia.org.au/news/media-release-australias-largest-import-of-"
+    },
+    {
+      "author": "Climate Code Red",
+      "year": "2026, March 31",
+      "title": "Sustainable aviation: Qantas's climate goals",
+      "url": "https://www.climatecodered.org/2026/03/sustainable-aviation-qantass-climate.html"
+    }
+  ]
+}

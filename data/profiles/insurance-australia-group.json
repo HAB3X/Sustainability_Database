@@ -1,0 +1,110 @@
+{
+  "slug": "insurance-australia-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "2000",
+  "employees": "",
+  "website": "https://www.iag.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia and New Zealand's largest general insurer, behind brands such as NRMA, CGU and AMI. It sources 100% renewable electricity and has a plan to become a net zero insurer by 2050, while its business is directly exposed to rising climate disaster costs.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Sells home, car, business and other general insurance in Australia and New Zealand under brands including NRMA Insurance, CGU, SGIO, SGIC, AMI and State.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Clear operational targets, 100% renewable electricity and a climate resilience focus, though its targets for the emissions it insures and invests in are still limited.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by FY30 (from FY24), cut limited upstream operational scope 3 emissions 50% by FY30, and become a net zero insurer by 2050",
+      "s": [
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached 100% renewable energy procurement for its Australian and New Zealand operations in FY25.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Reported gross emissions of 38,198 tonnes CO2e in FY25.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Has cut the emissions intensity of its equity portfolio and set interim targets for its insurance portfolio.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Works on climate and disaster resilience, including pricing incentives for customers who make homes in bushfire areas more resilient.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its scope 3 target covers only a limited part of its value chain emissions.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Insurance Australia Group Ltd 2025 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/insurance-australia/2025/annual-report"
+    },
+    {
+      "author": "IAG",
+      "year": "2025",
+      "title": "IAG releases Climate Action Plan",
+      "url": "https://iag.com.au/node/15871"
+    },
+    {
+      "author": "IAG",
+      "year": "2022",
+      "title": "Net zero roadmap",
+      "url": "https://iag.com.au/sites/default/files/Documents/Safer%20Communities/Net-Zero-Roadmap-V1.1.pdf"
+    },
+    {
+      "author": "Insurance Business",
+      "year": "2025",
+      "title": "IAG highlights strong financials, customer focus and sustainability efforts",
+      "url": "https://insurancebusinessmag.com/au/news/breaking-news/iag-highlights-strong-financials-customer-focus-and-sustainability-efforts-511177.aspx"
+    }
+  ]
+}

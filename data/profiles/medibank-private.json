@@ -1,0 +1,132 @@
+{
+  "slug": "medibank-private",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1976",
+  "employees": "",
+  "website": "https://www.medibank.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest private health insurer, also running Medibank and ahm cover and health services. Its operational footprint is small and it has reached net zero for its own emissions, but a 2022 cyber attack exposed millions of customers' health data.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Sells private health insurance under the Medibank and ahm brands, plus travel and life insurance, and runs health services through Amplar Health.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Low-impact operations that reached net zero, but the 2022 data breach and regulator legal action weigh on its record with customers and its governance.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions (met in June 2025), cut scope 3 emissions 50% by 2030 and reach net zero scope 3 by 2040; targets are being reassessed after a re-baseline",
+      "s": [
+        2,
+        5,
+        6
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached its net zero target for scope 1 and 2 emissions in June 2025, using 100% GreenPower and some offsets.",
+        "s": [
+          1,
+          5
+        ]
+      },
+      {
+        "t": "Scope 3 emissions were about 30,800 tonnes CO2e in 2025, far larger than its own.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Spent more than $7 million with Aboriginal and Torres Strait Islander businesses, beating its target.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "The 2022 cyber attack exposed data of millions of current and former customers, including health claims.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "The Australian Information Commissioner took civil penalty proceedings against it over the breach.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Expected the breach to cost more than $126 million.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    13
+  ],
+  "references": [
+    {
+      "author": "Insurance Business",
+      "year": "2025",
+      "title": "Medibank reveals operational and sustainability milestones in report",
+      "url": "https://www.insurancebusinessmag.com/au/news/life-insurance/medibank-reveals-operational-and-sustainability-milestones-in-report-550579.aspx"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Medibank Private Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/medibank-private/2025/sustainability-summary"
+    },
+    {
+      "author": "IT Pro",
+      "year": "2024",
+      "title": "Medibank under fire over security blunders years after cyber attack",
+      "url": "https://www.itpro.com/security/data-protection/australian-health-insurance-firm-medibank-under-fire-over-security-blunders-years-after-cyber-attack"
+    },
+    {
+      "author": "iTnews",
+      "year": "2024",
+      "title": "Medibank's data breach costs anticipated to reach $126m by mid-2025",
+      "url": "https://www.itnews.com.au/news/medibanks-data-breach-costs-anticipated-to-reach-126m-by-mid-2025-610905"
+    },
+    {
+      "author": "Medibank",
+      "year": "2025",
+      "title": "Environmental health",
+      "url": "https://www.medibank.com.au/about/sustainability/environment"
+    },
+    {
+      "author": "Medibank",
+      "year": "2024",
+      "title": "Pathway to net zero",
+      "url": "https://medibank.com.au/content/dam/retail/about-assets/pdfs/corporate-responsibility/medibank-pathway-to-net-zero-FY24.pdf"
+    }
+  ]
+}
