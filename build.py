@@ -392,7 +392,8 @@ def page(rel, title, body, *, current="", description="", search=True, og_type="
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <script>try{{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}}catch(_){{document.documentElement.setAttribute("data-theme","light")}}</script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="{root}assets/vendor/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="{root}assets/vendor/fontawesome/css/solid.min.css">
   <link rel="stylesheet" href="{root}assets/css/site.css">
 </head>
 <body data-root="{root}">
@@ -400,9 +401,13 @@ def page(rel, title, body, *, current="", description="", search=True, og_type="
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="{root}index.html">{LEAF_SVG} {SITE_NAME}</a>
-      <nav class="site-nav" aria-label="Main">{nav}
+      <div class="header-actions">
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
-      </nav>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Main">{nav}</nav>
     </div>
   </header>
   <main class="wrap" id="main" tabindex="-1">
@@ -877,7 +882,7 @@ def home():
   <p class="lede">Plain-English sustainability profiles of every listed company in Oceania. Ratings, flags and sources, without the marketing.</p>
   {search_box()}
 </section>
-<div class="grid" style="text-align:center">
+<div class="grid stats" style="text-align:center">
   <div class="tile"><p class="stat-number">{listed:,}</p><p class="tile-meta">listed companies covered</p></div>
   <div class="tile"><p class="stat-number">{len(FULL)}</p><p class="tile-meta">full researched profiles</p></div>
   <div class="tile"><p class="stat-number">{len(FLAG_TYPES)}</p><p class="tile-meta">screens for coal, gambling and more</p></div>
@@ -1131,9 +1136,9 @@ def screener():
     $("sc-count").textContent=shown.length.toLocaleString()+(shown.length===1?" company":" companies")+(rated&&rated<shown.length?" ("+rated+" rated)":"");
     $("sc-note").textContent=av.length&&!el.rated.checked?"Avoid filters can only remove researched companies.":"";
     var html=shown.slice(0,500).map(function(c){{
-      return '<tr><td><a href="companies/'+c.s+'.html">'+esc(c.n)+'</a></td><td class="nowrap">'+esc(c.c).replace(/ · /g,"<br>")+'</td><td><a href="sectors/'+c.sec+'.html">'+esc(SEC[c.sec])+'</a></td>'+
-        '<td>'+badge(c.g,"Not rated")+(c.cap?' <span class="small-note" title="Capped at D for high exposure to a harmful activity">capped</span>':'')+'</td>'+
-        [0,1,2,3].map(function(i){{return '<td class="pillar">'+badge(c.p[i])+'</td>';}}).join("")+
+      return '<tr><td><a href="companies/'+c.s+'.html">'+esc(c.n)+'</a></td><td class="nowrap">'+esc(c.c).replace(/ · /g," ·<br>")+'</td><td><a href="sectors/'+c.sec+'.html">'+esc(SEC[c.sec])+'</a></td>'+
+        '<td data-label="Overall">'+badge(c.g,"Not rated")+(c.cap?' <span class="small-note" title="Capped at D for high exposure to a harmful activity">capped</span>':'')+'</td>'+
+        [0,1,2,3].map(function(i){{return '<td class="pillar" data-label="'+["Climate","Environment","People","Governance"][i]+'">'+badge(c.p[i],"none")+'</td>';}}).join("")+
         '<td>'+(c.f.length?c.f.map(function(f){{return '<span class="badge '+({{high:"yes",medium:"partial",low:"no"}}[f[1]]||"partial")+'">'+esc(FL[f[0]])+'</span>';}}).join(" "):(c.r?'<span class="missing small-note">None found</span>':''))+'</td></tr>';}}).join("");
     if(!shown.length)html='<tr><td colspan="9" class="missing">No companies match. Try loosening a filter.</td></tr>';
     if(shown.length>500)html+='<tr><td colspan="9" class="small-note">Showing the first 500. Narrow the filters or download the full results.</td></tr>';

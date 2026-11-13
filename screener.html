@@ -19,7 +19,8 @@
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <script>try{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(_){document.documentElement.setAttribute("data-theme","light")}</script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body data-root="">
@@ -27,9 +28,13 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><svg class="leaf-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 3C11 3 4 7.6 4 15c0 1.5.3 2.8.9 4L3 20.9 4.1 22l1.9-1.9c1.2.6 2.6.9 4 .9 7.4 0 11.6-6.6 11-18ZM10 19.5c-.9 0-1.8-.2-2.6-.5 2.3-3 5.4-5.6 8.8-7.3-3.9 1-7.4 3.6-10 6.4-.4-.9-.7-1.9-.7-3 0-5.4 5-9.3 13-9.6.3 8.8-3.1 14-8.5 14Z"/></svg> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="screener.html" aria-current="page">Screener</a><a href="screens.html">Flags</a><a href="compare.html">Compare</a><a href="frameworks.html">Frameworks</a><a href="about_us.html">About</a>
+      <div class="header-actions">
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
-      </nav>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="screener.html" aria-current="page">Screener</a><a href="screens.html">Flags</a><a href="compare.html">Compare</a><a href="frameworks.html">Frameworks</a><a href="about_us.html">About</a></nav>
     </div>
   </header>
   <main class="wrap" id="main" tabindex="-1">
@@ -122,9 +127,9 @@
     $("sc-count").textContent=shown.length.toLocaleString()+(shown.length===1?" company":" companies")+(rated&&rated<shown.length?" ("+rated+" rated)":"");
     $("sc-note").textContent=av.length&&!el.rated.checked?"Avoid filters can only remove researched companies.":"";
     var html=shown.slice(0,500).map(function(c){
-      return '<tr><td><a href="companies/'+c.s+'.html">'+esc(c.n)+'</a></td><td class="nowrap">'+esc(c.c).replace(/ · /g,"<br>")+'</td><td><a href="sectors/'+c.sec+'.html">'+esc(SEC[c.sec])+'</a></td>'+
-        '<td>'+badge(c.g,"Not rated")+(c.cap?' <span class="small-note" title="Capped at D for high exposure to a harmful activity">capped</span>':'')+'</td>'+
-        [0,1,2,3].map(function(i){return '<td class="pillar">'+badge(c.p[i])+'</td>';}).join("")+
+      return '<tr><td><a href="companies/'+c.s+'.html">'+esc(c.n)+'</a></td><td class="nowrap">'+esc(c.c).replace(/ · /g," ·<br>")+'</td><td><a href="sectors/'+c.sec+'.html">'+esc(SEC[c.sec])+'</a></td>'+
+        '<td data-label="Overall">'+badge(c.g,"Not rated")+(c.cap?' <span class="small-note" title="Capped at D for high exposure to a harmful activity">capped</span>':'')+'</td>'+
+        [0,1,2,3].map(function(i){return '<td class="pillar" data-label="'+["Climate","Environment","People","Governance"][i]+'">'+badge(c.p[i],"none")+'</td>';}).join("")+
         '<td>'+(c.f.length?c.f.map(function(f){return '<span class="badge '+({high:"yes",medium:"partial",low:"no"}[f[1]]||"partial")+'">'+esc(FL[f[0]])+'</span>';}).join(" "):(c.r?'<span class="missing small-note">None found</span>':''))+'</td></tr>';}).join("");
     if(!shown.length)html='<tr><td colspan="9" class="missing">No companies match. Try loosening a filter.</td></tr>';
     if(shown.length>500)html+='<tr><td colspan="9" class="small-note">Showing the first 500. Narrow the filters or download the full results.</td></tr>';

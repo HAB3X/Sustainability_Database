@@ -70,6 +70,21 @@
     });
   }
 
+  // ---------- Menu on phones and tablets ----------
+  var menuBtn = document.getElementById("menu-toggle");
+  if (menuBtn) {
+    var header = document.querySelector(".site-header");
+    menuBtn.addEventListener("click", function () {
+      var open = header.classList.toggle("nav-open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && header.classList.contains("nav-open")) {
+        header.classList.remove("nav-open"); menuBtn.setAttribute("aria-expanded", "false"); menuBtn.focus();
+      }
+    });
+  }
+
   var printBtn = document.getElementById("print-page");
   if (printBtn) {
     printBtn.addEventListener("click", function () { window.print(); });
