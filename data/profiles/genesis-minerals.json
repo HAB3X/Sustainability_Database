@@ -1,0 +1,124 @@
+{
+  "slug": "genesis-minerals",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://genesisminerals.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A gold miner growing fast in the Leonora and Laverton districts of Western Australia. It published its first sustainability report in 2025, but its emissions are rising with output and it has no target.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines and processes gold at Leonora and Laverton in Western Australia, including the Gwalia underground mine, and explores nearby.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Emissions rose 28% in FY2026 as production grew, almost all of its energy comes from fossil fuels and it has no emissions target.",
+      "s": [
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions reduction target was found in its recent reports.",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Scope 1 emissions were about 224,300 t CO2-e in FY2026, up 28% on FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Used about 3.82 million GJ of energy in FY2026, with a low share from renewable sources.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Adopted parts of the Australian climate reporting standard (ASRS S2) in its first sustainability report.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Released new group-wide environmental standards in the December 2025 quarter.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Produced a record 214,311 ounces of gold in FY2025, up 59% on the year before.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its first sustainability report was not independently checked or audited.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Rapid growth in a fossil-fuelled operation without a target means emissions are likely to keep rising.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Genesis Minerals",
+      "year": 2025,
+      "title": "Sustainability report 2025",
+      "url": "https://wp-genesis-2024.s3.ap-southeast-2.amazonaws.com/media/2025/08/21083633/Sustainability-Report-2025-FINAL.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2026,
+      "title": "Genesis Minerals GHG emissions",
+      "url": "https://tracenable.com/company/genesis-minerals/ghg-emissions"
+    },
+    {
+      "author": "Genesis Minerals",
+      "year": 2025,
+      "title": "Annual report 2025",
+      "url": "https://storage.googleapis.com/shorted-financial-reports/reports/GMD/annual_report_2025-08-21_cc76d849.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2026,
+      "title": "Genesis Minerals energy management",
+      "url": "https://tracenable.com/company/genesis-minerals/energy-management"
+    },
+    {
+      "author": "The Motley Fool",
+      "year": 2026,
+      "title": "Genesis Minerals posts record production, strong cash in December 2025 quarter",
+      "url": "https://www.fool.com.au/2026/01/29/genesis-minerals-posts-record-production-strong-cash-in-december-2025-quarter/"
+    }
+  ]
+}

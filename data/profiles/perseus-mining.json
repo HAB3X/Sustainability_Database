@@ -1,0 +1,152 @@
+{
+  "slug": "perseus-mining",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://perseusmining.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A gold miner with three mines in West Africa: Edikan in Ghana, and Sissingué and Yaouré in Côte d'Ivoire. Its emissions intensity per ounce has stayed fairly flat, and it reports strong local hiring and spending.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines gold at Edikan in Ghana and at Sissingué and Yaouré in Côte d'Ivoire, and explores for gold in West Africa.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Reports a 2030 target to cut scope 1 and 2 emissions and has a climate policy, but intensity has barely moved and it has no net zero goal.",
+      "s": [
+        4,
+        2,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "A 46% cut in scope 1 and 2 emissions by 2030 from 2022 levels, as reported by DitchCarbon",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Emissions intensity was 0.52 t CO2-e per ounce in FY2026, compared with 0.56 t in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Reported scope 1 emissions of 215,219 t CO2-e and scope 2 emissions of 56,237 t in 2024.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Its climate policy says it will cut scope 1 and 2 emissions through efficiency and will adopt renewables and electrification as they become commercially viable.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Extended third-party limited assurance to cover its greenhouse gas and energy data.",
+        "s": [
+          7
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Distributed about US$1.19 billion to host countries and spent about US$714 million with local suppliers.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Reached 96% local employment and over 81% local procurement in FY2022.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Gold mining is energy intensive, and its climate policy ties emissions cuts to commercial viability rather than firm dates.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Perseus Mining",
+      "year": 2025,
+      "title": "2025 sustainable development report (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngbc3m16bwwc.pdf"
+    },
+    {
+      "author": "Perseus Mining",
+      "year": 2026,
+      "title": "Sustainable mining, sustainable returns",
+      "url": "https://perseusmining.com/sustainable-mining-sustainable-returns/"
+    },
+    {
+      "author": "TipRanks",
+      "year": 2025,
+      "title": "Perseus Mining releases 2025 sustainability report",
+      "url": "https://www.tipranks.com/news/company-announcements/perseus-mining-releases-2025-sustainability-report"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": 2026,
+      "title": "Perseus Mining public profile",
+      "url": "https://production.ditchcarbon.com/organizations/90069"
+    },
+    {
+      "author": "Perseus Mining",
+      "year": 2026,
+      "title": "Climate change policy",
+      "url": "https://perseusmining.com/wp-content/uploads/2026/08/Perseus_Climate-Change-Policy_1.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": 2025,
+      "title": "Perseus Mining GHG emissions",
+      "url": "https://tracenable.com/company/perseus-mining/ghg-emissions"
+    },
+    {
+      "author": "Perseus Mining",
+      "year": 2025,
+      "title": "Sustainable mining, sustainable returns (highlights)",
+      "url": "https://perseusmining.com/?p=5301"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2022,
+      "title": "Perseus Mining 2022 sustainability report",
+      "url": "https://sustainabilityreports.com/?p=196301"
+    }
+  ]
+}

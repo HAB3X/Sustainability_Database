@@ -1,0 +1,110 @@
+{
+  "slug": "greatland-resources",
+  "headquarters": "Perth, Western Australia",
+  "founded": null,
+  "employees": null,
+  "website": "https://www.greatland.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A gold and copper miner that bought the Telfer mine and the Havieron project in the Pilbara from Newmont in late 2024. Telfer is covered by the Safeguard Mechanism and went over its emissions baseline in 2024-25.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Mines gold and copper at Telfer in the Paterson region of Western Australia and is developing the nearby Havieron underground project.",
+  "flags": [],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Says Telfer is less emissions intensive under its control than before, but the site exceeded its Safeguard baseline and the company has not set a public target.",
+      "s": [
+        1
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No company-wide emissions reduction target was found in its recent reports.",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Telfer's emissions exceeded its Safeguard Mechanism baseline in 2024-25 as mining and processing increased.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Says emissions intensity under its operational control from December 2024 to June 2025 was lower than under the previous operator.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Is investigating options to cut emissions at Telfer.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "The Western Australian EPA assessed greenhouse gas emissions as a key factor for the Telfer-Havieron project.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Cut its group injury rate (TRIFR) from 14.1 to 5.9 in FY2025.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Exceeding a Safeguard baseline means it must surrender carbon credits or face penalties for the excess.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Telfer is an old, large, open-pit mine, so cutting its emissions and closing it well will be costly.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Greatland",
+      "year": 2025,
+      "title": "2024-25 explanation letter: Telfer gold mine (Clean Energy Regulator)",
+      "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-telfer-gold-mine"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": 2025,
+      "title": "Greatland Resources 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/greatland-resources-limited/2025/annual-report"
+    },
+    {
+      "author": "Environmental Protection Authority Western Australia",
+      "year": 2026,
+      "title": "Report 1806: Telfer-Havieron gold mining project",
+      "url": "https://www.epa.wa.gov.au/sites/default/files/EPA_Report/EPA%20Report%201806%20Telfer-Havieron%20Gold%20Mining%20Project.pdf"
+    }
+  ]
+}
