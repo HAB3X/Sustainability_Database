@@ -10,7 +10,7 @@
   "founded": "2016",
   "employees": "Not disclosed",
   "website": "https://espireclothing.com.au",
-  "last_reviewed": "6 September 2025",
+  "last_reviewed": "13 November 2026",
   "summary": {
     "t": "An Australian-made label stitching basics in regional Victoria, with strong circular and traceability messaging. The story is good, but it is told through product descriptions rather than data, targets or audits.",
     "s": [
@@ -31,22 +31,23 @@
   },
   "strengths": [
     {
-      "t": "On-shore manufacturing in regional Victoria.",
+      "t": "Cuts and sews garments in its own Australian workroom.",
       "s": [
         1,
-        4
-      ]
-    },
-    {
-      "t": "Names fibre sources (Good Earth Cotton, Bendigo wool, Belgian linen).",
-      "s": [
         2
       ]
     },
     {
-      "t": "Zero-waste Bad Batch line uses off-cuts.",
+      "t": "Zero-waste approach: the Bad Batch line is made from its own off-cuts.",
       "s": [
+        2,
         3
+      ]
+    },
+    {
+      "t": "Runs the Respired take-back program to repair, remake or recycle returned clothes.",
+      "s": [
+        2
       ]
     },
     {
@@ -62,7 +63,7 @@
       "basis": "assessment"
     },
     {
-      "t": "Traceability claims are self-reported, with no audits or certifications.",
+      "t": "Says its fabrics are responsibly sourced but does not name fibres, mills or certifications on its sustainability page.",
       "basis": "assessment"
     },
     {

@@ -10,7 +10,7 @@
   "founded": "2018",
   "employees": "Small local team",
   "website": "https://www.australianstitch.com.au",
-  "last_reviewed": "6 September 2025",
+  "last_reviewed": "13 November 2026",
   "summary": {
     "t": "A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches. Its ethical claims are credible because production is local, but there is no sustainability report or external certification to back them up.",
     "s": [
@@ -31,7 +31,7 @@
   },
   "strengths": [
     {
-      "t": "All garments made in Australia under Australian labour law.",
+      "t": "Makes its basics in Melbourne rather than mass producing them overseas.",
       "s": [
         3
       ]
@@ -40,12 +40,6 @@
       "t": "Small-batch, durable basics instead of fast fashion.",
       "s": [
         1,
-        3
-      ]
-    },
-    {
-      "t": "Uses local dye houses and fabric suppliers.",
-      "s": [
         3
       ]
     }
@@ -73,10 +67,8 @@
   },
   "people": [
     {
-      "t": "Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.",
-      "s": [
-        3
-      ]
+      "t": "Says it supports ethical manufacturing but publishes no detail on wages or working conditions.",
+      "basis": "assessment"
     },
     {
       "t": "Gender balance not publicly reported.",
