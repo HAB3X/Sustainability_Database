@@ -13,12 +13,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
+      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../screens.html">Screens</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
   <main class="wrap">
+<div class="search compact" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">›</span><a href="../directory.html">Directory</a><span class="sep">›</span><a href="../sectors/consumer-durables-and-apparel.html">Consumer Durables &amp; Apparel</a><span class="sep">›</span><span>Australian Stitch</span></nav>
 <div class="page-title">
   <div>
@@ -26,17 +31,23 @@
     <p class="page-subtitle">Private · Consumer Durables &amp; Apparel</p>
     <div class="tags" style="margin-top:.7rem"><span class="badge no">Full profile</span></div>
   </div>
-  <div class="page-actions"><button class="pill secondary" id="print-page" type="button"><i class="fas fa-print"></i> Print</button></div>
+  <a class="title-grade" href="#rating"><span class="grade grade-b large" title="Rating B">B</span><span>Overall rating</span></a>
 </div>
 
 <nav class="toc" aria-label="On this page">
-  <a href="#summary">Summary</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
+  <a href="#summary">Summary</a><a href="#rating">Rating</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
   <a href="#climate">Climate</a><a href="#governance">People and governance</a><a href="#sources">Sources</a>
 </nav>
 <section class="card" id="summary">
   <h2><i class="fas fa-bolt"></i> In short</h2>
   <p style="font-size:19px;line-height:1.5">A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches. Its ethical claims are credible because production is local, but there is no sustainability report or external certification to back them up.</p>
   
+</section>
+<section class="card" id="rating">
+  <h2><i class="fas fa-star-half-stroke"></i> Rating</h2>
+  <div class="rating-row"><span class="grade grade-b large" title="Rating B">B</span><div class="score-row" style="margin:0"><div class="score"><span class="grade grade-c small" title="Rating C">C</span><span>Climate</span></div><div class="score"><span class="grade grade-b small" title="Rating B">B</span><span>Environment</span></div><div class="score"><span class="grade grade-b small" title="Rating B">B</span><span>People and society</span></div><div class="score"><span class="grade grade-c small" title="Rating C">C</span><span>Governance</span></div></div></div>
+  <p>Local, small-batch production under Australian labour law is a genuine strength, but there is no impact reporting or independent certification to verify its claims.<sup><a class="cite" href="#ref-1" aria-label="Source 1">[1]</a><a class="cite" href="#ref-3" aria-label="Source 3">[3]</a></sup></p>
+  <p class="small-note">A is best, E is worst. <a href="../about_us.html#ratings">How ratings work</a>.</p>
 </section>
 <section class="card" id="facts">
   <h2><i class="fas fa-circle-info"></i> Key facts</h2>
@@ -51,7 +62,7 @@
     <div><h3 style="margin-top:.5rem;color:var(--yes-text)"><i class="fas fa-triangle-exclamation"></i> Concerns</h3><ul><li>No sustainability or impact report (understandable for a small business).</li><li>No third-party certification or audit behind its ethical claims.</li><li>A separate site, Ausstitch, lists the same address; the link is unconfirmed.</li></ul></div>
   </div>
   <h3>Involvement flags</h3>
-  <p>No involvement flagged in fossil fuels, gambling, tobacco, alcohol, weapons or other screened areas, based on the research so far.</p>
+  <p>No involvement found in any of the <a href="../screens.html">screened activities</a>, based on the research so far.</p>
 </section>
 <section class="card" id="climate">
   <h2><i class="fas fa-temperature-half"></i> Climate</h2>
@@ -69,13 +80,13 @@
 </section>
 <section class="card" id="sources">
   <h2><i class="fas fa-book"></i> Sources</h2>
-  <ul class="references"><li>Australian Stitch. (n.d.). <i>Collections</i>. <a href="https://australianstitch.com.au/collections" rel="noopener" target="_blank">https://australianstitch.com.au/collections</a></li><li>Australian Stitch. (n.d.). <i>Contact</i>. <a href="https://australianstitch.com.au/pages/contact" rel="noopener" target="_blank">https://australianstitch.com.au/pages/contact</a></li><li>Australian Stitch. (2019). <i>Welcome to Australian Stitch</i>. <a href="https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch" rel="noopener" target="_blank">https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch</a></li><li>Australia Company Directory. (2018). <i>Australian Stitch Pty Ltd</i>. <a href="https://australia-corp.com/co/australian-stitch-pty-ltd" rel="noopener" target="_blank">https://australia-corp.com/co/australian-stitch-pty-ltd</a></li></ul>
+  <ul class="references"><li id="ref-1"><span class="ref-num">[1]</span> Australian Stitch. (n.d.). <i>Collections</i>. <a href="https://australianstitch.com.au/collections" rel="noopener" target="_blank">https://australianstitch.com.au/collections</a></li><li id="ref-2"><span class="ref-num">[2]</span> Australian Stitch. (n.d.). <i>Contact</i>. <a href="https://australianstitch.com.au/pages/contact" rel="noopener" target="_blank">https://australianstitch.com.au/pages/contact</a></li><li id="ref-3"><span class="ref-num">[3]</span> Australian Stitch. (2019). <i>Welcome to Australian Stitch</i>. <a href="https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch" rel="noopener" target="_blank">https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch</a></li><li id="ref-4"><span class="ref-num">[4]</span> Australia Company Directory. (2018). <i>Australian Stitch Pty Ltd</i>. <a href="https://australia-corp.com/co/australian-stitch-pty-ltd" rel="noopener" target="_blank">https://australia-corp.com/co/australian-stitch-pty-ltd</a></li></ul>
 </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX (28 October 2026), NZX (12 November 2026), PNGX and SPX (November 2026). Profiles are general information, not financial advice.
         · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
   </footer>

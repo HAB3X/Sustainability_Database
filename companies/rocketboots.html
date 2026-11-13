@@ -13,12 +13,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
+      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../screens.html">Screens</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
   <main class="wrap">
+<div class="search compact" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">›</span><a href="../directory.html">Directory</a><span class="sep">›</span><a href="../sectors/software-and-services.html">Software &amp; Services</a><span class="sep">›</span><span>Rocketboots Limited</span></nav>
 <div class="page-title">
   <div>
@@ -26,11 +31,12 @@
     <p class="page-subtitle">ASX: ROC · Software &amp; Services</p>
     <div class="tags" style="margin-top:.7rem"><span class="badge unknown">Basic listing</span></div>
   </div>
-  <div class="page-actions"><button class="pill secondary" id="print-page" type="button"><i class="fas fa-print"></i> Print</button></div>
+  
 </div>
 <section class="card" id="snapshot">
   <h2><i class="fas fa-circle-info"></i> At a glance</h2>
-  <dl class="facts"><dt>Listing</dt><dd>Listed on ASX</dd><dt>ASX code</dt><dd>ROC</dd><dt>NZX code</dt><dd>Not listed on NZX</dd><dt>Industry group</dt><dd>Software &amp; Services</dd><dt>Profile status</dt><dd>Not yet researched</dd></dl>
+  <dl class="facts"><dt>Listing</dt><dd>Listed on ASX</dd><dt>Codes</dt><dd>ASX: ROC</dd><dt>Industry group</dt><dd>Software &amp; Services</dd><dt>Headquarters</dt><dd><span class=missing>Not yet recorded</span></dd><dt>Website</dt><dd><span class=missing>Not yet recorded</span></dd><dt>Index</dt><dd>Not in the S&amp;P/ASX 300</dd><dt>Rating</dt><dd>Not rated until researched</dd></dl>
+  
 </section>
 <section class="card">
   <h2><i class="fas fa-magnifying-glass-chart"></i> What to look for</h2>
@@ -43,13 +49,13 @@
 </section>
 <section class="card">
   <h2><i class="fas fa-book"></i> Sources</h2>
-  <ul class="references"><li>ASX. (2026). <i>Rocketboots Limited (ROC) company information</i>. <a href="https://www.asx.com.au/markets/company/ROC" rel="noopener" target="_blank">https://www.asx.com.au/markets/company/ROC</a></li></ul>
+  <ul class="references"><li id="ref-1"><span class="ref-num">[1]</span> ASX. (2026). <i>Rocketboots Limited (ROC) company information</i>. <a href="https://www.asx.com.au/markets/company/ROC" rel="noopener" target="_blank">https://www.asx.com.au/markets/company/ROC</a></li></ul>
 </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX (28 October 2026), NZX (12 November 2026), PNGX and SPX (November 2026). Profiles are general information, not financial advice.
         · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
   </footer>

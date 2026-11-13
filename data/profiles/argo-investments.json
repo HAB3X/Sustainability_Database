@@ -1,37 +1,145 @@
 {
   "slug": "argo-investments",
-  "old_urls": ["businesses/finance/arg.html", "businesses/finance/ARG.HTML"],
+  "old_urls": [
+    "businesses/finance/arg.html",
+    "businesses/finance/ARG.HTML"
+  ],
   "headquarters": "Adelaide, SA",
   "founded": "1946",
   "employees": "",
   "website": "https://www.argoinvestments.com.au",
-  "last_reviewed": "November 2025",
-  "summary": "A long-established listed investment company that holds a diversified portfolio of large Australian shares for dividend income. Its own footprint is tiny; its real impact comes through the companies it owns, including miners, energy companies and banks, and it is not run as an ethical fund.",
-  "does": "Manages its own internally run portfolio of blue-chip Australian shares and pays the income to its shareholders as franked dividends. A related company, Argo Global Listed Infrastructure, invests in overseas infrastructure.",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's oldest listed investment companies, holding about $8 billion of large Australian shares for dividend income. Its own footprint is tiny; its impact comes through the companies it owns, including miners and energy companies. It considers ESG risks but does not screen out any industries.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": {
+    "t": "Runs an internally managed portfolio of Australian shares and passes the income to its shareholders as fully franked dividends, at a very low cost (0.14% management expense ratio in 2026).",
+    "s": [
+      1
+    ]
+  },
   "flags": [
-    {"label": "Fossil fuel holdings", "level": "medium", "note": "Portfolio includes energy and resources companies"}
+    {
+      "label": "Fossil fuel finance",
+      "level": "medium",
+      "note": "Portfolio includes large holdings in resources and energy companies such as BHP and APA Group",
+      "s": [
+        1,
+        3
+      ]
+    }
   ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "A low-cost, well-governed investor that votes independently and considers transition risk, but holds fossil fuel and resources companies with no exclusions or published portfolio emissions targets.",
+      "s": [
+        2,
+        4
+      ]
+    }
+  },
   "climate": {
-    "target": "Not yet recorded",
-    "points": ["No published climate target or portfolio emissions data recorded yet."]
+    "target": {
+      "t": "No portfolio emissions target recorded",
+      "s": []
+    },
+    "points": [
+      {
+        "t": "Considers transition risks (legal, regulatory, reputational) when valuing companies.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Began mandatory climate reporting with a statutory sustainability report in its 2026 annual report.",
+        "s": [
+          1,
+          3
+        ]
+      }
+    ]
   },
   "strengths": [
-    "Long-term, low-turnover investor that can influence companies through voting.",
-    "Internally managed, so no external management fees.",
-    "Considers management quality and governance when picking stocks."
+    {
+      "t": "Does its own research on every shareholder vote rather than following proxy advisers.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Meets hundreds of company executives and directors each year on ESG and governance issues.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Internally managed with very low costs.",
+      "s": [
+        1
+      ]
+    }
   ],
   "concerns": [
-    "Not a responsible or ethical investment fund; no exclusions recorded.",
-    "Exposure to resources, energy and banking links it to climate and governance risks.",
-    "ESG and stewardship disclosure is more limited than specialist ESG funds."
+    {
+      "t": "Not an ethical or responsible investment fund; no industries are excluded.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Shareholders have questioned how it balances returns against climate concerns, including its increased BHP holding.",
+      "s": [
+        3
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": ["Board oversees strategy and risk; internal investment team."]
+    "points": [
+      {
+        "t": "New chair, Peter Warne, from 2025.",
+        "s": [
+          3
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [8],
+  "sdgs": [
+    8
+  ],
   "references": [
-    {"author": "Argo Investments Limited", "year": "n.d.", "title": "Company information and reports", "url": "https://www.argoinvestments.com.au"}
+    {
+      "author": "Argo Investments Limited",
+      "year": "2026",
+      "title": "Annual report 2026",
+      "url": "https://bulletin.webull.com/qbd/announcement/20260903/499500844/72ef3f8012cff44a4b13f569415fdd93.pdf"
+    },
+    {
+      "author": "Argo Investments Limited",
+      "year": "n.d.",
+      "title": "Environmental, social and governance (ESG)",
+      "url": "https://argoinvestments.com.au/environmental-social-and-governance-esg/"
+    },
+    {
+      "author": "Australian Shareholders' Association",
+      "year": "2025",
+      "title": "Argo Investments Limited (ARG) 2025 AGM report",
+      "url": "https://www.australianshareholders.com.au/wp-content/uploads/2025/10/ARG-AGM-Report_25-.pdf"
+    },
+    {
+      "author": "Argo Investments Limited",
+      "year": "2024",
+      "title": "ESG investment statement",
+      "url": "https://argoinvestments.com.au/files/ESG-statement-2024-v2.pdf"
+    }
   ]
 }

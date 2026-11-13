@@ -3,7 +3,9 @@
   "name": "Australian Stitch",
   "private": true,
   "sector": "Consumer Durables & Apparel",
-  "old_urls": ["businesses/fashion/australianstitch.html"],
+  "old_urls": [
+    "businesses/fashion/australianstitch.html"
+  ],
   "headquarters": "Fitzroy and Thornbury, Melbourne, VIC",
   "founded": "2018",
   "employees": "Small local team",
@@ -14,7 +16,9 @@
   "flags": [],
   "climate": {
     "target": "Not yet recorded",
-    "points": ["Short local supply chains reduce transport impacts; no formal impact assessment published."]
+    "points": [
+      "Short local supply chains reduce transport impacts; no formal impact assessment published."
+    ]
   },
   "strengths": [
     "All garments made in Australia under Australian labour law.",
@@ -29,14 +33,56 @@
   ],
   "governance": {
     "iss": null,
-    "points": ["Private company (Australian Stitch Pty Ltd, ACN 627 310 356), registered 4 July 2018."]
+    "points": [
+      "Private company (Australian Stitch Pty Ltd, ACN 627 310 356), registered 4 July 2018."
+    ]
   },
-  "people": ["Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.", "Gender balance not publicly reported."],
-  "sdgs": [8, 9, 12],
+  "people": [
+    "Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.",
+    "Gender balance not publicly reported."
+  ],
+  "sdgs": [
+    8,
+    9,
+    12
+  ],
   "references": [
-    {"author": "Australian Stitch", "year": "n.d.", "title": "Collections", "url": "https://australianstitch.com.au/collections"},
-    {"author": "Australian Stitch", "year": "n.d.", "title": "Contact", "url": "https://australianstitch.com.au/pages/contact"},
-    {"author": "Australian Stitch", "year": "2019", "title": "Welcome to Australian Stitch", "url": "https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch"},
-    {"author": "Australia Company Directory", "year": "2018", "title": "Australian Stitch Pty Ltd", "url": "https://australia-corp.com/co/australian-stitch-pty-ltd"}
-  ]
+    {
+      "author": "Australian Stitch",
+      "year": "n.d.",
+      "title": "Collections",
+      "url": "https://australianstitch.com.au/collections"
+    },
+    {
+      "author": "Australian Stitch",
+      "year": "n.d.",
+      "title": "Contact",
+      "url": "https://australianstitch.com.au/pages/contact"
+    },
+    {
+      "author": "Australian Stitch",
+      "year": "2019",
+      "title": "Welcome to Australian Stitch",
+      "url": "https://australianstitch.com.au/blogs/news/welcome-to-australian-stitch"
+    },
+    {
+      "author": "Australia Company Directory",
+      "year": "2018",
+      "title": "Australian Stitch Pty Ltd",
+      "url": "https://australia-corp.com/co/australian-stitch-pty-ltd"
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "C",
+    "why": {
+      "t": "Local, small-batch production under Australian labour law is a genuine strength, but there is no impact reporting or independent certification to verify its claims.",
+      "s": [
+        1,
+        3
+      ]
+    }
+  }
 }

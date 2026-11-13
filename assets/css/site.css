@@ -590,3 +590,46 @@ tr:last-child td { border-bottom: none; }
   .site-header, .search, .page-actions, .toc { display: none !important; }
   .card { break-inside: avoid; box-shadow: none; padding: 12px 0; }
 }
+
+/* ---------- Ratings, citations, filters ---------- */
+
+.grade {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  flex-shrink: 0;
+}
+.grade.small { width: 26px; height: 26px; font-size: 13px; }
+.grade.large { width: 64px; height: 64px; font-size: 30px; letter-spacing: -0.02em; }
+.grade-a { background: #1d9a4a; }
+.grade-b { background: #6cb33f; }
+.grade-c { background: #e8a317; }
+.grade-d { background: #e8681c; }
+.grade-e { background: #d23a2f; }
+
+.title-grade { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; color: var(--muted); font-size: 12px; flex-shrink: 0; }
+.title-grade:hover { text-decoration: none; }
+.rating-row { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; margin: 0.4rem 0 1rem; }
+.rating-row .score { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-width: 6.5rem; }
+
+sup { line-height: 0; }
+a.cite { font-size: 11px; margin-left: 1px; color: var(--link); }
+.references li { scroll-margin-top: 70px; }
+.references li:target { background: var(--partial-bg); border-radius: 6px; }
+.ref-num { color: var(--faint); margin-right: 0.15rem; }
+
+.search.compact { margin: 20px 0 0; max-width: none; }
+.search.compact input { padding-top: 0.6rem; padding-bottom: 0.6rem; font-size: 15px; border-radius: 12px; }
+.search.compact .fa-magnifying-glass { top: 0.85rem; }
+
+.controls { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+.control { padding: 0.55rem 0.85rem; border-radius: 10px; border: 1px solid var(--hairline); background: var(--input); color: var(--text); font: inherit; font-size: 15px; }
+.control.grow { flex: 1 1 220px; }
+.check { font-size: 15px; display: flex; gap: 0.4rem; align-items: center; }
+a.badge:hover { text-decoration: none; opacity: 0.85; }
+.tile-icon .grade { margin-bottom: 2px; }

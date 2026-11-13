@@ -13,12 +13,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
+      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../screens.html">Screens</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
   <main class="wrap">
+<div class="search compact" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">›</span><a href="../directory.html">Directory</a><span class="sep">›</span><a href="../sectors/consumer-durables-and-apparel.html">Consumer Durables &amp; Apparel</a><span class="sep">›</span><span>FAYT The Label</span></nav>
 <div class="page-title">
   <div>
@@ -26,17 +31,23 @@
     <p class="page-subtitle">Private · Consumer Durables &amp; Apparel</p>
     <div class="tags" style="margin-top:.7rem"><span class="badge no">Full profile</span></div>
   </div>
-  <div class="page-actions"><button class="pill secondary" id="print-page" type="button"><i class="fas fa-print"></i> Print</button></div>
+  <a class="title-grade" href="#rating"><span class="grade grade-c large" title="Rating C">C</span><span>Overall rating</span></a>
 </div>
 
 <nav class="toc" aria-label="On this page">
-  <a href="#summary">Summary</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
+  <a href="#summary">Summary</a><a href="#rating">Rating</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
   <a href="#climate">Climate</a><a href="#governance">People and governance</a><a href="#sources">Sources</a>
 </nav>
 <section class="card" id="summary">
   <h2><i class="fas fa-bolt"></i> In short</h2>
   <p style="font-size:19px;line-height:1.5">A fast-growing Newcastle womenswear brand known for inclusive sizing (6 to 26). It has practical waste initiatives, but garments are made overseas and its ethical claims are not backed by published audits or data.</p>
   
+</section>
+<section class="card" id="rating">
+  <h2><i class="fas fa-star-half-stroke"></i> Rating</h2>
+  <div class="rating-row"><span class="grade grade-c large" title="Rating C">C</span><div class="score-row" style="margin:0"><div class="score"><span class="grade grade-d small" title="Rating D">D</span><span>Climate</span></div><div class="score"><span class="grade grade-c small" title="Rating C">C</span><span>Environment</span></div><div class="score"><span class="grade grade-c small" title="Rating C">C</span><span>People and society</span></div><div class="score"><span class="grade grade-c small" title="Rating C">C</span><span>Governance</span></div></div></div>
+  <p>Practical waste initiatives and inclusive sizing, but garments are made offshore and its factory claims are not independently audited, with no data on materials or emissions.<sup><a class="cite" href="#ref-1" aria-label="Source 1">[1]</a><a class="cite" href="#ref-2" aria-label="Source 2">[2]</a></sup></p>
+  <p class="small-note">A is best, E is worst. <a href="../about_us.html#ratings">How ratings work</a>.</p>
 </section>
 <section class="card" id="facts">
   <h2><i class="fas fa-circle-info"></i> Key facts</h2>
@@ -51,7 +62,7 @@
     <div><h3 style="margin-top:.5rem;color:var(--yes-text)"><i class="fas fa-triangle-exclamation"></i> Concerns</h3><ul><li>No sustainability report or performance data.</li><li>Factory claims (above-average wages, meals, two-hour lunch breaks) are not independently audited.</li><li>No certifications listed on core brand pages.</li></ul></div>
   </div>
   <h3>Involvement flags</h3>
-  <p>No involvement flagged in fossil fuels, gambling, tobacco, alcohol, weapons or other screened areas, based on the research so far.</p>
+  <p>No involvement found in any of the <a href="../screens.html">screened activities</a>, based on the research so far.</p>
 </section>
 <section class="card" id="climate">
   <h2><i class="fas fa-temperature-half"></i> Climate</h2>
@@ -69,13 +80,13 @@
 </section>
 <section class="card" id="sources">
   <h2><i class="fas fa-book"></i> Sources</h2>
-  <ul class="references"><li>FAYT The Label. (n.d.). <i>Our ethics: Ethical production</i>. <a href="https://faytthelabel.com/pages/ethical-production" rel="noopener" target="_blank">https://faytthelabel.com/pages/ethical-production</a></li><li>FAYT The Label. (n.d.). <i>FAYT x Thread Together</i>. <a href="https://faytthelabel.com/pages/fayt-x-thread-together" rel="noopener" target="_blank">https://faytthelabel.com/pages/fayt-x-thread-together</a></li><li>FAYT The Label. (n.d.). <i>Our story and stores</i>. <a href="https://faytthelabel.com/pages/fayt" rel="noopener" target="_blank">https://faytthelabel.com/pages/fayt</a></li><li>Little Big Shop. (2024, April 16). <i>Brittney Saunders, FAYT The Label and its size inclusivity</i>. <a href="https://littlebigshop.com.au/brittney-saunders-size-inclusivity/" rel="noopener" target="_blank">https://littlebigshop.com.au/brittney-saunders-size-inclusivity/</a></li></ul>
+  <ul class="references"><li id="ref-1"><span class="ref-num">[1]</span> FAYT The Label. (n.d.). <i>Our ethics: Ethical production</i>. <a href="https://faytthelabel.com/pages/ethical-production" rel="noopener" target="_blank">https://faytthelabel.com/pages/ethical-production</a></li><li id="ref-2"><span class="ref-num">[2]</span> FAYT The Label. (n.d.). <i>FAYT x Thread Together</i>. <a href="https://faytthelabel.com/pages/fayt-x-thread-together" rel="noopener" target="_blank">https://faytthelabel.com/pages/fayt-x-thread-together</a></li><li id="ref-3"><span class="ref-num">[3]</span> FAYT The Label. (n.d.). <i>Our story and stores</i>. <a href="https://faytthelabel.com/pages/fayt" rel="noopener" target="_blank">https://faytthelabel.com/pages/fayt</a></li><li id="ref-4"><span class="ref-num">[4]</span> Little Big Shop. (2024, April 16). <i>Brittney Saunders, FAYT The Label and its size inclusivity</i>. <a href="https://littlebigshop.com.au/brittney-saunders-size-inclusivity/" rel="noopener" target="_blank">https://littlebigshop.com.au/brittney-saunders-size-inclusivity/</a></li></ul>
 </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX (28 October 2026), NZX (12 November 2026), PNGX and SPX (November 2026). Profiles are general information, not financial advice.
         · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
   </footer>

@@ -4,7 +4,9 @@
   "private": true,
   "example": true,
   "sector": "Consumer Durables & Apparel",
-  "old_urls": ["businesses/Example/ethical-threads.html"],
+  "old_urls": [
+    "businesses/Example/ethical-threads.html"
+  ],
   "headquarters": "Brisbane, QLD",
   "founded": "2014",
   "employees": "87",
@@ -15,19 +17,41 @@
   "flags": [],
   "climate": {
     "target": "Example: net zero operations by 2030",
-    "points": ["Example: publishes an annual third-party impact report."]
+    "points": [
+      "Example: publishes an annual third-party impact report."
+    ]
   },
   "strengths": [
     "Certified B Corp and Fairtrade.",
     "Uses recycled and organic materials.",
     "Pays living wages across its supply chain."
   ],
-  "concerns": ["None reported at last review."],
+  "concerns": [
+    "None reported at last review."
+  ],
   "governance": {
-    "iss": {"overall": 2, "date": "example"},
+    "iss": {
+      "overall": 2,
+      "date": "example"
+    },
     "points": []
   },
-  "people": ["57% women in executive leadership.", "40% of board members are not men.", "Indigenous representation not reported."],
-  "sdgs": [8, 12, 13],
-  "references": []
+  "people": [
+    "57% women in executive leadership.",
+    "40% of board members are not men.",
+    "Indigenous representation not reported."
+  ],
+  "sdgs": [
+    8,
+    12,
+    13
+  ],
+  "references": [],
+  "rating": {
+    "climate": "B",
+    "environment": "A",
+    "social": "A",
+    "governance": "B",
+    "why": "Example rating to show the layout."
+  }
 }

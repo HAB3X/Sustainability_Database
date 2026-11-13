@@ -13,12 +13,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
+      <nav class="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../directory.html">Directory</a><a href="../sectors/index.html">Sectors</a><a href="../screens.html">Screens</a><a href="../frameworks.html">Frameworks</a><a href="../about_us.html">About</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
   <main class="wrap">
+<div class="search compact" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">›</span><a href="../directory.html">Directory</a><span class="sep">›</span><a href="../sectors/consumer-durables-and-apparel.html">Consumer Durables &amp; Apparel</a><span class="sep">›</span><span>Ethical Threads (example)</span></nav>
 <div class="page-title">
   <div>
@@ -26,17 +31,23 @@
     <p class="page-subtitle">Private · Consumer Durables &amp; Apparel</p>
     <div class="tags" style="margin-top:.7rem"><span class="badge partial">Example only, not a real company</span></div>
   </div>
-  <div class="page-actions"><button class="pill secondary" id="print-page" type="button"><i class="fas fa-print"></i> Print</button></div>
+  <a class="title-grade" href="#rating"><span class="grade grade-a large" title="Rating A">A</span><span>Overall rating</span></a>
 </div>
 <div class="notice"><i class="fas fa-triangle-exclamation"></i> This is a made-up example used to show the profile layout. It is not a real business.</div>
 <nav class="toc" aria-label="On this page">
-  <a href="#summary">Summary</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
+  <a href="#summary">Summary</a><a href="#rating">Rating</a><a href="#facts">Key facts</a><a href="#assessment">Strengths and concerns</a>
   <a href="#climate">Climate</a><a href="#governance">People and governance</a><a href="#sources">Sources</a>
 </nav>
 <section class="card" id="summary">
   <h2><i class="fas fa-bolt"></i> In short</h2>
   <p style="font-size:19px;line-height:1.5">A fictional business used to show what a complete profile looks like. It is not a real company.</p>
   
+</section>
+<section class="card" id="rating">
+  <h2><i class="fas fa-star-half-stroke"></i> Rating</h2>
+  <div class="rating-row"><span class="grade grade-a large" title="Rating A">A</span><div class="score-row" style="margin:0"><div class="score"><span class="grade grade-b small" title="Rating B">B</span><span>Climate</span></div><div class="score"><span class="grade grade-a small" title="Rating A">A</span><span>Environment</span></div><div class="score"><span class="grade grade-a small" title="Rating A">A</span><span>People and society</span></div><div class="score"><span class="grade grade-b small" title="Rating B">B</span><span>Governance</span></div></div></div>
+  <p>Example rating to show the layout.</p>
+  <p class="small-note">A is best, E is worst. <a href="../about_us.html#ratings">How ratings work</a>.</p>
 </section>
 <section class="card" id="facts">
   <h2><i class="fas fa-circle-info"></i> Key facts</h2>
@@ -51,7 +62,7 @@
     <div><h3 style="margin-top:.5rem;color:var(--yes-text)"><i class="fas fa-triangle-exclamation"></i> Concerns</h3><ul><li>None reported at last review.</li></ul></div>
   </div>
   <h3>Involvement flags</h3>
-  <p>No involvement flagged in fossil fuels, gambling, tobacco, alcohol, weapons or other screened areas, based on the research so far.</p>
+  <p>No involvement found in any of the <a href="../screens.html">screened activities</a>, based on the research so far.</p>
 </section>
 <section class="card" id="climate">
   <h2><i class="fas fa-temperature-half"></i> Climate</h2>
@@ -60,7 +71,7 @@
 </section>
 <section class="card" id="governance">
   <h2><i class="fas fa-people-group"></i> People and governance</h2>
-  <div class="score-row"><div class="score overall"><strong>2</strong><span>Overall</span></div></div><p class="small-note">ISS Governance QualityScore as at example. 1 means lowest governance risk, 10 means highest.</p>
+  <div class="score-row"><div class="score overall"><strong>2</strong><span>ISS overall</span></div></div><p class="small-note">ISS Governance QualityScore as at example. 1 means lowest governance risk, 10 means highest.</p>
   <ul><li>57% women in executive leadership.</li><li>40% of board members are not men.</li><li>Indigenous representation not reported.</li></ul>
 </section>
 <section class="card" id="sdgs">
@@ -75,7 +86,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX (28 October 2026), NZX (12 November 2026), PNGX and SPX (November 2026). Profiles are general information, not financial advice.
         · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
   </footer>

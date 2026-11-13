@@ -3,39 +3,47 @@
   "old_urls": ["businesses/Infrastructure_&_Industry/als.html", "businesses/Infrastructure_&_Industry/ALS.html"],
   "headquarters": "Brisbane, QLD",
   "founded": "1863",
-  "employees": "About 19,000 (2023)",
+  "employees": "More than 23,000",
   "website": "https://www.alsglobal.com",
-  "last_reviewed": "November 2025",
-  "summary": "A global testing laboratory group whose work underpins environmental regulation: it tests soil, water, air, food and minerals for governments and industry. Its own footprint is modest, but it discloses little about its own emissions and relies on trust in its data.",
-  "does": "Runs more than 350 laboratories in about 70 countries across four divisions: Minerals (mining assays), Life Sciences (environmental, food and pharmaceutical testing), Energy (oil, gas and coal testing) and Industrial (asset inspection).",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "A global testing laboratory group whose work underpins environmental regulation, testing soil, water, food and minerals for governments and industry. It has more than halved its own operational emissions since 2020, and its fastest-growing work is testing for pollutants such as PFAS.", "s": [1, 2]},
+  "does": {"t": "Runs laboratories around the world in environmental testing (its largest business, about 37% of revenue), food and pharmaceutical testing, and minerals and commodities testing for mining.", "s": [1]},
   "flags": [],
+  "rating": {
+    "climate": "B", "environment": "B", "social": "B", "governance": "B",
+    "why": {"t": "Cut scope 1 and 2 emissions 56% since 2020 with a board-approved net zero roadmap, runs mostly on renewable electricity, and its services directly support environmental protection. Scope 3 targets are still being developed.", "s": [1, 3, 4]}
+  },
   "climate": {
-    "target": "Not yet recorded",
+    "target": {"t": "Net zero by 2050: cut scope 1 and 2 emissions 78% by 2030 and 95% by 2050, and scope 3 emissions 90% by 2050 (from 2020)", "s": [3]},
     "points": [
-      "Reports energy and environmental metrics in annual disclosures.",
-      "Tests for emerging contaminants such as PFAS and microplastics, supporting environmental protection."
+      {"t": "Cut scope 1 and 2 emissions 56% from the FY20 baseline by FY25.", "s": [1, 2]},
+      {"t": "Sources over 95% of its electricity from renewable energy.", "s": [4]},
+      {"t": "Building its scope 3 inventory, starting with glassware, solvents and travel.", "s": [1]},
+      {"t": "Aims for over 90% of its vehicle fleet to be electric, hybrid or low-emission by FY2040.", "s": [3]}
     ]
   },
   "strengths": [
-    "Provides independent testing that regulators and the public rely on.",
-    "Many labs accredited to ISO and NATA standards.",
-    "Strict chain-of-custody and data integrity processes."
+    {"t": "Environmental testing, including for PFAS, helps regulators and communities find and manage pollution.", "s": [1]},
+    {"t": "Safety performance well ahead of industry benchmarks, improving year on year.", "s": [1]},
+    {"t": "Modern slavery training for leaders and supply chain staff, with over 95% completion of code of conduct training.", "s": [5]}
   ],
   "concerns": [
-    "Little detail on its own carbon footprint or reduction plans.",
-    "Labs use hazardous chemicals and generate waste that must be managed safely.",
-    "Rapid growth through acquisitions makes consistent safety and quality harder.",
-    "Any data integrity failure would undermine trust in environmental monitoring."
+    {"t": "Scope 3 targets are not yet set, though the roadmap commits to setting them.", "s": [3]},
+    {"t": "Laboratories use hazardous chemicals and create regulated waste.", "s": []},
+    {"t": "Any lapse in data integrity would undermine trust in environmental monitoring.", "s": []}
   ],
   "governance": {
     "iss": null,
-    "points": ["Publishes modern slavery statements and ESG information."]
+    "points": [{"t": "Board approved its net zero roadmap in FY23.", "s": [3]}]
   },
-  "people": ["Large technical workforce in hazardous lab settings; invests in training and safety."],
+  "people": [{"t": "More than 23,000 employees in a global network of laboratories.", "s": [6]}],
   "sdgs": [3, 6, 9, 12, 13],
   "references": [
-    {"author": "ALS Limited", "year": "2024", "title": "Annual report", "url": "https://www.alsglobal.com"},
-    {"author": "ALS Limited", "year": "2024", "title": "Sustainability and ESG information", "url": "https://www.alsglobal.com"},
-    {"author": "Commonwealth of Australia", "year": "2024", "title": "Modern slavery statements register: ALS Limited", "url": "https://modernslaveryregister.gov.au"}
+    {"author": "ALS Limited", "year": "2025", "title": "2025 annual general meeting addresses", "url": "https://financialreports.eu/filings/als-limited/agm-information/2025/37436369/"},
+    {"author": "ALS Limited", "year": "2025", "title": "2025 ALS sustainability report", "url": "https://www.alsglobal.com/-/media/ALSGlobal/Resources-Grid/2025-ALS-Sustainability-Report.pdf"},
+    {"author": "ALS Limited", "year": "2023", "title": "ALS net zero commitments and roadmap (EnviroMail 149)", "url": "https://alsglobal.com/-/media/ALSGlobal/News/News-Articles/Enviromail-Australia/EMA-149/EnviroMail-149-Australia-Net-Zero.pdf"},
+    {"author": "SustainabilityReports.com", "year": "2025", "title": "ALS Ltd 2025 annual report", "url": "https://www.sustainabilityreports.com/als-ltd/2025/annual-financial-statements"},
+    {"author": "ALS Limited", "year": "2025", "title": "Modern slavery statement 2025", "url": "https://www.alsenvironmental.co.uk/media-uk/pdf/modern-slavery-statement-2025_final.pdf"},
+    {"author": "ALS Limited", "year": "2026", "title": "ASX announcement, 26 June 2026", "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711chvy78hk7q.pdf"}
   ]
 }

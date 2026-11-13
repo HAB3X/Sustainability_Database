@@ -5,44 +5,54 @@
   "founded": "1837",
   "employees": "",
   "website": "https://www.agl.com.au",
-  "last_reviewed": "November 2025",
-  "summary": "One of Australia's largest electricity and gas retailers and one of its biggest corporate emitters, because most of its power still comes from coal. It has set closure dates for its last two coal plants and plans heavy investment in renewables and batteries, but investors remain split on whether the plan moves fast enough.",
-  "does": "Sells electricity, gas, internet and mobile services to homes and businesses, and runs a generation fleet of coal and gas power stations, hydro, wind and solar contracts, and grid-scale batteries.",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "One of Australia's largest energy retailers and its biggest corporate emitter, because most of its power still comes from coal. It has set firm closure dates for its last two coal plants and is building batteries and renewables, but its climate plan follows a 1.8°C pathway that critics say is not aligned with the Paris Agreement.", "s": [1, 4, 5]},
+  "does": {"t": "Sells electricity, gas and telecommunications to homes and businesses, and runs coal and gas power stations, hydro, grid-scale batteries and a growing pipeline of wind, solar and pumped hydro projects.", "s": [1, 2]},
   "flags": [
-    {"label": "Thermal coal", "level": "high", "note": "Bayswater (NSW) and Loy Yang A (VIC) coal power stations"},
-    {"label": "Fossil gas", "level": "high", "note": "Gas generation, storage and retail"}
+    {"label": "Thermal coal", "level": "high", "note": "Bayswater (NSW, closing 2033) and Loy Yang A (VIC, closing by end of FY35) coal power stations, plus the Loy Yang mine", "s": [5, 6]},
+    {"label": "Oil and gas", "level": "high", "note": "Gas-fired generation and gas retail; gas makes up about a quarter of its scope 3 emissions", "s": [4, 6]}
   ],
+  "rating": {
+    "climate": "D", "environment": "D", "social": "C", "governance": "B",
+    "why": {"t": "Firm coal closure dates and real battery investment, but it remains the country's largest emitter until the mid-2030s and its plan is not Paris-aligned. Governance scores well; nearly a third of shareholders opposed the 2025 climate plan.", "s": [3, 4]}
+  },
   "climate": {
-    "target": "Net zero scope 1 and 2 once coal exits; at least 52% cut by 2034-35 (vs 2018-19)",
+    "target": {"t": "Net zero scope 1 and 2 after coal closure (end of FY35); 60% cut in scope 3 by then; net zero scope 1, 2 and 3 by 2050", "s": [1, 2]},
     "points": [
-      "Liddell coal plant closed April 2023. Bayswater to close 2030 to 2033, Loy Yang A by end of 2034-35.",
-      "Plans up to A$20 billion of investment for up to 12 GW of new renewables and storage by 2035.",
-      "Sells a Climate Active certified carbon neutral gas product, which relies on offsets."
+      {"t": "Liddell closed in April 2023. Bayswater is due to close in 2033 and Loy Yang A by the end of FY35.", "s": [1, 5]},
+      {"t": "Targets 6 GW of new renewables and firming by FY30 (including at least 3 GW of grid-scale batteries) and 12 GW by 2035.", "s": [1]},
+      {"t": "Reported 23.2 million tonnes CO2e of scope 3 emissions in FY25.", "s": [8]},
+      {"t": "The scope 3 cut relies mainly on closing the Loy Yang mine; there is no plan to reduce gas supply emissions this decade.", "s": [4]}
     ]
   },
   "strengths": [
-    "Firm closure dates for all coal plants, tied to emissions targets.",
-    "Large pipeline of renewable and battery projects.",
-    "Hardship and payment support for customers in financial difficulty."
+    {"t": "Firm closure dates for all remaining coal plants, reaffirmed in 2026.", "s": [5]},
+    {"t": "Large battery and renewables build-out, with interim emissions targets strengthened in 2025.", "s": [1, 2]},
+    {"t": "Individual transition plans for workers affected by coal closures.", "s": [1]},
+    {"t": "Zero employee and contractor fatalities in FY25.", "s": [8]}
   ],
   "concerns": [
-    "Still one of Australia's largest corporate emitters, almost all from coal.",
-    "A significant minority of shareholders voted against its 2025 climate plan, signalling doubts about pace and 1.5°C alignment.",
-    "Emissions cuts depend on closures happening on time and new projects being delivered.",
-    "Offset-based carbon neutral products risk overstating real emissions reduction.",
-    "Job losses in regional communities as coal plants close."
+    {"t": "Australia's largest corporate emitter until its coal plants close in the 2030s.", "s": [4]},
+    {"t": "30.8% of shareholder votes went against the 2025 climate plan, including from its largest shareholder, Grok Ventures.", "s": [3]},
+    {"t": "Plan follows a 1.8°C warming pathway, which scientists do not consider Paris-aligned; ISS's sustainability advisory arm recommended voting against it.", "s": [3, 4]},
+    {"t": "No clear targets or timeline for helping customers electrify.", "s": [4]}
   ],
   "governance": {
     "iss": {"overall": 2, "audit": 6, "board": 3, "shareholder_rights": 7, "compensation": 1, "date": "1 November 2025"},
-    "points": ["Publishes climate disclosures aligned with TCFD recommendations."]
+    "points": [
+      {"t": "Shareholders vote on the climate plan every three years.", "s": [7]}
+    ]
   },
   "people": [],
-  "sdgs": [7, 8, 9, 12, 13],
+  "sdgs": [7, 9, 12, 13],
   "references": [
-    {"author": "AGL Energy Limited", "year": "2024", "title": "Annual report 2024", "url": "https://www.agl.com.au"},
-    {"author": "AGL Energy Limited", "year": "2025", "title": "Climate transition action plan", "url": "https://www.agl.com.au"},
-    {"author": "AGL Energy Limited", "year": "2023", "title": "TCFD report", "url": "https://www.agl.com.au"},
-    {"author": "Climate Active", "year": "2024", "title": "Public disclosure statement: AGL carbon neutral gas", "url": "https://www.climateactive.org.au"},
-    {"author": "Clean Energy Regulator", "year": "2024", "title": "Corporate emissions reduction transparency report: AGL Energy Limited", "url": "https://www.cleanenergyregulator.gov.au"}
+    {"author": "AGL Energy Limited", "year": "2025", "title": "Climate transition action plan 2025", "url": "https://www.agl.com.au/content/dam/digital/agl/documents/about-agl/who-we-are/our-commitments/250813-climate-transitionaction-plan-2025-final.pdf"},
+    {"author": "AGL Energy Limited", "year": "2025, August 13", "title": "FY25 results announcement", "url": "https://announcements.asx.com.au/asxpdf/20250813/pdf/06mtc793r7kd7d.pdf"},
+    {"author": "How, B.", "year": "2025, October 3", "title": "AGL shareholders back climate transition plan despite opposition. Capital Brief", "url": "https://www.capitalbrief.com/briefing/agl-shareholders-back-climate-transition-plan-despite-opposition-7c349af7-173a-4451-a8cb-ab77168c7222/"},
+    {"author": "Australasian Centre for Corporate Responsibility", "year": "2025", "title": "Analysis: AGL's 2025 climate transition action plan", "url": "https://www.accr.org.au/downloads/accr_agl-2025ctapanalysis.pdf"},
+    {"author": "RenewEconomy", "year": "2026", "title": "Coal will close to schedule, says AGL, but to build more wind we need policy certainty in return", "url": "https://reneweconomy.com.au/coal-will-close-to-schedule-says-agl-but-to-build-more-wind-we-need-policy-certainty-in-return/"},
+    {"author": "AGL Energy Limited", "year": "2025", "title": "2025 data centre: Operational greenhouse gas footprint by activity type", "url": "https://www.2025datacentre.agl.com.au/environment/greenhouse-energy/operational-greenhouse-gas-footprint-by-activity-type"},
+    {"author": "Latrobe Valley Express", "year": "2025", "title": "AGL shareholders support climate plan", "url": "https://latrobevalleyexpress.com.au/?p=48495"},
+    {"author": "SustainabilityReports.com", "year": "2025", "title": "AGL Energy Ltd 2025 annual report with sustainability disclosures", "url": "https://www.sustainabilityreports.com/agl-energy/2025/annual-report"}
   ]
 }

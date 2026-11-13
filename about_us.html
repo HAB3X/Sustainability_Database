@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About · Sustainability Database</title>
-  <meta name="description" content="Plain-English sustainability profiles of every listed company in Australia and New Zealand.">
+  <meta name="description" content="Plain-English sustainability profiles of every listed company in Australia, New Zealand and the Pacific.">
   <script>try{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(_){document.documentElement.setAttribute("data-theme","light")}</script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/site.css">
@@ -13,55 +13,64 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><i class="fas fa-leaf" aria-hidden="true"></i> Sustainability Database</a>
-      <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="frameworks.html">Frameworks</a><a href="about_us.html" aria-current="page">About</a>
+      <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="directory.html">Directory</a><a href="sectors/index.html">Sectors</a><a href="screens.html">Screens</a><a href="frameworks.html">Frameworks</a><a href="about_us.html" aria-current="page">About</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
   <main class="wrap">
-<div class="page-title" style="margin-top:36px"><div><h1>About</h1>
-<p class="page-subtitle">A free, open source database that shows how Australian and New Zealand companies affect people and the planet, based on evidence rather than branding.</p></div></div>
+<div class="search compact" role="search">
+  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
+  <ul class="search-results" id="search-results"></ul>
+</div>
+<div class="page-title" style="margin-top:28px"><div><h1>About</h1>
+<p class="page-subtitle">A free, open source database that shows how companies in Australia, New Zealand and the Pacific affect people and the planet, based on evidence rather than branding.</p></div></div>
 <section class="card">
   <h2><i class="fas fa-seedling"></i> What sustainability means here</h2>
   <p>Sustainability is treated as the overlap of environmental impact, social responsibility and long-term economic resilience. Profiles focus on what a business actually does, not what it claims in marketing.</p>
-  <h3>Environment</h3>
-  <ul><li>Emissions, energy and credible climate targets.</li><li>Waste, circular design and durable products.</li><li>Water, pollution, land and biodiversity.</li></ul>
-  <h3>People</h3>
-  <ul><li>Safe, fairly paid work across the supply chain.</li><li>Products that do not harm health, dignity or rights.</li><li>Positive contribution to communities.</li></ul>
-  <h3>Governance</h3>
-  <ul><li>Transparency about ownership and decision making.</li><li>Independent oversight, fair pay and shareholder rights.</li></ul>
+</section>
+<section class="card" id="ratings">
+  <h2><i class="fas fa-star-half-stroke"></i> How ratings work</h2>
+  <p>Each researched company gets a grade from A to E in four areas. The overall rating is the average of the four, rounded to the nearest grade.</p>
+  <div class="table-wrap"><table><tbody><tr><td><strong>Climate</strong></td><td>Emissions, whether targets cover scope 1, 2 and 3, interim targets, credibility of the plan, fossil fuel exposure and reliance on offsets.</td></tr><tr><td><strong>Environment</strong></td><td>Pollution, waste, water, land, biodiversity and product impacts other than climate.</td></tr><tr><td><strong>People and society</strong></td><td>Workers and supply chains, customers, product harm (for example gambling or alcohol), communities and First Nations rights.</td></tr><tr><td><strong>Governance</strong></td><td>Board independence, executive pay, shareholder rights, transparency, misconduct and the ISS governance score.</td></tr></tbody></table></div>
+  <h3>What each grade means</h3>
+  <div class="table-wrap"><table><tbody><tr><td><span class="grade grade-a small" title="Rating A">A</span></td><td>Leading. Credible, verified commitments and strong performance, with no serious unresolved issues.</td></tr><tr><td><span class="grade grade-b small" title="Rating B">B</span></td><td>Good. Clear commitments and evidence of progress, with some gaps.</td></tr><tr><td><span class="grade grade-c small" title="Rating C">C</span></td><td>Mixed. Real efforts alongside significant problems, or limited evidence either way.</td></tr><tr><td><span class="grade grade-d small" title="Rating D">D</span></td><td>Poor. Weak or vague commitments with material negative impacts.</td></tr><tr><td><span class="grade grade-e small" title="Rating E">E</span></td><td>Very poor. Serious harm, expansion of harmful activities or misconduct, with little to offset it.</td></tr></tbody></table></div>
+  <h3>Cap for harmful activities</h3>
+  <p>A company with high exposure to thermal coal, oil and gas, gambling, tobacco, or weapons and defence cannot score above D overall, however well it does elsewhere.</p>
+  <p class="small-note">Ratings are a judgement based on the sources listed in each profile. They are reviewed whenever a profile is updated, and every profile shows the date it was last reviewed.</p>
 </section>
 <section class="card">
   <h2><i class="fas fa-list-check"></i> How profiles work</h2>
-  <p>Every profile uses the same layout, so companies can be compared directly.</p>
   <ul>
     <li><strong>In short:</strong> two or three sentences on what matters most.</li>
+    <li><strong>Rating:</strong> the overall grade and the four area grades, with a reason.</li>
     <li><strong>Key facts:</strong> listing, sector, headquarters, size, climate target and governance score.</li>
     <li><strong>Strengths and concerns:</strong> the main positives and problems, side by side.</li>
-    <li><strong>Involvement flags:</strong> exposure to fossil fuels, gambling, plastics and other screened areas.</li>
-    <li><strong>Climate, people and governance:</strong> targets, ISS governance scores and workforce information.</li>
-    <li><strong>Sources:</strong> every profile is referenced in APA 7th style so claims can be checked.</li>
+    <li><strong>Flags:</strong> involvement in screened activities, also listed on the <a href="screens.html">Screens</a> page.</li>
+    <li><strong>Sources:</strong> numbered references in APA 7th style. A number after a claim, like [2], links to its source.</li>
   </ul>
   <p>Where information has not been found, the profile says <em>Not yet recorded</em> rather than guessing.</p>
 </section>
 <section class="card">
   <h2><i class="fas fa-database"></i> Where the company list comes from</h2>
   <ul>
-    <li>The official ASX list of listed companies (as at 28 October 2026) and the NZX Main Board list (as at 12 November 2026).</li>
-    <li>Sectors use the GICS industry group published by the ASX. NZX-only companies were assigned a group based on their main business.</li>
-    <li>Companies listed on both exchanges have a single page showing both codes.</li>
-    <li>175 securities that are not operating companies (ETFs, bond and note issuers, securitisation trusts and government borrowers) are left out.</li>
+    <li>The official ASX list of listed companies (as at 28 October 2026), refreshed automatically each month, with descriptions, websites and addresses from each company's ASX listing.</li>
+    <li>The NZX Main Board (12 November 2026), PNGX Markets and the South Pacific Stock Exchange in Fiji (November 2026).</li>
+    <li>Sectors use the GICS industry group published by the ASX. Companies on other exchanges were assigned a group based on their main business.</li>
+    <li>Companies listed on more than one exchange have a single page showing every code.</li>
+    <li>171 securities that are not operating companies (ETFs, bond and note issuers, securitisation trusts and government borrowers) are left out.</li>
   </ul>
 </section>
 <section class="card">
   <h2><i class="fas fa-code-branch"></i> Contributing</h2>
-  <p>The database is maintained on <a href="https://github.com/HAB3X/Sustainability_Database">GitHub</a> and published with GitHub Pages. Profiles are plain data files, so corrections and new research can be added and tracked in the open. Nothing here is financial advice.</p>
+  <p>The database is maintained on <a href="https://github.com/HAB3X/Sustainability_Database">GitHub</a>. Profiles are plain data files, so corrections and new research can be added and tracked in the open. Nothing here is financial advice.</p>
 </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; 2026 Sustainability Database Project. Independent, open source and free to use.</p>
-      <p>Company lists from the ASX (28 October 2026) and NZX (12 November 2026). Profiles are general information, not financial advice.
+      <p>Company lists from the ASX (28 October 2026), NZX (12 November 2026), PNGX and SPX (November 2026). Profiles are general information, not financial advice.
         · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
     </div>
   </footer>

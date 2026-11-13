@@ -3,7 +3,9 @@
   "name": "FAYT The Label",
   "private": true,
   "sector": "Consumer Durables & Apparel",
-  "old_urls": ["businesses/fashion/faytthelabel.html"],
+  "old_urls": [
+    "businesses/fashion/faytthelabel.html"
+  ],
   "headquarters": "Maryville, Newcastle, NSW",
   "founded": "About 2017",
   "employees": "Not disclosed",
@@ -14,7 +16,10 @@
   "flags": [],
   "climate": {
     "target": "Not yet recorded",
-    "points": ["Biodegradable, compostable mailers for all orders and recycled promotional cards.", "No data on materials, carbon or water use."]
+    "points": [
+      "Biodegradable, compostable mailers for all orders and recycled promotional cards.",
+      "No data on materials, carbon or water use."
+    ]
   },
   "strengths": [
     "Donates excess stock and samples to Thread Together.",
@@ -29,14 +34,55 @@
   ],
   "governance": {
     "iss": null,
-    "points": ["Founded by Brittney Saunders; private company."]
+    "points": [
+      "Founded by Brittney Saunders; private company."
+    ]
   },
-  "people": ["Inclusive sizing and diverse body representation are core to the brand.", "No workforce diversity or pay equity data disclosed."],
-  "sdgs": [8, 12],
+  "people": [
+    "Inclusive sizing and diverse body representation are core to the brand.",
+    "No workforce diversity or pay equity data disclosed."
+  ],
+  "sdgs": [
+    8,
+    12
+  ],
   "references": [
-    {"author": "FAYT The Label", "year": "n.d.", "title": "Our ethics: Ethical production", "url": "https://faytthelabel.com/pages/ethical-production"},
-    {"author": "FAYT The Label", "year": "n.d.", "title": "FAYT x Thread Together", "url": "https://faytthelabel.com/pages/fayt-x-thread-together"},
-    {"author": "FAYT The Label", "year": "n.d.", "title": "Our story and stores", "url": "https://faytthelabel.com/pages/fayt"},
-    {"author": "Little Big Shop", "year": "2024, April 16", "title": "Brittney Saunders, FAYT The Label and its size inclusivity", "url": "https://littlebigshop.com.au/brittney-saunders-size-inclusivity/"}
-  ]
+    {
+      "author": "FAYT The Label",
+      "year": "n.d.",
+      "title": "Our ethics: Ethical production",
+      "url": "https://faytthelabel.com/pages/ethical-production"
+    },
+    {
+      "author": "FAYT The Label",
+      "year": "n.d.",
+      "title": "FAYT x Thread Together",
+      "url": "https://faytthelabel.com/pages/fayt-x-thread-together"
+    },
+    {
+      "author": "FAYT The Label",
+      "year": "n.d.",
+      "title": "Our story and stores",
+      "url": "https://faytthelabel.com/pages/fayt"
+    },
+    {
+      "author": "Little Big Shop",
+      "year": "2024, April 16",
+      "title": "Brittney Saunders, FAYT The Label and its size inclusivity",
+      "url": "https://littlebigshop.com.au/brittney-saunders-size-inclusivity/"
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Practical waste initiatives and inclusive sizing, but garments are made offshore and its factory claims are not independently audited, with no data on materials or emissions.",
+      "s": [
+        1,
+        2
+      ]
+    }
+  }
 }

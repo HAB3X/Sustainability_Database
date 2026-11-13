@@ -1,42 +1,53 @@
 {
   "slug": "ampol",
   "old_urls": ["businesses/Infrastructure_&_Industry/ald.html", "businesses/Infrastructure_&_Industry/ALD.html"],
-  "headquarters": "Alexandria, Sydney, NSW",
+  "headquarters": "Sydney, NSW",
   "founded": "1936",
-  "employees": "About 8,300 to 9,000",
+  "employees": "",
   "website": "https://www.ampol.com.au",
-  "last_reviewed": "November 2025",
-  "summary": "Australia's largest fuel company, refining, importing and selling petrol and diesel across Australia and New Zealand (through Z Energy). Its business depends on fossil fuels, and its 2040 net zero target covers only its own operations, not the far larger emissions from the fuel it sells.",
-  "does": "Runs the Lytton refinery in Brisbane, a national network of terminals, pipelines and depots, and over 1,800 service stations in Australia and 260 in New Zealand. It is building an EV charging network (AmpCharge) and exploring renewable diesel, sustainable aviation fuel and hydrogen.",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "Australia's largest transport fuel company, refining, importing and selling petrol and diesel in Australia and New Zealand. Its customers' fuel use creates about 70 times more emissions than its own operations, and it has no target to reduce them; its 2040 net zero goal covers only its operations and assumes its refinery stops making fuel.", "s": [1, 2, 3]},
+  "does": {"t": "Runs the Lytton refinery in Brisbane, fuel import terminals and pipelines, and service stations across Australia and, through Z Energy, New Zealand. It is rolling out AmpCharge EV charging and studying sustainable aviation fuel and renewable diesel at Lytton.", "s": [2, 4]},
   "flags": [
-    {"label": "Oil and gas", "level": "high", "note": "Fuel refining, import, distribution and retail"}
+    {"label": "Oil and gas", "level": "high", "note": "Refines, imports, distributes and sells petrol, diesel and jet fuel", "s": [1, 2]}
   ],
+  "rating": {
+    "climate": "E", "environment": "D", "social": "C", "governance": "C",
+    "why": {"t": "Its business is selling fossil fuels, with no target for the 63 million tonnes of customer emissions and an operational goal that depends on the refinery closing. EV charging and biofuel studies are real but small next to the core business.", "s": [1, 3]}
+  },
   "climate": {
-    "target": "Net zero operational (scope 1 and 2) emissions by 2040",
+    "target": {"t": "Net zero operational (scope 1 and 2) emissions by 2040, assuming Lytton stops refining by then; no scope 3 target", "s": [2, 3]},
     "points": [
-      "Target excludes scope 3, the emissions from customers burning its fuel, which make up most of its footprint.",
-      "Growing AmpCharge EV charging network and fleet electrification services.",
-      "Exploring renewable diesel, sustainable aviation fuel and hydrogen."
+      {"t": "Reported 887,517 tonnes CO2e of scope 1 and 2 emissions and 63.3 million tonnes of scope 3 emissions in 2025.", "s": [1]},
+      {"t": "Lytton refinery produces almost all of its scope 1 emissions (98.9% in 2022).", "s": [5]},
+      {"t": "Fuel security policy may keep Lytton running beyond Ampol's voluntary commitment, which would put the 2040 goal at risk.", "s": [2]},
+      {"t": "Released its first mandatory AASB S2 climate statements in 2025.", "s": [1, 2]}
     ]
   },
   "strengths": [
-    "Early investment in EV charging and alternative fuels.",
-    "Publishes climate reports and modern slavery statements.",
-    "Supports national fuel security and emergency services."
+    {"t": "Building a national EV fast-charging network (AmpCharge).", "s": [1, 4]},
+    {"t": "Studying sustainable aviation fuel and renewable diesel production at Lytton.", "s": [4]},
+    {"t": "Moved to PFAS-free firefighting foams and reports on water management at Lytton.", "s": [6]},
+    {"t": "Target of 40/40/20 gender representation across the company.", "s": [7]}
   ],
   "concerns": [
-    "Core business is selling fossil fuels, with high exposure to long-term demand decline.",
-    "No target covering scope 3 emissions from fuel sold.",
-    "Refining carries safety and pollution risks.",
-    "Sources for this profile still need to be added."
+    {"t": "Scope 3 emissions from fuel it sells are about 70 times its operational emissions, with no reduction target.", "s": [1, 4]},
+    {"t": "Its net zero goal is an 'ambition' that relies on offsets if needed and on the refinery closing.", "s": [3]},
+    {"t": "Refining carries pollution and major safety risks.", "s": [5]}
   ],
   "governance": {
     "iss": {"overall": 2, "date": "2025"},
-    "points": ["Formerly Caltex Australia; renamed Ampol in 2020 after the Chevron licence ended."]
+    "points": [{"t": "Formerly Caltex Australia; renamed Ampol in 2020.", "s": []}]
   },
-  "people": ["Large workforce across refining, distribution and retail, with a strong focus on safety."],
+  "people": [],
   "sdgs": [7, 9, 13],
   "references": [
-    {"author": "Ampol Limited", "year": "n.d.", "title": "Ampol", "url": "https://www.ampol.com.au"}
+    {"author": "SustainabilityReports.com", "year": "2026", "title": "Ampol Ltd 2025 annual report with sustainability disclosures", "url": "https://www.sustainabilityreports.com/ampol/2025/annual-report"},
+    {"author": "Ampol Limited", "year": "2026", "title": "Annual report 2025: Our performance", "url": "https://assets.contentstack.io/v3/assets/blt35cb056c1c8431c3/blt5a191a19e9717934/699b8cd1a9de3800086c7d7a/Our_Performance.pdf"},
+    {"author": "Ampol Limited", "year": "2024", "title": "2023 sustainability performance: Introduction", "url": "https://ampol.com.au/-/media/files/ampol-au/about-ampol/investor-centre/2024/annual-report/susty-intro.ashx"},
+    {"author": "Ampol Limited", "year": "2023", "title": "2023 climate report: CEO message", "url": "https://ampol.com.au/-/media/files/ampol-au/sustainability/july-2023-updates/ceo-message.ashx"},
+    {"author": "Ampol Limited", "year": "2023", "title": "Annual report 2022: Sustainability, net zero", "url": "https://www.ampol.com.au/-/media/files/ampol-au/about-ampol/investor-centre/2023/annual-report/sustainability---net-zero.ashx"},
+    {"author": "SustainabilityReports.com", "year": "2023", "title": "Ampol Ltd 2022 sustainability report", "url": "https://www.sustainabilityreports.com/ampol/2022/sustainability-performance-report"},
+    {"author": "SustainabilityReports.com", "year": "2026", "title": "Ampol Ltd 2025 sustainability report (climate statements)", "url": "https://www.sustainabilityreports.com/ampol/2025/sustainability-report-climate-statements"}
   ]
 }

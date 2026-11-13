@@ -1,42 +1,52 @@
 {
   "slug": "anz-group-holdings",
   "old_urls": ["businesses/finance/anz.html", "businesses/finance/ANZ.html"],
-  "headquarters": "Docklands, Melbourne, VIC",
+  "headquarters": "Melbourne, VIC",
   "founded": "1835",
-  "employees": "About 42,700",
+  "employees": "",
   "website": "https://www.anz.com.au",
-  "last_reviewed": "November 2025",
-  "summary": "One of Australia's four major banks, with large operations in New Zealand and across Asia and the Pacific. Its biggest sustainability impact is what it lends to, including fossil fuels and other high-emitting sectors, and its record on conduct and customer remediation.",
-  "does": "Provides personal banking, home loans, business and agribusiness lending, and institutional banking (trade finance, markets, project finance) in Australia, New Zealand and around 30 other markets.",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "One of Australia's four major banks, with large operations in New Zealand, Asia and the Pacific. Its biggest impact is what it lends to: it has been the largest fossil fuel financier among the big four banks since 2022, while aiming for net zero financed emissions by 2050.", "s": [1, 4]},
+  "does": {"t": "Provides personal and business banking, home loans, agribusiness lending and institutional banking (trade finance, markets and project finance) in Australia, New Zealand and around 30 other markets.", "s": [2]},
   "flags": [
-    {"label": "Fossil fuel financing", "level": "medium", "note": "Lending to carbon-intensive sectors (financed emissions)"}
+    {"label": "Fossil fuel finance", "level": "high", "note": "About $15.9 billion to fossil fuel projects over a decade, nearly $6 billion since 2022, according to Market Forces", "s": [4]}
   ],
+  "rating": {
+    "climate": "D", "environment": "C", "social": "C", "governance": "C",
+    "why": {"t": "Has sector targets and a 2050 net zero ambition for its lending, but continues to be the leading big-four financier of fossil fuel projects. ISS rates its governance risk as medium, with weak audit and pay scores.", "s": [1, 4]}
+  },
   "climate": {
-    "target": "Aligning parts of its lending with net zero pathways over time",
+    "target": {"t": "Ambition of net zero financed emissions by 2050, with 2030 targets for 10 sectors; 85% cut in operational emissions by 2030 (from 2024)", "s": [1, 3, 5]},
     "points": [
-      "Publishes climate-related disclosures and scenario analysis for its lending.",
-      "Engages customers in high-emitting sectors on transition plans."
+      {"t": "Estimates that lending to large institutional customers makes up about two-thirds of its financed emissions.", "s": [6]},
+      {"t": "Assesses energy customers' transition plans and has committed to lend to some fossil fuel clients only if they have Paris-aligned plans.", "s": [4, 6]},
+      {"t": "Publishes an annual climate report and has a complaints channel for concerns about its business lending.", "s": [1, 7]}
     ]
   },
   "strengths": [
-    "Strong governance scores for board and shareholder rights.",
-    "Hardship support, low-fee accounts and financial literacy programmes.",
-    "Regular sustainability and climate reporting."
+    {"t": "Financed emissions targets for 10 high-emitting sectors.", "s": [5]},
+    {"t": "Steep operational emissions target: 85% cut by 2030.", "s": [3]},
+    {"t": "Long-standing member of the UN Principles for Responsible Banking framework.", "s": [8]}
   ],
   "concerns": [
-    "Financed emissions in fossil fuels and other high-emitting sectors.",
-    "Weak ISS scores on audit (10) and pay (7).",
-    "Legacy misconduct, including fees for no service, with ongoing remediation since the Royal Commission.",
-    "Cyber and data breach risk from heavy reliance on digital channels."
+    {"t": "Provided more fossil fuel project finance than any other big-four bank since 2022; Market Forces calls its climate policy greenwashing.", "s": [4]},
+    {"t": "Net zero for its lending is an 'ambition', not a firm commitment.", "s": [1]},
+    {"t": "Weak ISS scores on audit (10) and pay (7).", "s": []}
   ],
   "governance": {
     "iss": {"overall": 6, "audit": 10, "board": 1, "shareholder_rights": 1, "compensation": 7, "date": "1 November 2025"},
-    "points": ["Regulated by APRA and ASIC, plus regulators in each overseas market."]
+    "points": [{"t": "Regulated by APRA and ASIC, plus regulators in each overseas market.", "s": []}]
   },
-  "people": ["Frameworks for vulnerable customers and financial abuse."],
-  "sdgs": [8, 9, 10, 12, 13],
+  "people": [],
+  "sdgs": [8, 9, 10, 13],
   "references": [
-    {"author": "ANZ Group Holdings Limited", "year": "n.d.", "title": "Annual reports and sustainability disclosures", "url": "https://www.anz.com.au"},
-    {"author": "ISS Governance", "year": "2025", "title": "ANZ Group Holdings Limited governance quality score", "url": ""}
+    {"author": "ANZ", "year": "2025", "title": "Climate change", "url": "https://anz.com.au/about-us/esg/environmental-sustainability/climate-change/"},
+    {"author": "ANZ", "year": "2025", "title": "2025 climate report", "url": "https://www.anz.com/content/dam/anzcomau/about-us/anz-2025-climate-report.pdf"},
+    {"author": "ANZ", "year": "2025", "title": "Environmental sustainability", "url": "https://www.anz.com.au/about-us/esg/environmental-sustainability/"},
+    {"author": "InDaily", "year": "2025, November 12", "title": "Big four banks slammed for profiting from fossil fuels", "url": "https://www.indailysa.com.au/news/just-in/2025/11/12/big-four-banks-slammed-for-profiting-from-fossil-fuels"},
+    {"author": "ANZ", "year": "2025", "title": "Sustainability", "url": "https://www.anz.com.au/about-us/sustainability/"},
+    {"author": "ANZ", "year": "2025", "title": "2025 energy customer approach", "url": "https://exclusives.anz.com.au/content/dam/anzcomau/about-us/anz-2025-energy-customer-approach.pdf"},
+    {"author": "ANZ", "year": "2025", "title": "Climate change (sustainability framework)", "url": "https://www.anz.com.au/about-us/sustainability-framework/environmental-sustainability/climate-change/"},
+    {"author": "ANZ", "year": "2025", "title": "Sustainability reporting", "url": "https://www.anz.com.au/about-us/sustainability/reporting/"}
   ]
 }
