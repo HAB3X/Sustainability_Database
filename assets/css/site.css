@@ -469,3 +469,4 @@ a.tile:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0
   .em-table th, .em-table td { padding-right: 10px; }
 }
 .grid.stats + .card { margin-top: var(--gap); }
+.em-table td:last-child { white-space: nowrap; }
