@@ -1,0 +1,149 @@
+{
+  "slug": "mirvac-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "1972",
+  "employees": "",
+  "website": "https://www.mirvac.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A property group that develops and manages offices, shopping centres, industrial estates and housing. It was early to set a 2030 net positive carbon goal and has met it for its own operations since FY2022.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Develops and manages office towers, industrial estates, shopping centres, build-to-rent and land lease communities, and builds apartments and master-planned communities across Australia.",
+  "flags": [],
+  "rating": {
+    "climate": "A",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Net positive for scope 1 and 2 since FY2022, with a target to be net positive for scope 3 by 2030 and high energy ratings across its offices.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net positive carbon across scopes 1, 2 and 3 by 2030, with a science-based 83.6% cut in scope 1 and 2 emissions by FY2030 from FY2019",
+      "s": [
+        1,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached net positive scope 1 and 2 emissions in FY2022.",
+        "s": [
+          4,
+          6
+        ]
+      },
+      {
+        "t": "Has a target to be net positive in scope 3 emissions by 2030.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Delivered its first carbon-neutral warehouse at Aspect Industrial Estate in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Cut its carbon footprint 60% by 2020 through renewable energy agreements.",
+        "s": [
+          7
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Achieved a 5.3 star average NABERS energy rating across its office portfolio.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Directed $15.3 million of spending to social enterprises in FY2025.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "'Net positive' claims can rely partly on offsets and renewable energy purchases rather than only on cutting emissions.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Mirvac Group 2025 integrated report",
+      "url": "https://www.sustainabilityreports.com/mirvac-group/2025/annual-report-1"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Mirvac Group 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/mirvac-group/2025/annual-report"
+    },
+    {
+      "author": "Mirvac",
+      "year": "2022, November 22",
+      "title": "Mirvac sets its sights on net positive scope 3 emissions target",
+      "url": "https://corp-auth.mirvac.com/about/news-and-media/mirvac-sets-its-sights-on-net-positive-scope-3-emissions-target-and-stronger-social-impact"
+    },
+    {
+      "author": "Financial Reports",
+      "year": "2025",
+      "title": "Mirvac Group annual report 2025",
+      "url": "https://financialreports.eu/filings/mirvac-group/annual-report/2025/37912411/"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "Mirvac",
+      "url": "https://ditchcarbon.com/organizations/mirvac"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2023",
+      "title": "Mirvac Group 2023 sustainability report",
+      "url": "https://www.sustainabilityreports.com/mirvac-group/2023/sustainability-report"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2020",
+      "title": "Mirvac Group 2020 sustainability report",
+      "url": "https://www.sustainabilityreports.com/mirvac-group/2020/sustainability-report"
+    }
+  ]
+}

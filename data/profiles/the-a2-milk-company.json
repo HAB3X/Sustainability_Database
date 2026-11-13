@@ -1,0 +1,124 @@
+{
+  "slug": "the-a2-milk-company",
+  "headquarters": "Auckland, NZ",
+  "founded": "2000",
+  "employees": "",
+  "website": "https://thea2milkcompany.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Sells milk and infant formula made from cows that produce only the A2 protein, mainly in China, Australia and the US. Almost all its emissions come from dairy farms in its supply chain, mostly methane from cows.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Markets a2 Milk branded fresh milk and a2 Platinum infant formula, sourcing milk from farms in Australia and New Zealand and manufacturing through partners and its own Mataura Valley Milk plant.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has scope 1, 2 and 3 targets, but its supply chain target is per litre of milk, and dairy methane is hard to cut.",
+      "s": [
+        1,
+        2
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2030, a 30% cut in scope 3 emissions intensity per kg of milk by 2030 (from FY2021), and net zero scope 3 by 2040",
+      "s": [
+        1,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Its scope 1 emissions were 10,512 tonnes in FY2026, only 3.7% lower than in FY2021.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Says scope 2 emissions may rise in the short term as it electrifies its operations.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Funds on-farm emissions projects through its a2 Farm Sustainability Fund.",
+        "s": [
+          1
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "p",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Focuses on real emissions cuts in its value chain rather than offsets.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its scope 3 target is an intensity target, so total emissions can rise if it sells more milk.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Has not set targets through the Science Based Targets initiative.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    2,
+    3,
+    13
+  ],
+  "references": [
+    {
+      "author": "The a2 Milk Company",
+      "year": "n.d.",
+      "title": "Climate impact",
+      "url": "https://thea2milkcompany.com/climate-impact"
+    },
+    {
+      "author": "The a2 Milk Company",
+      "year": "2025",
+      "title": "Climate statement 2025",
+      "url": "https://media.businessdesk.co.nz/file/mAv74fS1.pdf"
+    },
+    {
+      "author": "The a2 Milk Company",
+      "year": "2026",
+      "title": "Climate statement 2026 [NZX announcement]",
+      "url": "https://announcements.nzx.com/attachment/474590.pdf"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "a2 Milk sustainability report highlights",
+      "url": "https://ditchcarbon.com/r/a2-milk-sustainability-report-highlights"
+    }
+  ]
+}

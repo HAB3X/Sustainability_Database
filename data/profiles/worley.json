@@ -1,0 +1,147 @@
+{
+  "slug": "worley",
+  "headquarters": "Sydney, NSW",
+  "founded": "1971",
+  "employees": "",
+  "website": "https://www.worley.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global engineering and project delivery company serving energy, chemicals and resources customers. Most of its revenue now comes from sustainability-related work, but it still designs and builds oil and gas and LNG facilities.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Provides engineering, procurement, construction management and maintenance services for energy, chemicals, mining and infrastructure projects worldwide, including renewables, hydrogen, carbon capture and LNG.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "medium",
+      "note": "Still earns a large share of revenue from oil, gas and LNG projects",
+      "s": [
+        1,
+        4
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Has cut its own emissions sharply and shifted its revenue towards sustainability-related work, but continues to help build new LNG and fossil fuel facilities.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by FY2030 (using carbon credits for residuals) and an aspiration for net zero scope 3 by FY2050",
+      "s": [
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 73% from its FY2020 baseline and used 81% renewable electricity in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Plans to use carbon credits for remaining scope 1 and 2 emissions as it nears FY2030.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "60% of its revenue came from sustainability-related work in FY2025, up from 52% a year earlier.",
+        "s": [
+          1
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "p",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Has been included in the Dow Jones Sustainability Index for Australia since 2023 and holds an EcoVadis Silver rating.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Works on new LNG facilities such as Venture Global's CP2 LNG project.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Its goal of 75% sustainability-related revenue by FY2026 depends on market conditions.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Worley",
+      "year": "2025, August 27",
+      "title": "Full year 2025 results conference call",
+      "url": "https://www.roic.ai/quote/WYGPY/transcripts/2025-year/4-quarter"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Worley Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/worley/2025/annual-report"
+    },
+    {
+      "author": "Worley",
+      "year": "n.d.",
+      "title": "Environment",
+      "url": "https://www.worley.com/sustainability/environment"
+    },
+    {
+      "author": "TipRanks",
+      "year": "2025",
+      "title": "Worley Limited's earnings call highlights growth amid challenges",
+      "url": "https://www.tipranks.com/news/company-announcements/worley-limiteds-earnings-call-highlights-growth-amid-challenges"
+    },
+    {
+      "author": "Worley",
+      "year": "2025, February 26",
+      "title": "Half year results 2025",
+      "url": "https://prod-cm.worley.com/-/media/files/worley/investors/results-and-presentations/2025/wor-presentation-half-year-results-fy25.pdf"
+    },
+    {
+      "author": "Zawya",
+      "year": "2024",
+      "title": "Worley projects moderate FY2025 growth amid geopolitical shifts",
+      "url": "https://zawya.com/en/projects/construction/worley-projects-moderate-fy2025-growth-amid-geopolitical-shifts-wnmphonw"
+    }
+  ]
+}
