@@ -1,0 +1,131 @@
+{
+  "slug": "spark-new-zealand",
+  "headquarters": "Auckland, NZ",
+  "founded": "1987",
+  "employees": "",
+  "website": "https://www.spark.co.nz",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major New Zealand telecommunications company providing mobile, broadband, cloud and IT services. It has a science-based target for its own emissions, though a one-off refrigerant leak pushed it off track in FY2024.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Provides mobile, broadband and landline services under Spark and Skinny, and cloud, data centre and IT services to businesses and government.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A verified science-based target and a long record of emissions reporting, with operational emissions now well below 2020 levels.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut absolute scope 1 and 2 emissions 56% by 2030 from 2020, verified by the SBTi in 2021",
+      "s": [
+        2,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Received SBTi verification of its emissions target in August 2021.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions rose 26.7% in FY2024 after a one-off fugitive emissions event, putting it 18.6% above its target pathway.",
+        "s": [
+          2,
+          5
+        ]
+      },
+      {
+        "t": "By 2025 it had achieved more than half of its planned operational reduction.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "u",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Commissioned research showing digital technology could support annual emissions cuts of 7.2 million tonnes in New Zealand by 2030.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its target covers only scope 1 and 2 emissions.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Spark New Zealand",
+      "year": "2025",
+      "title": "FY25 climate-related disclosures report",
+      "url": "https://bulletin.webull.com/qbd/announcement/20260205/499502776/f028dafbe5e84066582216c98ad6fc08.pdf"
+    },
+    {
+      "author": "Spark New Zealand",
+      "year": "2024",
+      "title": "Greenhouse gas inventory report FY24",
+      "url": "https://media.businessdesk.co.nz/file/Mm0Xm6lA.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Spark New Zealand climate targets",
+      "url": "https://tracenable.com/company/spark-new-zealand-ltd/climate-targets"
+    },
+    {
+      "author": "InvestSMART",
+      "year": "2025",
+      "title": "Spark FY30 strategy announcement",
+      "url": "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-spk/2418919"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Spark New Zealand 2024 annual report",
+      "url": "https://www.sustainabilityreports.com/spark-new-zealand/2024/annual-report"
+    },
+    {
+      "author": "Spark Business Group",
+      "year": "n.d.",
+      "title": "Sustainability report",
+      "url": "https://businessgroup.spark.co.nz/media-centre/sustainability-report"
+    }
+  ]
+}

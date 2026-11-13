@@ -1,0 +1,133 @@
+{
+  "slug": "infratil",
+  "headquarters": "Wellington, NZ",
+  "founded": "1994",
+  "employees": "",
+  "website": "https://infratil.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "An infrastructure investment company that owns stakes in data centres (CDC and Kao Data), One NZ, Wellington Airport, renewable energy developers and healthcare businesses. Its growth is now driven by data centres, which use large amounts of electricity.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Invests in and manages infrastructure businesses, including CDC Data Centres, One NZ, Wellington Airport, Longroad Energy, Gurin Energy, RetireAustralia and RHCNZ Medical Imaging.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Owns renewable energy developers and has science-based targets, but its data centre businesses are growing fast and need large amounts of power.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Science-based emissions targets, recognised by ESG rating agencies",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Sold its majority stake in renewable generator Manawa Energy to Contact Energy in 2025.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Its US renewable developer Longroad Energy is building its largest solar farm to supply Meta's data centres.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "CDC signed more than 230 MW of new data centre contracts in FY2025.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "CDC uses closed-loop cooling to save water across its data centres.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "One NZ won Medium Company of the Year at the Global Sustainability Awards in 2025.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Fast growth in data centres will raise electricity demand and emissions unless it is matched by new renewable supply.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    11
+  ],
+  "references": [
+    {
+      "author": "Quartr",
+      "year": "2025",
+      "title": "Infratil H2 2025 earnings summary",
+      "url": "https://quartr.com/events/infratil-limited-ift-h2-2025_FL61AjCY"
+    },
+    {
+      "author": "NZ Herald",
+      "year": "2025",
+      "title": "Infratil prioritises sustainability in investments",
+      "url": "https://www.nzherald.co.nz/business/infratil-prioritises-sustainability-in-investments-boosting-esg-goals/KMB2MEASA5DK3AVJBM5GM54DVQ"
+    },
+    {
+      "author": "Infratil",
+      "year": "2025, May 28",
+      "title": "Full year results for the year ended 31 March 2025",
+      "url": "https://www.nzx.com/announcements/452356"
+    },
+    {
+      "author": "Infratil",
+      "year": "2025",
+      "title": "Basis of preparation 2025",
+      "url": "https://infratil.com/for-investors/sustainability-reporting/basis-of-preparation-2025/"
+    },
+    {
+      "author": "Infratil",
+      "year": "2025",
+      "title": "Interim results for the period ended 30 September 2025",
+      "url": "https://infratil.com/news/interim-results-for-the-period-ended-30-september-2025/"
+    },
+    {
+      "author": "Infratil",
+      "year": "2025, March 14",
+      "title": "Infratil newsletter: March 2025",
+      "url": "https://media.businessdesk.co.nz/file/jo9ba0X2.pdf"
+    },
+    {
+      "author": "Infratil",
+      "year": "2025, October 7",
+      "title": "Infratil newsletter: September 2025",
+      "url": "https://www.nzx.com/announcements/460254"
+    }
+  ]
+}

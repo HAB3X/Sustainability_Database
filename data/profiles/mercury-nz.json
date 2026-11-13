@@ -1,0 +1,133 @@
+{
+  "slug": "mercury-nz",
+  "headquarters": "Auckland, NZ",
+  "founded": "1999",
+  "employees": "",
+  "website": "https://www.mercury.co.nz",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A New Zealand electricity generator and retailer that produces power only from hydro, geothermal and wind. Its main remaining emissions come from geothermal gases, which it is trialling reinjecting underground.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Generates electricity from nine hydro stations on the Waikato River, geothermal stations around Taupō and Rotorua, and wind farms such as Turitea and Kaiwera Downs, and sells electricity, gas, broadband and mobile services.",
+  "flags": [],
+  "rating": {
+    "climate": "A",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Fully renewable generation, science-based targets and a working trial to cut geothermal emissions, with value chain emissions falling more slowly.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Near-term (2030) and long-term emissions targets set using SBTi tools, updated in FY2026",
+      "s": [
+        3,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Generates electricity from renewable hydro, geothermal and wind.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Reinjected 41% of carbon emissions at its Ngā Tamariki geothermal station in FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Completed Stage 1 of the Kaiwera Downs wind farm and commissioned all 60 Turitea turbines.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "u",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Reports its emissions under New Zealand's Climate Standards, with geothermal emission factors audited by Deloitte.",
+      "s": [
+        4,
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its supply chain emissions were only about 10% below its 2022 baseline in 2025.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Mercury NZ 2025 integrated report",
+      "url": "https://www.sustainabilityreports.com/mercury-nz/2025/integrated-report"
+    },
+    {
+      "author": "Mercury NZ",
+      "year": "2025",
+      "title": "2025 integrated report [NZX announcement]",
+      "url": "https://api.nzx.com/public/announcement/456988/attachment/449804/456988-449804.pdf"
+    },
+    {
+      "author": "Mercury NZ",
+      "year": "2026, August 18",
+      "title": "Climate action plan 2026 to 2030",
+      "url": "https://www.mercury.co.nz/media/Climate%20Action%20Plan%202026%20-%20Mercury.pdf"
+    },
+    {
+      "author": "Mercury NZ",
+      "year": "2025",
+      "title": "Greenhouse gas emissions inventory report 2025",
+      "url": "https://www.mercury.co.nz/media/Mercury%20Greenhouse%20Gas%20Emissions%20Inventory%20Report%202025.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2026",
+      "title": "Mercury NZ climate targets",
+      "url": "https://tracenable.com/company/mercury-nz/climate-targets"
+    },
+    {
+      "author": "Manuals Plus",
+      "year": "2025",
+      "title": "Mercury greenhouse gas emissions inventory report",
+      "url": "https://manuals.plus/m/64eb60b1553644fa33d9a3adf8f8cd3f221809f041a9702a3a429c3388083506"
+    }
+  ]
+}

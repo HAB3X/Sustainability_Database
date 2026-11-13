@@ -1,0 +1,148 @@
+{
+  "slug": "contact-energy",
+  "headquarters": "Wellington, NZ",
+  "founded": "1995",
+  "employees": "",
+  "website": "https://contact.co.nz",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major New Zealand electricity and gas retailer and generator, with geothermal, hydro and some gas-fired power stations. It has replaced several gas plants with geothermal and aims for net zero generation emissions by 2035.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Generates electricity from geothermal stations near Taupō, hydro schemes on the Clutha River and, since buying Manawa Energy, more hydro across the North and South Islands, plus gas-fired peaking plants. It sells electricity, gas and broadband.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "medium",
+      "note": "Runs gas-fired power stations, though it is closing or shrinking its gas generation",
+      "s": [
+        1,
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Has cut generation emissions by half in 10 years by replacing gas plants with geothermal and has science-based targets, though it still runs some gas generation.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero generation emissions by 2035, and science-based targets to cut generation emissions intensity 50% and scope 3 emissions 34% by 2026",
+      "s": [
+        1,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Its generation emissions have fallen 50% in 10 years and will reach 75% lower after the planned closure of the Taranaki Combined Cycle gas plant.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Closed the New Plymouth, Ōtāhuhu and Te Rapa gas-fired power stations and replaced them with mostly geothermal generation.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Completed $1.2 billion of new geothermal stations at Tauhara and Te Huka 3 in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Reinjects geothermal gases back into the reservoir to cut emissions.",
+        "s": [
+          5
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "p",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Is building the Kōwhai Park solar farm with Lightsource bp and a battery at Glenbrook.",
+      "s": [
+        2,
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Still relies on gas-fired plants to back up the electricity system in dry years.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Contact Energy",
+      "year": "2025",
+      "title": "Integrated report 2025",
+      "url": "https://media.businessdesk.co.nz/file/GW9GXNSL.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Contact Energy 2025 integrated report",
+      "url": "https://www.sustainabilityreports.com/contact-energy/2025/integrated-report"
+    },
+    {
+      "author": "Contact Energy",
+      "year": "2025, February 3",
+      "title": "Delivering a clean, secure energy system requires urgency and ambition",
+      "url": "https://contact.co.nz/investor-centre/news/2025/delivering-a-clean-secure-energy-system-requires-urgency-and-ambition"
+    },
+    {
+      "author": "FilingReader",
+      "year": "2025, September 15",
+      "title": "Contact Energy accelerates renewable investment, targeting net zero by 2035",
+      "url": "https://filingreader.com/news-wire/newzealand/2025-09-15/contact-energy-accelerates-renewable-investment-targeting-net-zero-by-2035"
+    },
+    {
+      "author": "NZ Geothermal Association",
+      "year": "n.d.",
+      "title": "Contact Energy: emission reduction opportunities",
+      "url": "https://www.nzgeothermal.org.nz/downloads/Contact-Energy--Emission-Reduction-Opportunities.pdf"
+    },
+    {
+      "author": "Contact Energy",
+      "year": "2026",
+      "title": "Climate statement 2026",
+      "url": "https://announcements.nzx.com/attachment/474120.pdf"
+    }
+  ]
+}

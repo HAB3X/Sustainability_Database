@@ -232,7 +232,7 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/atomos.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/atturra.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/aub-group.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/auckland-international-airport.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/auckland-international-airport.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/aucyber.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/audalia-resources.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/audeara.html</loc><priority>0.4</priority></url>
@@ -532,7 +532,7 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/conrad-asia-energy.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/constellation-resources.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/constellation-technologies.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/contact-energy.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/contact-energy.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/control-bionics.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/cooks-coffee-company.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/cooper-metals.html</loc><priority>0.4</priority></url>
@@ -757,13 +757,13 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/first-graphene.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/first-lithium.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/firstwave-cloud-technology.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/fisher-and-paykel-healthcare.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/fisher-and-paykel-healthcare.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/fitzroy-river.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/flagship-investments.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/flagship-minerals.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/fleetpartners-group.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/fleetwood.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/fletcher-building.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/fletcher-building.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/flexiroam.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/flight-centre-travel-group.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/fluence.html</loc><priority>0.4</priority></url>
@@ -960,7 +960,7 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/infocus-group-holdings.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/infotrust.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/infragreen-group.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/infratil.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/infratil.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/ingenia-communities-group.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/inghams-group.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/inner-east-community-finance.html</loc><priority>0.4</priority></url>
@@ -1190,8 +1190,8 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/megaport.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/melbana-energy.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/memphasys.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/mercury-nz.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/meridian-energy.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/mercury-nz.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/meridian-energy.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/merino-and-co.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/mesoblast.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/metal-bank.html</loc><priority>0.4</priority></url>
@@ -1726,7 +1726,7 @@
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/sovereign-metals.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/spacetalk.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/sparc-technologies.html</loc><priority>0.4</priority></url>
-<url><loc>https://hab3x.github.io/Sustainability_Database/companies/spark-new-zealand.html</loc><priority>0.4</priority></url>
+<url><loc>https://hab3x.github.io/Sustainability_Database/companies/spark-new-zealand.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/spc-global-holdings.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/spectur.html</loc><priority>0.4</priority></url>
 <url><loc>https://hab3x.github.io/Sustainability_Database/companies/spenda.html</loc><priority>0.4</priority></url>

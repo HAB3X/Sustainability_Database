@@ -1,0 +1,145 @@
+{
+  "slug": "auckland-international-airport",
+  "headquarters": "Auckland, NZ",
+  "founded": "1988",
+  "employees": "",
+  "website": "https://corporate.aucklandairport.co.nz",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Owns and runs Auckland Airport, New Zealand's main international gateway, along with property around it. It has cut its own emissions sharply, but nearly all emissions linked to the airport come from aircraft it does not control.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs Auckland Airport's runways, terminals and aeronautical services, and owns and develops commercial property, retail and hotels on the airport land.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Strong progress on its own emissions with a 1.5°C-aligned operational target, but flights make up the vast majority of its footprint and are not covered by a reduction target.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 by 2030, cutting actual emissions 90% from 2019, aligned with a 1.5°C pathway",
+      "s": [
+        4,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 66% from its 2019 baseline in FY2025, using a market-based method.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Buys certified renewable electricity, so reports its scope 2 emissions as zero under the market-based method.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Aircraft flights make up about 96% of its reported scope 3 emissions, which were about 3.6 million tonnes in FY2024.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Holds Level 4 'Transformation' Airport Carbon Accreditation.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Was the first company in Oceania to use a science-based target, in 2018.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Has no target to reduce scope 3 emissions from flights, which it says are outside its control.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Auckland Airport",
+      "year": "n.d.",
+      "title": "Climate action",
+      "url": "https://corporate.aucklandairport.co.nz/sustainability/climate-action"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Auckland International Airport 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/auckland-international-airport/2025/annual-report"
+    },
+    {
+      "author": "Auckland Airport",
+      "year": "2024",
+      "title": "Greenhouse gas emissions inventory report 2024",
+      "url": "https://media.businessdesk.co.nz/file/99GvG76m.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Auckland International Airport climate targets",
+      "url": "https://tracenable.com/company/auckland-international-airport/climate-targets"
+    },
+    {
+      "author": "Climate Leaders Coalition",
+      "year": "2024, February 19",
+      "title": "Auckland Airport achieves Level 4 accreditation",
+      "url": "https://climateleaderscoalition.org.nz/au"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Auckland International Airport 2024 annual report",
+      "url": "https://www.sustainabilityreports.com/auckland-international-airport/2024/annual-report"
+    },
+    {
+      "author": "Sunday Star Times",
+      "year": "2018, February 4",
+      "title": "Cutting your carbon with science",
+      "url": "https://www.pressreader.com/new-zealand/sunday-star-times/20180204/282406989796477"
+    }
+  ]
+}

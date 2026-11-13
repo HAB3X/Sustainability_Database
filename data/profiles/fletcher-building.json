@@ -1,0 +1,150 @@
+{
+  "slug": "fletcher-building",
+  "headquarters": "Auckland, NZ",
+  "founded": "1909",
+  "employees": "",
+  "website": "https://fletcherbuilding.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major New Zealand building materials and construction group that also has large operations in Australia. Its Golden Bay cement plant, New Zealand's only cement works, is its biggest source of emissions and is replacing coal with waste-derived fuels.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Makes and distributes building products such as cement (Golden Bay), concrete (Firth), plasterboard (Winstone Wallboards), steel, pipes and insulation, runs PlaceMakers and Mico stores, and builds homes and infrastructure.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Steady progress on its science-based operational target and coal substitution at Golden Bay, but no scope 3 target and a cement business that needed government support to stay open.",
+      "s": [
+        1,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 30% by 2030 from 2018 ('30 by 30' science-based target), with Golden Bay targeting coal-free operation from 2030",
+      "s": [
+        4,
+        6
+      ]
+    },
+    "points": [
+      {
+        "t": "Golden Bay reached about 65% coal substitution by the end of FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Scope 1 and 2 emissions in FY2024 were 19% below its FY2018 baseline.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Golden Bay aims to be coal-free from 2030.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Signed a deal with the New Zealand Government, including up to NZ$60 million, to keep making cement at Golden Bay until at least 2040.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "u",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Golden Bay's alternative fuels diverted 46,000 tonnes of waste from landfill in a half-year.",
+      "s": [
+        7
+      ]
+    },
+    {
+      "t": "Golden Bay buys geothermal electricity from Ngāwhā Generation.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "The World Benchmarking Alliance found no evidence it is reducing scope 3 emissions and no scope 3 target.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    12
+  ],
+  "references": [
+    {
+      "author": "Fletcher Building",
+      "year": "2025",
+      "title": "Climate statements 2025",
+      "url": "https://fletcherbuilding.com/assets/1A-sustainability/Documents/Fletcher-Building-Climate-Statements-2025.pdf"
+    },
+    {
+      "author": "Fletcher Building",
+      "year": "2025",
+      "title": "Annual report 2025 [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n1zph900zb7g.pdf"
+    },
+    {
+      "author": "Australian Manufacturing",
+      "year": "2026",
+      "title": "Fletcher Building, government agreement backs NZ cement manufacturing through 2040",
+      "url": "https://www.australianmanufacturing.com.au/fletcher-building-govt-agreement-backs-nz-cement-manufacturing-through-2040/"
+    },
+    {
+      "author": "Fletcher Building",
+      "year": "2024",
+      "title": "Climate statements 2024",
+      "url": "https://media.businessdesk.co.nz/file/tDalaHDB.pdf"
+    },
+    {
+      "author": "World Benchmarking Alliance",
+      "year": "n.d.",
+      "title": "Fletcher Building nature assessment",
+      "url": "https://archive.worldbenchmarkingalliance.org/publication/nature/companies/fletcher-building"
+    },
+    {
+      "author": "Fletcher Building",
+      "year": "2025, June 24",
+      "title": "Investor Day: Golden Bay",
+      "url": "https://announcements.nzx.com/attachment/446116.pdf"
+    },
+    {
+      "author": "BusinessDesk",
+      "year": "2025",
+      "title": "Fletcher Building half-year announcement",
+      "url": "https://businessdesk.co.nz/nzx-announcements/446923"
+    }
+  ]
+}

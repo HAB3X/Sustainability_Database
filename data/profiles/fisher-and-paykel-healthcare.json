@@ -1,0 +1,137 @@
+{
+  "slug": "fisher-and-paykel-healthcare",
+  "headquarters": "Auckland, NZ",
+  "founded": "1934",
+  "employees": "",
+  "website": "https://www.fphcare.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A New Zealand company making breathing and respiratory products used in hospitals and homes worldwide. It set science-based targets early, but its operational emissions have risen as it has grown.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Designs and makes humidifiers, breathing masks and respiratory care products for hospitals and for treating sleep apnoea at home, with factories in New Zealand and Mexico.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Early science-based targets and supplier engagement, but its scope 1 and 2 emissions were above its 2019 baseline in 2025, well off track for its target.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 67% by 2034 from 2019, with a target for most suppliers by spend to set science-based targets",
+      "s": [
+        3,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Set near-term science-based targets in 2019 for scope 1 and 2 emissions and a supplier engagement target, approved by the SBTi.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions in 2025 were about 31% above its 2019 baseline.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Aimed for 87% of suppliers by spend on purchased goods and services to have science-based targets by FY2024.",
+        "s": [
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "u",
+      "scope3": "p",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Diverted 1,694 tonnes of waste from landfill and cut emissions intensity in FY2025.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Runs an ecodesign programme involving more than 100 design engineers.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Has been included in the Dow Jones Sustainability Index and FTSE4Good.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its absolute operational emissions are rising rather than falling.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    9,
+    12
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Fisher & Paykel Healthcare 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/fisher-and-paykel-healthcare-corp/2025/annual-report"
+    },
+    {
+      "author": "Fisher & Paykel Healthcare",
+      "year": "2024",
+      "title": "UK carbon reduction plan 2024",
+      "url": "https://resources.fphcare.com/content/uk-crp-2024-final.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Fisher & Paykel Healthcare climate targets",
+      "url": "https://tracenable.com/company/fisher-and-paykel-healthcare/climate-targets"
+    },
+    {
+      "author": "Fisher & Paykel Healthcare",
+      "year": "2022",
+      "title": "Sustainability at F&P Healthcare [Presentation]",
+      "url": "https://www.auckland.ac.nz/assets/business/about/our-research/research-institutes-and-centres/CSCM/Sustainability%20at%20F&P%20Healthcare.pdf"
+    },
+    {
+      "author": "Product Stewardship Council",
+      "year": "n.d.",
+      "title": "Fisher & Paykel Healthcare",
+      "url": "https://productstewardshipcouncil.net/?p=11807"
+    }
+  ]
+}

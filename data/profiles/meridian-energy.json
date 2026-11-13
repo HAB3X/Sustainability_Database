@@ -1,0 +1,146 @@
+{
+  "slug": "meridian-energy",
+  "headquarters": "Wellington, NZ",
+  "founded": "1999",
+  "employees": "",
+  "website": "https://www.meridianenergy.co.nz",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A major New Zealand electricity generator that produces all its power from hydro and wind. It has science-based targets and is building more renewable generation, though it scaled back its supply chain emissions target in 2025.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Generates electricity from hydro stations on the Waitaki and Manapōuri schemes and from wind farms, sells power to homes and businesses through Meridian and Powershop, and supplies the Tiwai Point aluminium smelter.",
+  "flags": [],
+  "rating": {
+    "climate": "A",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "100% renewable generation and science-based targets covering all scopes, with a net zero goal across its value chain by 2050.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Halve scope 1 and 2 emissions by FY2030 (from FY2021), cut scope 3 emissions 51.6% per MW of installed capacity by 2030, and reach net zero across its value chain by FY2050, verified by the SBTi",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Generates electricity from 100% renewable sources.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Revised its supply chain (scope 3) target in 2025 to an intensity target, while keeping its 50% scope 1 and 2 target.",
+        "s": [
+          2,
+          3
+        ]
+      },
+      {
+        "t": "Plans seven new large-scale renewable developments by 2030 and completed a 100 MW battery at Ruakākā.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its Forever Forests programme is planting native forest to absorb remaining emissions.",
+        "s": [
+          1
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Rated a leader (A+) on biodiversity and circular economy by Forsyth Barr in 2025.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Supports customers in energy hardship and community decarbonisation projects.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Scaled back its supply chain emissions target, which now allows total emissions to grow with its build programme.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Meridian Energy",
+      "year": "2025",
+      "title": "Climate action plan FY25",
+      "url": "https://www.meridianenergy.co.nz/public/Climate-Action-Plan-FY25.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Meridian Energy 2025 integrated report",
+      "url": "https://www.sustainabilityreports.com/meridian-energy/2025/integrated-report"
+    },
+    {
+      "author": "Meridian Energy",
+      "year": "2025",
+      "title": "Annual review [NZX announcement]",
+      "url": "https://api.nzx.com/public/announcement/457548/attachment/450577/457548-450577.pdf"
+    },
+    {
+      "author": "Climate Leaders Coalition",
+      "year": "n.d.",
+      "title": "Reflections from Al Gore's Climate Reality training: Meridian Energy",
+      "url": "https://climateleaderscoalition.org.nz/reflections-from-al-gores-climatereality-training-meridian-energy"
+    },
+    {
+      "author": "Meridian Energy",
+      "year": "2025",
+      "title": "Certified impact report 2025",
+      "url": "https://www.certifiedimpactreport.meridianenergy.co.nz/certified-impact-report-2025.pdf"
+    },
+    {
+      "author": "Forsyth Barr",
+      "year": "2025",
+      "title": "Meridian Energy CESG ratings scorecard 2025",
+      "url": "https://www.forsythbarr.co.nz/assets/Uploads/ESG/CESG-Report-Scorecards-2025/MEL_CESG-ratings-scorecard_2025.pdf"
+    }
+  ]
+}
