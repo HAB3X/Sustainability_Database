@@ -1,0 +1,722 @@
+{
+ "year": "2024–25",
+ "published": "27 February 2026",
+ "page": "https://cer.gov.au/markets/reports-and-data/nger-reporting-data-and-registers/corporate-emissions-and-energy-data-2024-25",
+ "csv": "https://cer.gov.au/document/greenhouse-and-energy-information-registered-corporation-2024-25-0",
+ "reporters": 398,
+ "total_scope1": 294624540,
+ "companies": {
+  "agl-energy": {
+   "name": "AGL ENERGY LIMITED",
+   "abn": "74 115 061 375",
+   "scope1": 30439497,
+   "scope2": 247661,
+   "energy_gj": 233755617,
+   "rank": 1
+  },
+  "origin-energy": {
+   "name": "ORIGIN ENERGY LIMITED",
+   "abn": "30 000 051 696",
+   "scope1": 15797721,
+   "scope2": 2251143,
+   "energy_gj": 139593414,
+   "rank": 2
+  },
+  "rio-tinto": {
+   "name": "RIO TINTO LIMITED",
+   "abn": "96 004 458 404",
+   "scope1": 7413234,
+   "scope2": 6938447,
+   "energy_gj": 145138974,
+   "rank": 5
+  },
+  "alcoa": {
+   "name": "ALCOA AUSTRALIAN HOLDINGS PTY LTD",
+   "abn": "33 096 987 370",
+   "scope1": 5312947,
+   "scope2": 3261567,
+   "energy_gj": 108118414,
+   "rank": 9
+  },
+  "woodside-energy-group": {
+   "name": "WOODSIDE ENERGY GROUP LTD",
+   "abn": "55 004 898 962",
+   "scope1": 8178233,
+   "scope2": 5443,
+   "energy_gj": 128500073,
+   "rank": 10
+  },
+  "bluescope-steel": {
+   "name": "BLUESCOPE STEEL LIMITED",
+   "abn": "16 000 011 058",
+   "scope1": 6223931,
+   "scope2": 786481,
+   "energy_gj": 73728065,
+   "rank": 11
+  },
+  "glencore": {
+   "name": "GLENCORE HOLDINGS PTY LIMITED",
+   "abn": "41 104 160 689",
+   "scope1": 5675503,
+   "scope2": 1295857,
+   "energy_gj": 57997498,
+   "rank": 12
+  },
+  "bhp-group": {
+   "name": "BHP GROUP LIMITED",
+   "abn": "49 004 028 077",
+   "scope1": 3379337,
+   "scope2": 1327099,
+   "energy_gj": 63175736,
+   "rank": 17
+  },
+  "qantas-airways": {
+   "name": "QANTAS AIRWAYS LIMITED",
+   "abn": "16 009 661 901",
+   "scope1": 4622401,
+   "scope2": 57564,
+   "energy_gj": 67860576,
+   "rank": 18
+  },
+  "santos": {
+   "name": "SANTOS LIMITED",
+   "abn": "80 007 550 923",
+   "scope1": 2770980,
+   "scope2": 794219,
+   "energy_gj": 39568768,
+   "rank": 23
+  },
+  "south32": {
+   "name": "SOUTH32 LIMITED",
+   "abn": "84 093 732 597",
+   "scope1": 3476916,
+   "scope2": 28306,
+   "energy_gj": 52156288,
+   "rank": 25
+  },
+  "yancoal-australia": {
+   "name": "YANCOAL AUSTRALIA LTD",
+   "abn": "82 111 859 119",
+   "scope1": 3152769,
+   "scope2": 350244,
+   "energy_gj": 19951791,
+   "rank": 26
+  },
+  "fortescue": {
+   "name": "FORTESCUE LTD",
+   "abn": "57 002 594 872",
+   "scope1": 2255843,
+   "scope2": 806331,
+   "energy_gj": 38361571,
+   "rank": 30
+  },
+  "whitehaven-coal": {
+   "name": "WHITEHAVEN COAL LIMITED",
+   "abn": "68 124 425 396",
+   "scope1": 1957746,
+   "scope2": 271469,
+   "energy_gj": 15521790,
+   "rank": 34
+  },
+  "virgin-australia-holdings": {
+   "name": "VIRGIN AUSTRALIA HOLDINGS LIMITED",
+   "abn": "54 100 686 226",
+   "scope1": 2215462,
+   "scope2": 7423,
+   "energy_gj": 31599452,
+   "rank": 35
+  },
+  "woolworths-group": {
+   "name": "WOOLWORTHS GROUP LIMITED",
+   "abn": "88 000 014 675",
+   "scope1": 359077,
+   "scope2": 1231627,
+   "energy_gj": 8709104,
+   "rank": 44
+  },
+  "sgh": {
+   "name": "SGH LIMITED",
+   "abn": "46 142 003 469",
+   "scope1": 1191558,
+   "scope2": 266310,
+   "energy_gj": 10204233,
+   "rank": 48
+  },
+  "viva-energy-group": {
+   "name": "VIVA ENERGY GROUP LIMITED",
+   "abn": "74 626 661 032",
+   "scope1": 1083013,
+   "scope2": 363730,
+   "energy_gj": 17281731,
+   "rank": 49
+  },
+  "coles-group": {
+   "name": "COLES GROUP LIMITED",
+   "abn": "11 004 089 936",
+   "scope1": 256791,
+   "scope2": 1041747,
+   "energy_gj": 6901598,
+   "rank": 54
+  },
+  "wesfarmers": {
+   "name": "WESFARMERS LIMITED",
+   "abn": "28 008 984 049",
+   "scope1": 786393,
+   "scope2": 468676,
+   "energy_gj": 17504002,
+   "rank": 56
+  },
+  "stanmore-resources": {
+   "name": "STANMORE RESOURCES LIMITED",
+   "abn": "27 131 920 968",
+   "scope1": 1027380,
+   "scope2": 108419,
+   "energy_gj": 8588043,
+   "rank": 58
+  },
+  "cleanaway-waste-management": {
+   "name": "CLEANAWAY WASTE MANAGEMENT LIMITED",
+   "abn": "74 101 155 220",
+   "scope1": 1082265,
+   "scope2": 52035,
+   "energy_gj": 5767408,
+   "rank": 59
+  },
+  "northern-star-resources": {
+   "name": "NORTHERN STAR RESOURCES LTD",
+   "abn": "43 092 832 892",
+   "scope1": 799233,
+   "scope2": 305922,
+   "energy_gj": 15119578,
+   "rank": 60
+  },
+  "aurizon-holdings": {
+   "name": "AURIZON HOLDINGS LIMITED",
+   "abn": "14 146 335 622",
+   "scope1": 703766,
+   "scope2": 270624,
+   "energy_gj": 11395692,
+   "rank": 64
+  },
+  "newmont": {
+   "name": "NEWMONT AUSTRALIA PTY LTD",
+   "abn": "95 099 040 507",
+   "scope1": 425733,
+   "scope2": 479673,
+   "energy_gj": 10365848,
+   "rank": 70
+  },
+  "orica": {
+   "name": "ORICA LIMITED",
+   "abn": "24 004 145 868",
+   "scope1": 744605,
+   "scope2": 144286,
+   "energy_gj": 18709518,
+   "rank": 71
+  },
+  "ampol": {
+   "name": "AMPOL LIMITED",
+   "abn": "40 004 201 307",
+   "scope1": 653888,
+   "scope2": 195858,
+   "energy_gj": 14441313,
+   "rank": 75
+  },
+  "dyno-nobel": {
+   "name": "DYNO NOBEL LIMITED",
+   "abn": "42 004 080 264",
+   "scope1": 796416,
+   "scope2": 48183,
+   "energy_gj": 16424840,
+   "rank": 76
+  },
+  "new-hope": {
+   "name": "NEW HOPE CORPORATION LIMITED",
+   "abn": "38 010 653 844",
+   "scope1": 771327,
+   "scope2": 65918,
+   "energy_gj": 4246374,
+   "rank": 77
+  },
+  "evolution-mining": {
+   "name": "EVOLUTION MINING LIMITED",
+   "abn": "74 084 669 036",
+   "scope1": 202345,
+   "scope2": 616462,
+   "energy_gj": 6784464,
+   "rank": 80
+  },
+  "mineral-resources": {
+   "name": "MINERAL RESOURCES LIMITED",
+   "abn": "33 118 549 910",
+   "scope1": 710265,
+   "scope2": 15946,
+   "energy_gj": 10892896,
+   "rank": 87
+  },
+  "telstra-group": {
+   "name": "TELSTRA GROUP LIMITED",
+   "abn": "56 650 620 303",
+   "scope1": 31422,
+   "scope2": 677664,
+   "energy_gj": 4310554,
+   "rank": 89
+  },
+  "beach-energy": {
+   "name": "BEACH ENERGY LIMITED",
+   "abn": "20 007 617 969",
+   "scope1": 543777,
+   "scope2": 23284,
+   "energy_gj": 6090266,
+   "rank": 98
+  },
+  "iluka-resources": {
+   "name": "ILUKA RESOURCES LIMITED",
+   "abn": "34 008 675 018",
+   "scope1": 421598,
+   "scope2": 69417,
+   "energy_gj": 13054354,
+   "rank": 104
+  },
+  "nextdc": {
+   "name": "NEXTDC LIMITED",
+   "abn": "35 143 582 521",
+   "scope1": 7919,
+   "scope2": 358353,
+   "energy_gj": 1971147,
+   "rank": 116
+  },
+  "endeavour-group": {
+   "name": "ENDEAVOUR GROUP LIMITED",
+   "abn": "77 159 767 843",
+   "scope1": 73548,
+   "scope2": 283010,
+   "energy_gj": 1992023,
+   "rank": 118
+  },
+  "vault-minerals": {
+   "name": "VAULT MINERALS LIMITED",
+   "abn": "73 068 647 610",
+   "scope1": 280892,
+   "scope2": 19832,
+   "energy_gj": 4786047,
+   "rank": 126
+  },
+  "kelsian-group": {
+   "name": "KELSIAN GROUP LIMITED",
+   "abn": "49 109 078 257",
+   "scope1": 258373,
+   "scope2": 11951,
+   "energy_gj": 3818071,
+   "rank": 133
+  },
+  "greatland-resources": {
+   "name": "GREATLAND RESOURCES LIMITED",
+   "abn": "17 668 338 618",
+   "scope1": 263580,
+   "scope2": 13,
+   "energy_gj": 4823415,
+   "rank": 135
+  },
+  "grange-resources": {
+   "name": "GRANGE RESOURCES LIMITED",
+   "abn": "80 009 132 405",
+   "scope1": 215966,
+   "scope2": 36822,
+   "energy_gj": 4452352,
+   "rank": 139
+  },
+  "bega-cheese": {
+   "name": "BEGA CHEESE LIMITED",
+   "abn": "81 008 358 503",
+   "scope1": 86875,
+   "scope2": 153924,
+   "energy_gj": 2656470,
+   "rank": 144
+  },
+  "alliance-aviation-services": {
+   "name": "ALLIANCE AVIATION SERVICES LIMITED",
+   "abn": "96 153 361 525",
+   "scope1": 224401,
+   "scope2": 758,
+   "energy_gj": 3202509,
+   "rank": 148
+  },
+  "tpg-telecom": {
+   "name": "TPG TELECOM LIMITED",
+   "abn": "76 096 304 620",
+   "scope1": 3022,
+   "scope2": 221305,
+   "energy_gj": 1314878,
+   "rank": 149
+  },
+  "fletcher-building": {
+   "name": "FLETCHER BUILDING (AUSTRALIA) PTY LTD",
+   "abn": "11 093 539 452",
+   "scope1": 45568,
+   "scope2": 175737,
+   "energy_gj": 3294808,
+   "rank": 151
+  },
+  "orora": {
+   "name": "ORORA LIMITED",
+   "abn": "55 004 275 165",
+   "scope1": 147960,
+   "scope2": 72187,
+   "energy_gj": 3018718,
+   "rank": 152
+  },
+  "westgold-resources": {
+   "name": "WESTGOLD RESOURCES LIMITED",
+   "abn": "60 009 260 306",
+   "scope1": 183116,
+   "scope2": 20828,
+   "energy_gj": 3254263,
+   "rank": 162
+  },
+  "downer-edi": {
+   "name": "DOWNER EDI LIMITED",
+   "abn": "97 003 872 848",
+   "scope1": 170883,
+   "scope2": 29572,
+   "energy_gj": 2788013,
+   "rank": 164
+  },
+  "regis-resources": {
+   "name": "REGIS RESOURCES LIMITED",
+   "abn": "28 009 174 761",
+   "scope1": 190620,
+   "scope2": 52,
+   "energy_gj": 2817572,
+   "rank": 168
+  },
+  "inghams-group": {
+   "name": "INGHAMS GROUP LIMITED",
+   "abn": "39 162 709 506",
+   "scope1": 63122,
+   "scope2": 125684,
+   "energy_gj": 1734596,
+   "rank": 169
+  },
+  "transurban-group": {
+   "name": "TRANSURBAN HOLDINGS LIMITED",
+   "abn": "86 098 143 429",
+   "scope1": 4245,
+   "scope2": 182151,
+   "energy_gj": 1026557,
+   "rank": 171
+  },
+  "scentre-group": {
+   "name": "SCENTRE GROUP LIMITED",
+   "abn": "66 001 671 496",
+   "scope1": 9433,
+   "scope2": 174600,
+   "energy_gj": 1142199,
+   "rank": 174
+  },
+  "genesis-minerals": {
+   "name": "GENESIS MINERALS LIMITED",
+   "abn": "72 124 772 041",
+   "scope1": 174709,
+   "scope2": 1486,
+   "energy_gj": 3072031,
+   "rank": 182
+  },
+  "pls-group": {
+   "name": "PLS GROUP LIMITED",
+   "abn": "95 112 425 788",
+   "scope1": 167449,
+   "scope2": 114,
+   "energy_gj": 2582504,
+   "rank": 185
+  },
+  "lindsay-australia": {
+   "name": "LINDSAY AUSTRALIA LIMITED",
+   "abn": "81 061 642 733",
+   "scope1": 137912,
+   "scope2": 8870,
+   "energy_gj": 2007424,
+   "rank": 201
+  },
+  "ramsay-health-care": {
+   "name": "RAMSAY HEALTH CARE LIMITED",
+   "abn": "57 001 288 768",
+   "scope1": 16008,
+   "scope2": 127591,
+   "energy_gj": 1012640,
+   "rank": 202
+  },
+  "29metals": {
+   "name": "29METALS LIMITED",
+   "abn": "95 650 096 094",
+   "scope1": 34841,
+   "scope2": 100247,
+   "energy_gj": 1230224,
+   "rank": 209
+  },
+  "aeris-resources": {
+   "name": "AERIS RESOURCES LIMITED",
+   "abn": "30 147 131 977",
+   "scope1": 46358,
+   "scope2": 84582,
+   "energy_gj": 1154321,
+   "rank": 212
+  },
+  "ramelius-resources": {
+   "name": "RAMELIUS RESOURCES LIMITED",
+   "abn": "51 001 717 540",
+   "scope1": 102416,
+   "scope2": 19668,
+   "energy_gj": 1743651,
+   "rank": 222
+  },
+  "terracom": {
+   "name": "TERRACOM LIMITED",
+   "abn": "35 143 533 537",
+   "scope1": 101931,
+   "scope2": 17502,
+   "energy_gj": 669481,
+   "rank": 225
+  },
+  "amplitude-energy": {
+   "name": "AMPLITUDE ENERGY LIMITED",
+   "abn": "93 096 170 295",
+   "scope1": 112315,
+   "scope2": 2990,
+   "energy_gj": 1740797,
+   "rank": 229
+  },
+  "evt": {
+   "name": "EVT LIMITED",
+   "abn": "51 000 005 103",
+   "scope1": 11276,
+   "scope2": 101107,
+   "energy_gj": 769559,
+   "rank": 236
+  },
+  "csl": {
+   "name": "CSL LIMITED",
+   "abn": "99 051 588 348",
+   "scope1": 30726,
+   "scope2": 80987,
+   "energy_gj": 957463,
+   "rank": 238
+  },
+  "graincorp": {
+   "name": "GRAINCORP LIMITED",
+   "abn": "60 057 186 035",
+   "scope1": 49344,
+   "scope2": 62317,
+   "energy_gj": 1180334,
+   "rank": 239
+  },
+  "capricorn-metals": {
+   "name": "CAPRICORN METALS LTD",
+   "abn": "84 121 700 105",
+   "scope1": 109583,
+   "scope2": 13,
+   "energy_gj": 1805868,
+   "rank": 242
+  },
+  "ridley": {
+   "name": "RIDLEY CORPORATION LIMITED",
+   "abn": "33 006 708 765",
+   "scope1": 57661,
+   "scope2": 51666,
+   "energy_gj": 1374354,
+   "rank": 243
+  },
+  "the-star-entertainment-group": {
+   "name": "THE STAR ENTERTAINMENT GROUP LIMITED",
+   "abn": "85 149 629 023",
+   "scope1": 9433,
+   "scope2": 97645,
+   "energy_gj": 686844,
+   "rank": 249
+  },
+  "metcash": {
+   "name": "METCASH LIMITED",
+   "abn": "32 112 073 480",
+   "scope1": 35786,
+   "scope2": 67819,
+   "energy_gj": 748253,
+   "rank": 258
+  },
+  "dexus": {
+   "name": "DEXUS HOLDINGS PTY LIMITED",
+   "abn": "48 110 366 946",
+   "scope1": 7345,
+   "scope2": 91231,
+   "energy_gj": 603634,
+   "rank": 261
+  },
+  "charter-hall-group": {
+   "name": "CHARTER HALL LIMITED",
+   "abn": "57 113 531 150",
+   "scope1": 8587,
+   "scope2": 86482,
+   "energy_gj": 584274,
+   "rank": 266
+  },
+  "mirvac-group": {
+   "name": "MIRVAC LIMITED",
+   "abn": "92 003 280 699",
+   "scope1": 9366,
+   "scope2": 69854,
+   "energy_gj": 539450,
+   "rank": 298
+  },
+  "myer-holdings": {
+   "name": "MYER HOLDINGS LIMITED",
+   "abn": "14 119 085 602",
+   "scope1": 1510,
+   "scope2": 74682,
+   "energy_gj": 436008,
+   "rank": 309
+  },
+  "aurelia-metals": {
+   "name": "AURELIA METALS LIMITED",
+   "abn": "37 108 476 384",
+   "scope1": 18938,
+   "scope2": 56723,
+   "energy_gj": 587186,
+   "rank": 310
+  },
+  "lendlease-group": {
+   "name": "LENDLEASE CORPORATION LIMITED",
+   "abn": "32 000 226 228",
+   "scope1": 13049,
+   "scope2": 62236,
+   "energy_gj": 534099,
+   "rank": 314
+  },
+  "fenix-resources": {
+   "name": "FENIX RESOURCES LTD",
+   "abn": "68 125 323 622",
+   "scope1": 70534,
+   "scope2": 1242,
+   "energy_gj": 1021453,
+   "rank": 322
+  },
+  "igo": {
+   "name": "IGO LIMITED",
+   "abn": "46 092 786 304",
+   "scope1": 65858,
+   "scope2": 3693,
+   "energy_gj": 1070236,
+   "rank": 329
+  },
+  "lynas-rare-earths": {
+   "name": "LYNAS RARE EARTHS LIMITED",
+   "abn": "27 009 066 648",
+   "scope1": 53257,
+   "scope2": 14066,
+   "energy_gj": 903204,
+   "rank": 337
+  },
+  "eagers-automotive": {
+   "name": "EAGERS AUTOMOTIVE LIMITED",
+   "abn": "87 009 680 013",
+   "scope1": 38206,
+   "scope2": 27686,
+   "energy_gj": 855650,
+   "rank": 346
+  },
+  "alkane-resources": {
+   "name": "ALKANE RESOURCES LTD",
+   "abn": "35 000 689 216",
+   "scope1": 11678,
+   "scope2": 52689,
+   "energy_gj": 455383,
+   "rank": 349
+  },
+  "ricegrowers": {
+   "name": "RICEGROWERS LIMITED",
+   "abn": "55 007 481 156",
+   "scope1": 9679,
+   "scope2": 52776,
+   "energy_gj": 455804,
+   "rank": 354
+  },
+  "central-petroleum": {
+   "name": "CENTRAL PETROLEUM LIMITED",
+   "abn": "72 083 254 308",
+   "scope1": 61533,
+   "scope2": 103,
+   "energy_gj": 949160,
+   "rank": 357
+  },
+  "anz-group-holdings": {
+   "name": "ANZ GROUP HOLDINGS LIMITED",
+   "abn": "16 659 510 791",
+   "scope1": 4370,
+   "scope2": 57004,
+   "energy_gj": 338656,
+   "rank": 358
+  },
+  "jb-hi-fi": {
+   "name": "JB HI-FI LIMITED",
+   "abn": "80 093 220 136",
+   "scope1": 742,
+   "scope2": 59072,
+   "energy_gj": 351259,
+   "rank": 365
+  },
+  "commonwealth-bank-of-australia": {
+   "name": "COMMONWEALTH BANK OF AUSTRALIA",
+   "abn": "48 123 123 124",
+   "scope1": 4306,
+   "scope2": 54017,
+   "energy_gj": 360995,
+   "rank": 370
+  },
+  "catalyst-metals": {
+   "name": "CATALYST METALS LIMITED",
+   "abn": "54 118 912 495",
+   "scope1": 55965,
+   "scope2": 8,
+   "energy_gj": 982943,
+   "rank": 378
+  },
+  "super-retail-group": {
+   "name": "SUPER RETAIL GROUP LIMITED",
+   "abn": "81 108 676 204",
+   "scope1": 900,
+   "scope2": 54894,
+   "energy_gj": 317681,
+   "rank": 381
+  },
+  "pantoro-gold": {
+   "name": "PANTORO GOLD LIMITED",
+   "abn": "30 003 207 467",
+   "scope1": 34513,
+   "scope2": 20855,
+   "energy_gj": 639839,
+   "rank": 383
+  },
+  "sonic-healthcare": {
+   "name": "SONIC HEALTHCARE LIMITED",
+   "abn": "24 004 196 909",
+   "scope1": 7094,
+   "scope2": 48090,
+   "energy_gj": 373532,
+   "rank": 384
+  },
+  "aic-mines": {
+   "name": "AIC MINES LIMITED",
+   "abn": "11 060 156 452",
+   "scope1": 53690,
+   "scope2": 18,
+   "energy_gj": 768624,
+   "rank": 387
+  },
+  "sims": {
+   "name": "SIMS LIMITED",
+   "abn": "69 114 838 630",
+   "scope1": 18237,
+   "scope2": 33936,
+   "energy_gj": 467364,
+   "rank": 391
+  }
+ }
+}
