@@ -53,3 +53,7 @@ If a rule is broken, the build stops and lists every problem.
 ## Custom domain
 
 Buy a domain, then set `"custom_domain"` in `data/site.json` (for example `"sustainabilitydatabase.org"`) and rebuild. The build writes the `CNAME` file and uses the new address in links, the sitemap and share previews. Then follow GitHub's guide to point the domain at GitHub Pages.
+
+## Writing more full profiles
+
+`data/profile_queue.csv` lists every company still without a full profile, biggest first (ASX 100, ASX 200, ASX 300, NZX, then the rest; listed investment companies are left out). Work from the top. `tools/profile_helper.py` has the `mk()` function used to write a profile in the house format; every claim needs a numbered source or must be marked as our assessment, and `python3 build.py` will refuse to build if one is missing. Remove a company from the queue once its profile is in.

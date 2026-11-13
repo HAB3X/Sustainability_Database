@@ -1,0 +1,153 @@
+{
+  "slug": "ansell",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1893",
+  "employees": "",
+  "website": "https://www.ansell.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global maker of protective gloves and clothing, selling about 10 billion gloves a year from factories mainly in Asia. It has an SBTi-validated net zero target for its whole value chain by 2045 and reports in detail on labour rights in its supply chain.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Makes medical, industrial and single-use gloves, protective clothing and life sciences products under brands such as HyFlex, TouchNTuff, Gammex and KleenGuard, with factories in Malaysia, Sri Lanka, Thailand, Vietnam, China, India, Portugal and Brazil.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A science-validated net zero target covering all scopes and big cuts in operational emissions, though glove manufacturing in Asia carries real labour rights risks.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero across the value chain by FY2045, validated by the SBTi, with 90% of suppliers by spend to set science-based targets",
+      "s": [
+        3,
+        4,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 90% compared with FY2024, and had its scope 3 target validated by the SBTi in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Cut emissions intensity 11% while production rose 34%.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Its net zero target across its value chain by FY2045 is validated by the SBTi.",
+        "s": [
+          3
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Publishes a detailed labour rights report covering modern slavery risks and remediation across its operations and supply chain.",
+      "s": [
+        2,
+        7
+      ]
+    },
+    {
+      "t": "Its manufacturing sites in Thailand, Malaysia, Sri Lanka and Portugal hold ISO 50001 energy management certification.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Labour rights risks are high in glove manufacturing, and it also sources some finished gloves from third parties.",
+      "s": [
+        1,
+        7
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Ansell",
+      "year": "2025",
+      "title": "Annual report 2025",
+      "url": "https://investor.ansell.com/FormBuilder/_Resource/_module/WEtAsUy_jk6Kmk_vOw9f5g/docs/results/Ansell_FYAE_2025.pdf"
+    },
+    {
+      "author": "Ansell",
+      "year": "n.d.",
+      "title": "Social sustainability",
+      "url": "https://ansell.com/gb/en/sustainability/social"
+    },
+    {
+      "author": "Ansell",
+      "year": "n.d.",
+      "title": "Sustainability",
+      "url": "https://www.ansell.com/sustainability"
+    },
+    {
+      "author": "Ansell",
+      "year": "2025, October 29",
+      "title": "Chair's address to the 2025 AGM [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20251029/pdf/06r625qqy3m1lq.pdf"
+    },
+    {
+      "author": "Ansell",
+      "year": "2025, August",
+      "title": "Ansell commits to net-zero emissions by FY2045",
+      "url": "https://www.ansell.com/au/en/press-releases/ansell-commits-to-net-zero-emissions-by-fy2045"
+    },
+    {
+      "author": "Ansell",
+      "year": "2025",
+      "title": "Ansell's 2025 sustainability report now available",
+      "url": "https://www.ansell.com/cn/en/blogs/ansell-2025-sustainability-report"
+    },
+    {
+      "author": "Ansell",
+      "year": "2025",
+      "title": "Labour rights report (and modern slavery statement) 2025",
+      "url": "https://modernslaveryregister.gov.au/statements/VhOCIgThCsB1Ulc/pdf"
+    },
+    {
+      "author": "Fisher Scientific",
+      "year": "2025",
+      "title": "Ansell sustainability highlights",
+      "url": "https://www.fishersci.es/content/dam/fssite/eu/brands/a/ansell/25800_storefront_update_sustainability_tab/25800_Ansell_Sustainability_Highlights.pdf"
+    }
+  ]
+}

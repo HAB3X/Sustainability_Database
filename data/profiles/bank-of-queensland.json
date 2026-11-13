@@ -1,0 +1,126 @@
+{
+  "slug": "bank-of-queensland",
+  "headquarters": "Brisbane, QLD",
+  "founded": "1874",
+  "employees": "",
+  "website": "https://www.boq.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A mid-sized bank operating under BOQ, ME Bank and Virgin Money, focused on home loans and specialist business lending. It does not directly fund fossil fuel mining projects, but it has not yet set targets for its financed emissions.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Provides home loans, deposits and business banking through BOQ, ME Bank, Virgin Money Australia, BOQ Specialist and BOQ Finance.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "C",
+    "why": {
+      "t": "Little exposure to fossil fuels and carbon neutral operations, but it has only recently started measuring its financed emissions and has no targets for them yet.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Carbon neutral operations, 100% renewable electricity (achieved), and plans to publish financed emissions targets",
+      "s": [
+        1,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Sources the equivalent of 100% of its electricity from renewable sources and holds Climate Active carbon neutral certification.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Says it intends to publish a financed emissions baseline and targets as part of mandatory climate reporting.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Does not directly fund fossil fuel mining projects and has no exposure to fossil fuel power generation.",
+        "s": [
+          2
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "p",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Became a signatory to the UN Principles for Responsible Banking in FY2025.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Introduced an Ecological Care and Sustainability Lending Policy for industries with environmental and animal welfare risks.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Has not yet set targets for the emissions from its lending, which make up most of its climate impact.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    10,
+    13
+  ],
+  "references": [
+    {
+      "author": "Climate Active",
+      "year": "2025",
+      "title": "Bank of Queensland FY2024 public disclosure statement",
+      "url": "https://www.climateactive.org.au/sites/default/files/2025-10/BOQ%20FY2024%20Public%20Disclosure%20Statement%20%28v9%29%20-%20Organisation_Signed.pdf"
+    },
+    {
+      "author": "Bank of Queensland",
+      "year": "n.d.",
+      "title": "Approach to sustainable lending",
+      "url": "https://boq.com.au/Shareholder-centre/sustainability/approach-to-sustainable-lending"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Bank of Queensland 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/bank-of-queensland/2025/annual-report"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Bank of Queensland 2024 annual report",
+      "url": "https://www.sustainabilityreports.com/bank-of-queensland/2024/annual-report"
+    }
+  ]
+}

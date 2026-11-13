@@ -1,0 +1,144 @@
+{
+  "slug": "amp",
+  "headquarters": "Sydney, NSW",
+  "founded": "1849",
+  "employees": "",
+  "website": "https://www.amp.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A wealth management, superannuation and banking group that runs the North investment platform, AMP Super and AMP Bank. Its own footprint is small, but the emissions linked to the investments it manages and the mortgages it funds are far larger.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Provides superannuation and retirement products, the North investment platform, financial advice and AMP Bank home loans and deposits in Australia, plus KiwiSaver and investments in New Zealand.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "C",
+    "why": {
+      "t": "Has been carbon neutral for its operations for over a decade and reports financed emissions for its mortgages, but discloses only part of the emissions from the investments it manages.",
+      "s": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Carbon neutral operations (scope 1, 2 and upstream scope 3) using offsets, and a net zero target for AMP funds",
+      "s": [
+        4,
+        6
+      ]
+    },
+    "points": [
+      {
+        "t": "Maintained carbon neutrality for its operations for the 12th year and cut scope 1 and 2 emissions 32% in 2024.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Offsets its operational scope 1, 2 and upstream scope 3 emissions.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Reports financed emissions for AMP Bank's home loans using the PCAF method.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its board has approved a net zero target for AMP funds.",
+        "s": [
+          6
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "p",
+      "interim": "n",
+      "absolute": "p",
+      "offsets": "y"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Offers more than 70 funds on its platform with an ESG screen or a sustainability objective.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Has a 40:40:20 gender diversity target across the organisation.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its board has not linked any executive pay to climate-related risks and opportunities for its New Zealand funds.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    10,
+    13
+  ],
+  "references": [
+    {
+      "author": "AMP",
+      "year": "2026, February 12",
+      "title": "2025 AMP Bank attributable financed emissions",
+      "url": "https://www.amp.com.au/content/dam/amp-2024/documents/corporate/corporate-sustainability/2025%20AMP%20Bank%20attributable%20financed%20emissions%20-%20Final.pdf"
+    },
+    {
+      "author": "AMP",
+      "year": "2026",
+      "title": "2025 greenhouse gas reporting criteria",
+      "url": "https://www.amp.com.au/content/dam/corporate/shareholdercentre/files/reports/2026/2025%20Greenhouse%20Gas%20Reporting%20Criteria.pdf"
+    },
+    {
+      "author": "AMP",
+      "year": "2026, February 12",
+      "title": "Annual report 2025 [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20260212/pdf/06w71npm2xt8rl.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "AMP Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/amp-ltd/2024/sustainability-report"
+    },
+    {
+      "author": "AMP",
+      "year": "2026",
+      "title": "2025 SDG and material issue alignment",
+      "url": "https://www.amp.com.au/content/dam/amp-2024/documents/corporate/corporate-sustainability/2025%20SDG%20and%20Material%20issue%20alignment%20-%20Final%20V2.pdf"
+    },
+    {
+      "author": "AMP Wealth Management New Zealand",
+      "year": "2025",
+      "title": "Climate statement for the year ended 31 March 2025",
+      "url": "https://www.amp.co.nz/content/dam/ampnz/documents/generic/climate-statements/AMP-PRP-Climate-Statement_31-03-2025.pdf"
+    }
+  ]
+}

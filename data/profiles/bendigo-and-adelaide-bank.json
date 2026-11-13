@@ -1,0 +1,157 @@
+{
+  "slug": "bendigo-and-adelaide-bank",
+  "headquarters": "Bendigo, VIC",
+  "founded": "1858",
+  "employees": "",
+  "website": "https://www.bendigoadelaide.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A regional bank known for its Community Bank model, where local communities own branches and share in their profits. It excludes direct lending to fossil fuels and native forest logging, and has cut its own emissions by over 90%.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Provides home loans, deposits and business and agribusiness banking through Bendigo Bank, Community Bank branches, Rural Bank and the digital bank Up.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "One of the strongest fossil fuel exclusion policies among Australian banks and large cuts in operational emissions, with a new Paris-aligned approach for its lending.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut absolute emissions 50% by 2030 and 95% by 2040, supporting net zero by 2050 with aligned interim targets",
+      "s": [
+        4,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Excludes direct lending to coal, coal seam gas, crude oil, natural gas and native forest logging.",
+        "s": [
+          1,
+          6
+        ]
+      },
+      {
+        "t": "Cut scope 1 and 2 emissions 92.9% from its baseline (market-based) in FY2025.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Developed BEN 1.5°C, a Paris-aligned climate approach, in 2025.",
+        "s": [
+          7
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "p",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
+  "strengths": [
+    {
+      "t": "Achieved Gold Tier status on the Australian Workplace Equality Index.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Its Community Bank model shares profits with local communities.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Still provides some equipment finance, such as for customers' backup diesel generators.",
+      "s": [
+        9
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    10,
+    13
+  ],
+  "references": [
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2025",
+      "title": "Climate-related disclosure 2025",
+      "url": "https://www.bendigoadelaide.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate-disclosure-2025.pdf"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2025",
+      "title": "2025 sustainability report",
+      "url": "https://www.bendigoadelaide.com.au/investor-centre/reports/2025-sustainability-report/"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "Bendigo Bank sustainability report overview",
+      "url": "https://ditchcarbon.com/r/bendigo-bank-sustainability-report-overview"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2023",
+      "title": "Climate and nature action plan 2024 to 2026",
+      "url": "https://bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate--nature-action-plan-2023.pdf"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "n.d.",
+      "title": "Climate change policy statement",
+      "url": "https://bendigoadelaide.com.au/esg/environment/climate-change-policy-statement"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2024",
+      "title": "2024 climate disclosure",
+      "url": "https://bendigoadelaide.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/sustainability-reports/climate-disclosure-2024.pdf"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2025",
+      "title": "Climate-related disclosure 2025 [ASX release]",
+      "url": "https://bulletin.webull.com/qbd/announcement/20260804/499507272/267686960a9e8ea5aff2060eb553a24a.pdf"
+    },
+    {
+      "author": "Bendigo and Adelaide Bank",
+      "year": "2025",
+      "title": "Annual report 2025",
+      "url": "https://cdn.financialreports.eu/financialreports/media/filings/10441/2025/10-K/10441_10-k_2025-08-28_55fc765a-dc3e-42c6-8ff3-24764c310a19.pdf"
+    },
+    {
+      "author": "Bendigo Bank",
+      "year": "n.d.",
+      "title": "Climate change",
+      "url": "https://www.bendigobank.com.au/about-us/sustainability/climate-change/"
+    }
+  ]
+}
