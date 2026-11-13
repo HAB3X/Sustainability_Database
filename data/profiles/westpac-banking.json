@@ -1,0 +1,49 @@
+{
+  "slug": "westpac-banking",
+  "headquarters": "Sydney, NSW",
+  "founded": "1817",
+  "employees": "",
+  "website": "https://www.westpac.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "Australia's oldest bank and one of the big four. It has ended corporate lending to thermal coal miners, but together with ANZ it accounted for over 80% of big-four lending to major fossil fuel companies in 2024 and 2025, and it weakened its requirement for oil and gas clients to have 1.5°C-aligned plans.", "s": [1, 2, 3]},
+  "does": {"t": "Provides personal, business and institutional banking in Australia and New Zealand.", "s": [1]},
+  "flags": [
+    {"label": "Fossil fuel finance", "level": "high", "note": "Second-largest big-four fossil fuel financier ($3.8 billion since 2022), with clients including Santos, Woodside and BP", "s": [4, 5]}
+  ],
+  "rating": {
+    "climate": "D", "environment": "D", "social": "C", "governance": "C",
+    "why": {"t": "Has exited thermal coal mining lending and cut its own emissions, but remains one of the two big-four banks backing fossil fuel expansion and has softened key climate and deforestation commitments.", "s": [1, 3, 6]}
+  },
+  "climate": {
+    "target": {"t": "Aims for net zero financed emissions by 2050 with sector targets", "s": [1]},
+    "points": [
+      {"t": "Reduced corporate lending to institutional thermal coal mining customers to zero in 2025.", "s": [1]},
+      {"t": "Cut its own scope 1 and 2 emissions by 22% in 2025.", "s": [1]},
+      {"t": "Replaced its requirement for oil and gas clients to have 1.5°C-aligned transition plans with a vaguer expectation to plan to reduce emissions.", "s": [3]}
+    ]
+  },
+  "strengths": [
+    {"t": "No corporate lending to institutional thermal coal miners.", "s": [1]},
+    {"t": "22% cut in operational emissions in 2025.", "s": [1]}
+  ],
+  "concerns": [
+    {"t": "With ANZ, accounted for over 80% of big-four lending to major fossil fuel companies in 2024 and 2025.", "s": [2]},
+    {"t": "Took part in a $12.9 billion loan to BP.", "s": [4]},
+    {"t": "Dropped a planned no-deforestation commitment.", "s": [6]},
+    {"t": "A record 34% of shareholders voted for it to disclose how its fossil fuel financing aligns with climate goals.", "s": [5]}
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [8, 13],
+  "references": [
+    {"author": "SustainabilityReports.com", "year": "2025", "title": "Westpac Banking Corp 2025 sustainability report", "url": "https://www.sustainabilityreports.com/westpac-banking/2025/sustainability-report"},
+    {"author": "BankTrack (Market Forces)", "year": "2025, November 12", "title": "Big four banks fund major fossil fuel firms $43 billion in 10 years", "url": "https://www.banktrack.org/article/big_four_banks_fund_major_fossil_fuel_firms_43_billion_in_10_years"},
+    {"author": "Market Forces", "year": "2024", "title": "Westpac's new climate plan betrays scientific reality", "url": "https://www.marketforces.org.au/westpacs-new-climate-plan-betrays-scientific-reality/"},
+    {"author": "InDaily (AAP)", "year": "2025, November 12", "title": "Big four banks slammed for profiting from fossil fuels", "url": "https://www.indailyqld.com.au/news/just-in/2025/11/12/big-four-banks-slammed-for-profiting-from-fossil-fuels"},
+    {"author": "Market Forces", "year": "2025, December 11", "title": "Emergency leaders, shareholders warn Westpac: Meet climate pledges", "url": "https://www.marketforces.org.au/?p=81647"},
+    {"author": "Michael West Media (AAP)", "year": "2025", "title": "'No value': Bank defends dropped no-deforestation plan", "url": "https://michaelwest.com.au/?p=436310"}
+  ]
+}

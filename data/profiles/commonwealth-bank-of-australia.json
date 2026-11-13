@@ -1,0 +1,187 @@
+{
+  "slug": "commonwealth-bank-of-australia",
+  "headquarters": "Sydney, NSW",
+  "founded": "1911",
+  "employees": "",
+  "website": "https://www.commbank.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest bank and biggest home lender. It was the first big-four bank to stop lending to fossil fuel companies without credible Paris-aligned transition plans, and climate campaigners now rank it ahead of ANZ and Westpac, though it still finances some fossil fuel clients.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Provides retail and business banking, mainly lending, to customers in Australia and New Zealand (through ASB).",
+    "s": [
+      4
+    ]
+  },
+  "flags": [
+    {
+      "label": "Fossil fuel finance",
+      "level": "medium",
+      "note": "Still lends to some fossil fuel clients, but only those meeting its transition plan criteria, checked by independent assessors",
+      "s": [
+        1,
+        5
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "The strongest fossil fuel lending policy of the big four banks, with 2030 sector targets, but it still finances some fossil fuel companies and its targets leave out bond facilitation.",
+      "s": [
+        1,
+        3,
+        8
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Supports net zero by 2050, with 2030 financed emissions targets for sectors including thermal coal mining and upstream oil and gas",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Fossil fuel clients must have a medium-term emissions plan to 2035 and a net zero ambition covering at least 95% of their extraction and processing emissions.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Uses independent assessors to check clients' transition plans.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Its own operations are certified carbon neutral under Climate Active, which excludes financed emissions.",
+        "s": [
+          7
+        ]
+      },
+      {
+        "t": "Like other big banks, its targets have not covered bond facilitation and other capital markets services to fossil fuel clients.",
+        "s": [
+          8
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "First big-four bank to require Paris-aligned transition plans from fossil fuel clients.",
+      "s": [
+        1,
+        5
+      ]
+    },
+    {
+      "t": "Market Forces says CBA and NAB have made significant progress cutting ties with major polluters.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Updated Environmental and Social Framework covering climate, nature and human rights.",
+      "s": [
+        9
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Continues to finance some fossil fuel companies.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Facilitated emissions (such as arranging bonds) sit outside its targets.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "Regulated by APRA and ASIC.",
+        "s": []
+      }
+    ]
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    10,
+    13
+  ],
+  "references": [
+    {
+      "author": "Hargreaves Lansdown (via The Guardian)",
+      "year": "2024",
+      "title": "Commonwealth Bank to stop financing fossil fuel companies that don't comply with Paris climate goals",
+      "url": "https://www.hl.co.uk/news/commonwealth-bank-to-stop-financing-fossil-fuel-companies-that-dont-comply-with-paris-climate-goals"
+    },
+    {
+      "author": "The Guardian (via News Sniffer)",
+      "year": "2024",
+      "title": "CBA vows to end lending to coal companies with no net zero plans",
+      "url": "https://www.newssniffer.co.uk/articles/2822191/diff/0/1"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2025",
+      "title": "Australia's big banks face big climate decisions",
+      "url": "https://www.marketforces.org.au/australias-big-banks-face-big-climate-decisions-anz-westpac/"
+    },
+    {
+      "author": "Commonwealth Bank of Australia",
+      "year": "2025",
+      "title": "2025 sustainability reporting appendix",
+      "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-sustainability-reporting-appendix.pdf"
+    },
+    {
+      "author": "CleanTechnica",
+      "year": "2024, August 19",
+      "title": "Largest bank in Australia tells fossil fuel industry no",
+      "url": "https://cleantechnica.com/2024/08/19/largest-bank-in-australia-tells-fossil-fuel-industry-no-for-you-if-you-dont-behave/"
+    },
+    {
+      "author": "The Guardian (via News Sniffer)",
+      "year": "2024",
+      "title": "Australia's biggest bank delivers bumper payout to shareholders",
+      "url": "https://www.newssniffer.co.uk/articles/2822191/diff/1/2"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2026",
+      "title": "Commonwealth Bank of Australia public disclosure statement FY25",
+      "url": "https://www.climateactive.org.au/sites/default/files/2026-06/CBA%20FY25%20PDS%20-%20Organisation%20%28v10%29%20-%20V12%20Signed%20%282%29.pdf"
+    },
+    {
+      "author": "Institute for Energy Economics and Financial Analysis",
+      "year": "2025",
+      "title": "Ignoring methane threatens emission exposures for Australia's big four banks",
+      "url": "https://ieefa.org/sites/default/files/2025-07/BN_Ignoring%20methane%20threatens%20emission%20exposures%20for%20Australia%27s%20Big%20Four%20Banks.pdf"
+    },
+    {
+      "author": "Commonwealth Bank of Australia",
+      "year": "2025",
+      "title": "Environmental and social framework 2025 (via BankTrack)",
+      "url": "https://www.banktrack.org/download/environmental_and_social_framework_8"
+    }
+  ]
+}

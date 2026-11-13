@@ -1,0 +1,176 @@
+{
+  "slug": "wesfarmers",
+  "headquarters": "Perth, WA",
+  "founded": "1914",
+  "employees": "About 118,000",
+  "website": "https://www.wesfarmers.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's largest employers, owning Bunnings, Kmart, Target, Officeworks and Priceline, plus a chemicals, energy and fertilisers business. It is cutting operational emissions quickly with renewable electricity, but almost all of its footprint (about 30 million tonnes) sits in the products it sources and sells.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Runs Bunnings hardware, Kmart Group (Kmart, Target, Anko), Officeworks, Wesfarmers Health (including Priceline), industrial and safety supplies, and Wesfarmers Chemicals, Energy and Fertilisers (WesCEF).",
+    "s": [
+      4
+    ]
+  },
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Strong progress on operational emissions and renewable electricity, with net zero targets for 2030, but its large supply chain emissions and modern slavery risks in sourcing are harder to address.",
+      "s": [
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions by 2030 for retail divisions; WesCEF to cut scope 1 and 2 by 30% by 2030 (from 2020) and reach net zero by 2050",
+      "s": [
+        3,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 (market-based) emissions 9.3% in FY25.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Bunnings and Officeworks reached 100% renewable electricity in FY25; Kmart Group reached it in October 2025.",
+        "s": [
+          1,
+          5
+        ]
+      },
+      {
+        "t": "Scope 3 emissions were about 30.5 million tonnes in 2025, more than half from purchased goods.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Secured Clean Energy Finance Corporation financing for decarbonisation in June 2025.",
+        "s": [
+          6
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Kmart Group's operational emissions are 51.8% below its 2018 baseline, with 82.1% of waste diverted from landfill.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Kmart and Target have ranked top in the Fashion Transparency Index.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Each division runs an ethical sourcing program to find and address modern slavery risk.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Scope 3 emissions are about 30 times its operational emissions, with no absolute target recorded here.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "WesCEF's chemical and fertiliser plants are a large source of operational emissions.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "Publishes an annual modern slavery statement and sustainability report.",
+        "s": [
+          7
+        ]
+      }
+    ]
+  },
+  "people": [
+    {
+      "t": "Employs about 118,000 people.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "sdgs": [
+    7,
+    8,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "SustainabilityReports.com",
+      "year": "2025",
+      "title": "Wesfarmers Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/wesfarmers/2025/annual-report"
+    },
+    {
+      "author": "Wesfarmers Limited",
+      "year": "2025, August 28",
+      "title": "2025 full-year results",
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng4l6yzsc7ws.pdf"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "2025",
+      "title": "Wesfarmers carbon emissions",
+      "url": "https://ditchcarbon.com/organizations/wesfarmers"
+    },
+    {
+      "author": "Wesfarmers Limited",
+      "year": "2022",
+      "title": "Sustainability: Our businesses",
+      "url": "https://www3.wesfarmers.com.au/sustainability/fy2022/our-businesses"
+    },
+    {
+      "author": "SustainabilityReports.com",
+      "year": "2025",
+      "title": "Wesfarmers (Kmart Group) 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/wesfarmers/2025/sustainability-report"
+    },
+    {
+      "author": "Wesfarmers Limited",
+      "year": "2025, June 27",
+      "title": "Wesfarmers secures CEFC financing commitment for decarbonisation",
+      "url": "https://www.wesfarmers.com.au/util/news-media/article"
+    },
+    {
+      "author": "Wesfarmers Limited",
+      "year": "2025",
+      "title": "Stakeholder engagement",
+      "url": "https://www.wesfarmers.com.au/sustainability/fy2025/our-reporting/stakeholder-engagement"
+    }
+  ]
+}

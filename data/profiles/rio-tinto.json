@@ -1,0 +1,43 @@
+{
+  "slug": "rio-tinto",
+  "headquarters": "London, UK and Melbourne, VIC (dual-listed)",
+  "founded": "1873",
+  "employees": "",
+  "website": "https://www.riotinto.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {"t": "One of the world's largest miners of iron ore, aluminium and copper. It is investing in renewable power to cut emissions from its smelters and mines, but fell just short of its 2025 emissions target, and its 2020 destruction of the Juukan Gorge rock shelters remains a defining failure on Indigenous rights.", "s": [1, 2, 3]},
+  "does": "Mines iron ore in the Pilbara, bauxite in Queensland and copper overseas, and runs aluminium smelters and refineries in Australia, New Zealand and Canada.",
+  "flags": [
+    {"label": "Indigenous rights", "level": "high", "note": "Destroyed the Juukan Gorge rock shelters, sacred to the Puutu Kunti Kurrama and Pinikura people, in May 2020", "s": [3]},
+    {"label": "Land and biodiversity", "level": "medium", "note": "Large open-cut mines, tailings and land disturbance across several continents"}
+  ],
+  "rating": {
+    "climate": "C", "environment": "D", "social": "D", "governance": "C",
+    "why": {"t": "Real investment in renewables and a 50% operational emissions target for 2030, but it fell short of its 2025 target, and the Juukan Gorge destruction and ongoing land impacts weigh heavily.", "s": [1, 2, 3]}
+  },
+  "climate": {
+    "target": {"t": "Cut net scope 1 and 2 emissions 50% by 2030 (from 2018) and reach net zero by 2050", "s": [2]},
+    "points": [
+      {"t": "Scope 1 and 2 emissions were 31.5 million tonnes CO2e in 2025, 14% below 2018.", "s": [1]},
+      {"t": "Contracted the Smoky Creek and Guthrie's Gap projects (600 MW of solar and 2,400 MWh of battery storage) to repower its Queensland aluminium operations.", "s": [2]},
+      {"t": "Its 2025 Climate Action Plan was approved by shareholders at the 2025 AGM.", "s": [2]}
+    ]
+  },
+  "strengths": [
+    {"t": "Large renewable energy contracts to decarbonise its aluminium operations.", "s": [2]},
+    {"t": "Signed a co-management agreement with the Puutu Kunti Kurrama and Pinikura people, giving Traditional Owners a say in mine planning.", "s": [3]},
+    {"t": "Fatalities at managed operations fell from five in 2024 to one in 2025.", "s": [1]}
+  ],
+  "concerns": [
+    {"t": "Destroyed the 46,000-year-old Juukan Gorge rock shelters in 2020.", "s": [3]},
+    {"t": "Fell short of its 2025 operational emissions target.", "s": [1]}
+  ],
+  "governance": {"iss": null, "points": []},
+  "people": [],
+  "sdgs": [6, 8, 13, 15],
+  "references": [
+    {"author": "Rio Tinto", "year": "2026", "title": "Sustainability reporting", "url": "https://www.riotinto.com/sustainabilityreporting"},
+    {"author": "Rio Tinto", "year": "2026", "title": "Climate reporting", "url": "https://www.riotinto.com/invest/reports/climate-reporting"},
+    {"author": "Rio Tinto", "year": "n.d.", "title": "Co-managing Country", "url": "https://www.riotinto.com/news/stories/co-managing-country"}
+  ]
+}

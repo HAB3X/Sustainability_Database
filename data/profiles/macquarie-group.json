@@ -1,0 +1,166 @@
+{
+  "slug": "macquarie-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "1969",
+  "employees": "",
+  "website": "https://www.macquarie.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest investment bank and a major global infrastructure and asset manager. Once seen as a green finance leader, it is now described by campaigners as Australia's most aggressive fossil fuel financier: it left the Net-Zero Banking Alliance in 2025, tripled its oil and gas financing, and cut direct green energy investment by 65%.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Runs investment banking and advisory, asset management (including large infrastructure and renewable energy funds), commodities trading, and retail banking through Macquarie Bank.",
+    "s": [
+      1
+    ]
+  },
+  "flags": [
+    {
+      "label": "Fossil fuel finance",
+      "level": "high",
+      "note": "Tripled oil and gas financing in three years, including backing Beetaloo Basin fracking; no exclusion on financing new oil and gas fields",
+      "s": [
+        1,
+        2
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "E",
+    "environment": "D",
+    "social": "C",
+    "governance": "D",
+    "why": {
+      "t": "Expanding fossil fuel finance, retreating from green investment and leaving the main net zero banking alliance, while facing ASIC action over misleading conduct.",
+      "s": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero in its own operations (achieved through efficiency and 100% renewable electricity); commitment to align financing with net zero by 2050 has been questioned after it left the NZBA",
+      "s": [
+        2,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Only major Australian bank to have withdrawn from the Net-Zero Banking Alliance (February 2025).",
+        "s": [
+          1,
+          6
+        ]
+      },
+      {
+        "t": "Only major Australian bank with no exclusion on directly financing new oil and gas fields.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Direct green energy investment fell 65% over two years to $700 million in FY26.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Reached net zero in its own operations with 100% renewable electricity.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Large historical role in financing renewable energy and infrastructure.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Tripled oil and gas financing in three years, including Australia's biggest proposed fracking development in the Beetaloo Basin.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "A record 35% of shareholders voted in 2025 for better disclosure of how its fossil fuel funding aligns with its climate commitments.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Macquarie Securities admitted misleading conduct and systemic reporting failures, with ASIC seeking a $35 million penalty.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Principles for Responsible Investment",
+      "year": "2025",
+      "title": "Macquarie Group: Climate risk exposure and management disclosures",
+      "url": "https://collaborate.unpri.org/group/34441/home"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2026, July 23",
+      "title": "Macquarie hauled over coals for tripling fossil fuel finance",
+      "url": "https://www.marketforces.org.au/?p=82831"
+    },
+    {
+      "author": "Financial Standard",
+      "year": "2026",
+      "title": "Shareholders question Macquarie's climate change commitment",
+      "url": "https://www.fssustainability.com.au/shareholders-question-macquaries-climate-change-commitment"
+    },
+    {
+      "author": "InvestorDaily",
+      "year": "2025, December 19",
+      "title": "Macquarie Securities faces $35m penalty for misleading conduct (listed as a related story on this page)",
+      "url": "https://www.investordaily.com.au/news/56112-westpac-ignoring-science-big-bank-under-fire-for-oil-gas-expander-lending"
+    },
+    {
+      "author": "SustainabilityReports.com",
+      "year": "2025",
+      "title": "Macquarie Group Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/macquarie-group/2025/annual-report-1"
+    },
+    {
+      "author": "Canberra Times (AAP)",
+      "year": "2025",
+      "title": "Shareholders drag Macquarie over coals on net zero",
+      "url": "https://www.canberratimes.com.au/story/8972902/shareholders-drag-macquarie-over-coals-on-net-zero/"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2024",
+      "title": "Macquarie under fire on climate from shareholders, customers, scientists",
+      "url": "https://www.marketforces.org.au/macquarie-under-fire-on-climate-from-shareholders-customers-scientists/"
+    }
+  ]
+}
