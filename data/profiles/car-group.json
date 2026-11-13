@@ -1,0 +1,131 @@
+{
+  "slug": "car-group",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1997",
+  "employees": "2,900+",
+  "website": "https://cargroup.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Owns carsales and similar online vehicle marketplaces in Australia, the US, South Korea, Brazil, Chile, Mexico and New Zealand. Its footprint is small, and it has chosen not to set a net zero target.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Runs online marketplaces for buying and selling cars, bikes, boats, trucks and machinery, including carsales, Trader Interactive, Encar and webmotors.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "A low-emissions digital business with good diversity results, but its only target is an intensity goal per employee and it relies on offsets for carbon neutral claims.",
+      "s": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1, 2 and 3 emissions per employee by 30% by 2030 from 2022; no net zero target",
+      "s": [
+        3,
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Has chosen not to set a net zero target.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Cut total global emissions 15.2% in FY2024.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Its Australian business is certified carbon neutral under Climate Active using offsets.",
+        "s": [
+          6
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Reached its target of 44% women on the board.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Set up an AI governance committee to manage risks from new technology.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its emissions target is measured per employee, so total emissions can grow as it hires.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    5,
+    8,
+    9
+  ],
+  "references": [
+    {
+      "author": "CAR Group",
+      "year": "2026",
+      "title": "FY26 annual report",
+      "url": "https://cargroup.com/wp-content/uploads/2026/08/FY26-Annual-Report.pdf"
+    },
+    {
+      "author": "CAR Group",
+      "year": "n.d.",
+      "title": "Sustainability",
+      "url": "https://cargroup.com/?p=8611"
+    },
+    {
+      "author": "CAR Group",
+      "year": "n.d.",
+      "title": "Sustainability report",
+      "url": "https://cargroup.com/?p=8767"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "CAR Group Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/car-group/2024/sustainability-report"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2024",
+      "title": "CAR Group climate targets",
+      "url": "https://tracenable.com/company/car-group/climate-targets"
+    },
+    {
+      "author": "Climate Active",
+      "year": "2025",
+      "title": "CAR Group FY2024 public disclosure statement",
+      "url": "https://climateactive.org.au/sites/default/files/2025-03/CAR%20Group%20FY2024%20PDS%20-%20signed%20CF.pdf"
+    }
+  ]
+}

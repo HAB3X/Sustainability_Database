@@ -1,0 +1,125 @@
+{
+  "slug": "newmont",
+  "headquarters": "Denver, Colorado, USA",
+  "founded": "1921",
+  "employees": "",
+  "website": "https://www.newmont.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "The world's largest gold miner, listed in New York, Toronto, Australia and Papua New Guinea after buying Newcrest in 2023. It has science-based emissions targets, but says its 2030 goal is under review after selling several mines.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines gold, copper, silver and zinc in North and South America, Australia (including Boddington, Tanami and Cadia), Papua New Guinea (Lihir) and Ghana.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Early science-based targets covering scope 3, zero fatalities in 2025, and large local supplier spending, but its 2030 target is now under review and its mining footprint is very large.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 32% and scope 3 emissions 30% by 2030, and become carbon neutral by 2050; the 2030 target is under review",
+      "s": [
+        2,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Its 2030 targets were approved by the Science Based Targets initiative.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Says it is reviewing its 2030 target and baseline after selling non-core mines.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Most of the energy it used for mining and milling came from fossil fuels when it set its targets.",
+        "s": [
+          5
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Recorded zero fatalities across its global operations in 2025.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Spent $1.52 billion with local and Indigenous suppliers in 2024, above its target.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Deferred many water stewardship actions to 2025 and cancelled 19.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    6,
+    8,
+    15
+  ],
+  "references": [
+    {
+      "author": "Mining.com",
+      "year": "2020",
+      "title": "Newmont targets net-zero emissions by 2050",
+      "url": "https://www.mining.com/web/newmont-targets-net-zero-emissions-by-2050/"
+    },
+    {
+      "author": "Newmont",
+      "year": "n.d.",
+      "title": "Our approach to sustainability",
+      "url": "https://www.newmont.com/sustainability/Our-Approach-to-Sustainability/default.aspx"
+    },
+    {
+      "author": "Business Wire",
+      "year": "2021, June 23",
+      "title": "Newmont releases climate strategy report",
+      "url": "https://www.businesswire.com/news/home/20210623005276/en"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Newmont Corp. 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/newmont/2025/sustainability-report"
+    },
+    {
+      "author": "Mining.com",
+      "year": "2020",
+      "title": "Newmont targets net-zero emissions by 2050 (embed)",
+      "url": "https://mining.com/web/newmont-targets-net-zero-emissions-by-2050/embed"
+    }
+  ]
+}

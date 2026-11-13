@@ -1,0 +1,105 @@
+{
+  "slug": "sigma-healthcare",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1912",
+  "employees": "",
+  "website": "https://sigmahealthcare.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Owns Chemist Warehouse after a 2025 merger, making it Australia's largest pharmacy franchisor and a major medicine wholesaler, with stores in New Zealand, Ireland, the UAE and the UK. It is still setting new sustainability targets for the merged group.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Franchises pharmacies under Chemist Warehouse, Amcal and Discount Drug Stores, wholesales medicines to pharmacies, and sells its own label health and beauty products.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Good waste diversion and a strong workforce gender balance before the merger, but no emissions baseline or targets yet for the combined business.",
+      "s": [
+        1,
+        2
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Developing an emissions baseline and targets for the merged group",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Is setting an emissions baseline and collecting scope 1 and 2 data for the merged group.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Before the merger, Sigma cut emissions through route planning and solar power.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Diverted 79.2% of waste from landfill in FY2025.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Women make up 65% of its workforce.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Says its board will review sustainability goals after the merger.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    5,
+    12
+  ],
+  "references": [
+    {
+      "author": "Sigma Healthcare",
+      "year": "n.d.",
+      "title": "Sustainability",
+      "url": "https://sigmahealthcare.com.au/about-us/sustainability/"
+    },
+    {
+      "author": "Sigma Healthcare",
+      "year": "2025",
+      "title": "Sustainability report 2024/25",
+      "url": "https://bulletin.webull.com/qbd/announcement/20251120/499502702/baf9dc49e5bf4756745581d2b114b8cd.pdf"
+    },
+    {
+      "author": "Sigma Healthcare",
+      "year": "2026",
+      "title": "Annual report 2026",
+      "url": "https://investorcentre.sigmahealthcare.com.au/static-files/b760d14d-0817-4451-98b2-318a3ff0db21"
+    }
+  ]
+}

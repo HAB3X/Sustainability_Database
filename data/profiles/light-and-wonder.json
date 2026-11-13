@@ -1,0 +1,134 @@
+{
+  "slug": "light-and-wonder",
+  "headquarters": "Las Vegas, Nevada, USA",
+  "founded": "1973",
+  "employees": "6,500+",
+  "website": "https://www.lnw.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global gaming company, formerly Scientific Games, that makes poker machines, casino table products and online and social games. Gambling is its core business.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Designs and supplies slot machines, casino systems and table game products, and runs online casino and social gaming apps such as SciPlay.",
+  "flags": [
+    {
+      "label": "Gambling",
+      "level": "high",
+      "note": "Makes slot machines and online casino games",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "D",
+    "governance": "C",
+    "why": {
+      "t": "Recycles parts from old machines and has low operational emissions for its size, but it has no emissions target and its products are gambling products.",
+      "s": [
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions reduction target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Completed its first global scope 1 and 2 emissions inventory in 2024.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Its scope 1 and 2 emissions were about 12,700 tonnes in 2024.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Uses little renewable energy.",
+        "s": [
+          5
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Reclaimed $18 million of materials from old gaming machines in 2024, up 50%.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Puts responsible gaming software and a player budget tool on all its games in Australian, Canadian, New Zealand and US casinos.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Makes poker machines, which carry a high risk of gambling harm.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    12
+  ],
+  "references": [
+    {
+      "author": "Light & Wonder",
+      "year": "2026",
+      "title": "Form 10-K for fiscal year 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/lnw-20251231.htm"
+    },
+    {
+      "author": "Business Wire",
+      "year": "2026, September 28",
+      "title": "Light & Wonder releases 2025 global corporate social responsibility report",
+      "url": "https://secure.businesswire.com/news/home/20260928044011/en/Light-Wonder-Releases-2025-Global-Corporate-Social-Responsibility-Report"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Light & Wonder Inc 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/light-and-wonder/2024/corporate-social-responsibility-report"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2024",
+      "title": "Light & Wonder GHG emissions",
+      "url": "https://tracenable.com/company/light-and-wonder/ghg-emissions"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2024",
+      "title": "Light & Wonder energy management",
+      "url": "https://tracenable.com/company/light-and-wonder/energy-management"
+    },
+    {
+      "author": "Light & Wonder",
+      "year": "2025",
+      "title": "Form 10-K for fiscal year 2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/750004/000075000425000016/lnw-20241231.htm"
+    }
+  ]
+}

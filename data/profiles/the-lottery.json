@@ -1,0 +1,102 @@
+{
+  "slug": "the-lottery",
+  "headquarters": "Brisbane, QLD",
+  "founded": "2022",
+  "employees": "",
+  "website": "https://www.thelotterycorporation.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Runs Australia's official lotteries and Keno outside Western Australia, under brands such as The Lott, Powerball and Oz Lotto. Gambling is its whole business, though lotteries are generally lower risk than poker machines.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Sells lottery games such as Powerball, Saturday Lotto and Oz Lotto through newsagents and online, and runs Keno in pubs and clubs. It was demerged from Tabcorp in 2022.",
+  "flags": [
+    {
+      "label": "Gambling",
+      "level": "high",
+      "note": "All of its revenue comes from lotteries and Keno",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "D",
+    "governance": "C",
+    "why": {
+      "t": "Holds top-level responsible gambling accreditation and pays large taxes to state governments, but its products are gambling products.",
+      "s": [
+        1,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No emissions target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Its own operations have a small carbon footprint, mostly from offices, terminals and data centres.",
+        "basis": "assessment"
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Holds Level 4, the highest level, of World Lottery Association Responsible Gaming accreditation.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Returned $1.7 billion to state governments in FY2025.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Keno and lotteries are forms of gambling, which can cause harm.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    16,
+    17
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Lottery Corp Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/lottery-corp/2024/sustainability-report"
+    },
+    {
+      "author": "The Lottery Corporation",
+      "year": "2026",
+      "title": "2026 annual report [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    {
+      "author": "Public Gaming",
+      "year": "2025, August 20",
+      "title": "The Lottery Corporation announces its results for FY25",
+      "url": "https://publicgaming.com/news-categories/lottery/14805-the-lottery-corporation-limited-asx-tlc-today-announces-its-results-for-the-full-year-ended-30-june-2025-fy25"
+    }
+  ]
+}

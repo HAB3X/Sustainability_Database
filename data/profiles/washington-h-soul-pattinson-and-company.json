@@ -1,0 +1,113 @@
+{
+  "slug": "washington-h-soul-pattinson-and-company",
+  "headquarters": "Sydney, NSW",
+  "founded": "1872",
+  "employees": "",
+  "website": "https://soulpatts.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's oldest listed companies, now a diversified investment house that owns building products maker Brickworks outright after a 2025 merger. It also holds a large stake in coal miner New Hope.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Invests in listed and private companies, property, credit and building products, including Brickworks, New Hope Group and TPG Telecom.",
+  "flags": [
+    {
+      "label": "Thermal coal",
+      "level": "high",
+      "note": "Holds a large stake (about 39%) in coal miner New Hope Group",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "A large holding in a coal miner and limited public climate targets for the group, though the Brickworks merger simplified a complex 56-year cross-shareholding.",
+      "basis": "assessment"
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "No group-wide emissions target found in the sources we checked",
+      "basis": "assessment"
+    },
+    "points": [
+      {
+        "t": "Holds about 39% of New Hope Group, a coal miner.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Now owns Brickworks, Australia's largest brickmaker, whose kilns use a lot of energy.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "The 2025 merger ended a 56-year cross-shareholding with Brickworks that was set up to fend off takeovers.",
+      "s": [
+        1,
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Publishes less climate information than most companies of its size.",
+      "basis": "assessment"
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9
+  ],
+  "references": [
+    {
+      "author": "Clayton Utz",
+      "year": "2025, August",
+      "title": "Soul Patts–Brickworks $14 billion merger",
+      "url": "https://www.claytonutz.com/insights/2025/august/soul-patts-brickworks-14-billion-merger-scheme-of-arrangements-finally-unwind-a-56-year-cross-shareholding"
+    },
+    {
+      "author": "Washington H. Soul Pattinson and Brickworks",
+      "year": "2025, June 2",
+      "title": "Merger announcement [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20250602/pdf/06kb7gkvlmq68t.pdf"
+    },
+    {
+      "author": "Wikipedia",
+      "year": "2025",
+      "title": "Soul Patts",
+      "url": "https://cliffipedia.org/content/wikipedia_en_all_maxi_2025-08/Soul_Patts"
+    },
+    {
+      "author": "All Mind",
+      "year": "2025",
+      "title": "Soul Patts and Brickworks agree to merge",
+      "url": "https://allmind.ai/news/32a6abb330490f42b5651a91820a37e4eb3545f435d2fdb8dfa14a0060c70fe1"
+    },
+    {
+      "author": "Small Caps",
+      "year": "2025",
+      "title": "Soul Pattinson and Brickworks set to end 56 years of cross-ownership with $14b merger",
+      "url": "https://new.smallcaps.com.au/article/soul-pattinson-brickworks-end-years-cross-ownership-merger"
+    }
+  ]
+}

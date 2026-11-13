@@ -1,0 +1,125 @@
+{
+  "slug": "asx",
+  "headquarters": "Sydney, NSW",
+  "founded": "1987",
+  "employees": "",
+  "website": "https://www.asx.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Runs Australia's main stock exchange and the clearing and settlement systems behind it. Its own emissions are small, but the corporate regulator found deep problems with its governance, capability and culture after repeated system failures.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Operates the Australian Securities Exchange, futures markets, the CHESS clearing and settlement system, and market data and listing services.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "D",
+    "why": {
+      "t": "Low operational emissions and almost all electricity from GreenPower, but an ASIC inquiry found long-standing failures in governance and risk management, including the failed first CHESS replacement.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 emissions, reached using offsets",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached net zero for scope 1 and 2 emissions in FY2025 after buying and surrendering offsets.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Got 99% of its purchased electricity from GreenPower.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Safely delivered the first release of the new CHESS replacement system.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "ASIC opened an inquiry into its governance, capability and risk management in June 2025 after repeated and serious failures.",
+      "s": [
+        2,
+        4
+      ]
+    },
+    {
+      "t": "The inquiry found long-standing, deeply embedded shortcomings that required a fundamental reset.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "The original CHESS replacement project was written off at a cost of nearly $250 million.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9,
+    16
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "ASX Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/asx-ltd/2025/annual-report"
+    },
+    {
+      "author": "ASIC",
+      "year": "n.d.",
+      "title": "Inquiry into ASX",
+      "url": "https://asic.gov.au/regulatory-resources/markets/inquiry-into-asx/"
+    },
+    {
+      "author": "Reserve Bank of Australia",
+      "year": "2026, September",
+      "title": "Assessment of ASX clearing and settlement facilities: Executive summary",
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/financial-market-infrastructure/clearing-and-settlement-facilities/assessments/2025-2026/executive-summary.html"
+    },
+    {
+      "author": "Investor Daily",
+      "year": "2025",
+      "title": "ASIC launches formal inquiry into ASX's governance and risk controls",
+      "url": "https://www.investordaily.com.au/asic-launches-formal-inquiry-into-asx-s-governance-and-risk-controls"
+    },
+    {
+      "author": "McCullough Robertson",
+      "year": "2025, June 24",
+      "title": "ASIC launches ASX inquiry: Boardroom takeaways",
+      "url": "https://mccullough.com.au/2025/06/24/asic-launches-asx-inquiry-boardroom-takeaways/"
+    }
+  ]
+}
