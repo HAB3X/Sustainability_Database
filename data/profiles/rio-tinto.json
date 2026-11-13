@@ -69,7 +69,14 @@
           2
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
   },
   "strengths": [
     {
@@ -134,6 +141,18 @@
       "year": "n.d.",
       "title": "Co-managing Country",
       "url": "https://www.riotinto.com/news/stories/co-managing-country"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band D, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      4
+    ]
+  }
 }

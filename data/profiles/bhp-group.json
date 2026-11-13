@@ -27,7 +27,13 @@
       "note": "New South Wales Energy Coal; burning energy coal makes up about 10% of BHP's scope 3 emissions",
       "s": [
         1
-      ]
+      ],
+      "expansion": {
+        "t": "Named by Market Forces in its Fossil Fuel Expansion Index (FFX 200), a list of the 200 listed companies with the biggest coal, oil and gas expansion plans",
+        "s": [
+          10
+        ]
+      }
     },
     {
       "label": "Land and biodiversity",
@@ -101,7 +107,14 @@
           1
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "p",
+      "interim": "u",
+      "absolute": "y",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -218,6 +231,24 @@
       "year": "2026",
       "title": "Direct climate policy advocacy",
       "url": "https://www.bhp.com/-/media/project/bhp1ip/bhp-com-en/documents/sustainability/2026/260722_directclimatepolicyadvocacy.pdf"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
+    },
+    {
+      "author": "AAP",
+      "year": "2025",
+      "title": "Super funds plunge billions into fossil fuel companies",
+      "url": "https://aapnews.aap.com.au/news/super-funds-plunge-billions-into-fossil-fuel-companies"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band D+, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      9
+    ]
+  }
 }

@@ -46,7 +46,14 @@
         "t": "Its own operations have a small carbon footprint, mostly from offices, terminals and data centres.",
         "basis": "assessment"
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

@@ -62,7 +62,14 @@
           2
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -151,6 +158,18 @@
       "year": "2024",
       "title": "FY2024 sustainability reporting suite",
       "url": "https://steel.com.au/resources/articles/fy2024-sustainability-reporting-suite"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band C-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      9
+    ]
+  }
 }

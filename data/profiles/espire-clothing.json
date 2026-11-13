@@ -27,7 +27,14 @@
         "t": "Explains fibre choice, water use and transport distances, but publishes no totals.",
         "basis": "assessment"
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

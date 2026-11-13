@@ -27,7 +27,14 @@
         "t": "No data on materials, carbon or water use.",
         "basis": "assessment"
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

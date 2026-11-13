@@ -27,7 +27,14 @@
         "t": "Short local supply chains reduce transport impacts; no formal impact assessment has been published.",
         "basis": "assessment"
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

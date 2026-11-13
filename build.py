@@ -250,6 +250,40 @@ MUST_CITE = ("summary",)
 CITED_LISTS = ("strengths", "concerns")
 
 
+TARGET_CHECKS = [
+    ("net_zero", "Net zero by 2050 or sooner", "A commitment to reach net zero by or before 2050."),
+    ("scope3", "Covers value chain (scope 3)", "Includes emissions from suppliers, customers and products, usually the largest share."),
+    ("interim", "Has a 2035 or sooner milestone", "A near-term target, so progress can be checked this decade."),
+    ("absolute", "Cuts total emissions", "Targets total tonnes, not just emissions per unit, so growth cannot cancel it out."),
+]
+CHECK_MARK = {"y": ("Yes", "no"), "p": ("Partly", "partial"), "n": ("No", "yes"), "u": ("Not clear", "unknown")}
+CHECKWORKS_URL = "https://lens.monash.edu/@sustainable-development/2021/10/25/1383967/climate-plans-net-zero-and-the-urgent-need-to-accelerate-action"
+
+
+def target_score(check):
+    if not check:
+        return None
+    pts = sum({"y": 1, "p": 0.5}.get(check.get(k), 0) for k, _, _ in TARGET_CHECKS)
+    label = "Strong" if pts >= 3.5 else "Partial" if pts >= 2 else "Weak" if pts > 0 else "No target"
+    return {"points": pts, "label": label}
+
+
+def target_check_html(p, root):
+    check = p["climate"].get("check")
+    if not check:
+        return ""
+    sc = target_score(check)
+    tone = {"Strong": "no", "Partial": "partial", "Weak": "yes", "No target": "yes"}[sc["label"]]
+    rows = "".join(f'<tr><td>{e(label)}<span class="row-code" style="display:block">{e(help_)}</span></td>'
+                   f'<td><span class="badge {CHECK_MARK[check.get(k, "u")][1]}">{CHECK_MARK[check.get(k, "u")][0]}</span></td></tr>'
+                   for k, label, help_ in TARGET_CHECKS)
+    off = ('<p class="small-note">Relies partly on carbon offsets or "net" accounting rather than cutting its own emissions.</p>'
+           if check.get("offsets") == "y" else "")
+    return f"""<h3>Target check <span class="badge {tone}">{sc["label"]}</span> <span class="assessment" title="A judgement by this database, based on the evidence on this page">Our assessment</span></h3>
+  <div class="table-wrap"><table class="check-table"><tbody>{rows}</tbody></table></div>{off}
+  <p class="small-note">Based on the target above and its sources, checked against widely used principles for credible net zero targets. <a href="{root}about_us.html#target-check">How the check works</a>.</p>"""
+
+
 def check_profile(c):
     p, path, errs = c["profile"], c["profile_path"], []
     if p.get("example"):
@@ -274,6 +308,14 @@ def check_profile(c):
         elif not (item or "").strip():
             errs.append(f"{where}: empty")
 
+    for k, v in (p.get("climate", {}).get("check") or {}).items():
+        if k not in [x for x, _, _ in TARGET_CHECKS] + ["offsets"] or v not in CHECK_MARK:
+            errs.append(f"climate.check: bad entry {k}={v}")
+    if p.get("lobbying"):
+        claim(p["lobbying"], "lobbying")
+    for i, f in enumerate(p.get("flags") or []):
+        if f.get("expansion"):
+            claim(f["expansion"], f"flags[{i}].expansion")
     for key in ("summary", "does", "rating", "climate", "last_reviewed"):
         if not p.get(key):
             errs.append(f"missing '{key}'")
@@ -476,6 +518,9 @@ def sdg_list(nums):
         f'<span><span class="sdg-name">{e(SDG_NAMES[n])}</span></span></li>' for n in nums) + "</ul>"
 
 
+GRADE_LABEL = {"A": "Leading", "B": "Good", "C": "Mixed", "D": "Poor", "E": "Very poor"}
+
+
 def grade_badge(grade, size=""):
     return f'<span class="grade grade-{grade.lower()} {size}" title="Rating {grade}">{grade}</span>'
 
@@ -604,7 +649,7 @@ def company_page(c):
     if p and p.get("example"):
         badges = ['<span class="badge partial">Example only, not a real company</span>']
     sub = " · ".join(x for x in [codes_text(c), s["short"]] if x)
-    grade = f'<a class="title-grade" href="#rating">{grade_badge(c["rating"]["overall"], "large")}<span>Overall rating</span></a>' if c["rating"] else ""
+    grade = f'<a class="title-grade" href="#rating">{grade_badge(c["rating"]["overall"], "large")}<span>Overall rating<br><strong>{GRADE_LABEL[c["rating"]["overall"]]}</strong></span></a>' if c["rating"] else ""
     heading = f"""{crumbs(root, [("Directory", "directory.html"), (s["short"], f"sectors/{s['slug']}.html"), (c["name"], None)])}
 <div class="page-title">
   <div>
@@ -658,17 +703,19 @@ def company_page(c):
         ("Website", website_link(p.get("website") or c["website"]), True),
         ("Climate target", plain(p["climate"].get("target")), False),
         ("Governance risk", gov_text, False),
+        ("Climate lobbying", plain(p.get("lobbying")).split(",")[0] if p.get("lobbying") else "Not assessed", False),
         ("Last reviewed", p.get("last_reviewed"), False),
     ]
 
     flags = p.get("flags") or []
     flags_html = ('<div class="tags" style="margin-top:1rem">' + "".join(
-        f'<a class="badge {LEVEL.get(f.get("level"), "partial")}" href="{root}screens.html#{FLAG_SLUG[f["label"]]}"><i class="fas fa-flag"></i> {e(f["label"])}</a>'
+        f'<a class="badge {LEVEL.get(f.get("level"), "partial")}" href="{root}screens.html#{FLAG_SLUG[f["label"]]}"><i class="fas fa-flag"></i> {e(f["label"])}{" (expanding)" if f.get("expansion") else ""}</a>'
         for f in flags) + "</div>") if flags else ""
     flag_rows = "".join(
         f'<tr><td><a href="{root}screens.html#{FLAG_SLUG[f["label"]]}">{e(f["label"])}</a></td>'
         f'<td><span class="badge {LEVEL.get(f.get("level"), "partial")}">{e((f.get("level") or "").capitalize() or "Flagged")}</span></td>'
-        f'<td>{cited({"t": f.get("note"), "s": f.get("s")})}</td></tr>'
+        f'<td>{cited({"t": f.get("note"), "s": f.get("s")})}'
+        + (f'<br><span class="badge yes">Expanding</span> {cited(f["expansion"])}' if f.get("expansion") else "") + '</td></tr>'
         for f in flags)
     flags_section = (f'<div class="table-wrap"><table><thead><tr><th>Issue</th><th>Exposure</th><th>Detail</th></tr></thead><tbody>{flag_rows}</tbody></table></div>'
                      if flags else f'<p>No involvement found in any of the <a href="{root}screens.html">screened activities</a>, based on the research so far.</p>')
@@ -732,11 +779,13 @@ def company_page(c):
   <h2><i class="fas fa-temperature-half"></i> Climate</h2>
   <p><strong>Target:</strong> {cited(p["climate"].get("target") or "Not yet recorded")}</p>
   {ul(p["climate"].get("points"))}
+  {target_check_html(p, root)}
 </section>
 {emissions_card(c, root, len(all_refs))}
 <section class="card" id="governance">
   <h2><i class="fas fa-people-group"></i> People and governance</h2>
   {score_html or '<p class="missing">No independent governance score recorded.</p>'}
+  {('<p><strong>Climate lobbying:</strong> ' + cited(p["lobbying"]) + '</p>') if p.get("lobbying") else ''}
   {ul(gov_points + people)}
 </section>
 <section class="card" id="sdgs">
@@ -867,7 +916,7 @@ def screens():
         hits = [(c, f) for c in FULL for f in c["profile"].get("flags") or [] if f["label"] == label]
         rows = "".join(
             f'<tr><td><a href="companies/{c["slug"]}.html">{e(c["name"])}</a></td><td>{e(codes_text(c))}</td>'
-            f'<td><span class="badge {LEVEL.get(f.get("level"), "partial")}">{e((f.get("level") or "").capitalize())}</span></td><td>{e(f.get("note"))}</td></tr>'
+            f'<td><span class="badge {LEVEL.get(f.get("level"), "partial")}">{e((f.get("level") or "").capitalize())}</span>{'<br><span class="badge yes" style="margin-top:4px">Expanding</span>' if f.get("expansion") else ''}</td><td>{e(f.get("note"))}</td></tr>'
             for c, f in hits)
         table = (f'<div class="table-wrap"><table><thead><tr><th>Company</th><th>Code</th><th>Exposure</th><th>Detail</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if hits else '<p class="missing">No researched companies flagged yet.</p>')
@@ -1046,6 +1095,31 @@ def about():
   <h3>Cap for harmful activities</h3>
   <p>A company with high exposure to thermal coal, oil and gas, gambling, tobacco, or weapons and defence cannot score above D overall, however well it does elsewhere.</p>
   <p class="small-note">Ratings are a judgement based on the sources listed in each profile. They are reviewed whenever a profile is updated, and every profile shows the date it was last reviewed.</p>
+  <h3>Our evidence rules</h3>
+  <ul>
+    <li><strong>Public information only.</strong> Every claim links to a numbered source anyone can open. Claims without a source cannot be published.</li>
+    <li><strong>Actions over words.</strong> Vague statements and future intentions do not earn credit, except when we judge the quality of a target.</li>
+    <li><strong>Our own judgements are labelled.</strong> Where a point is our reading of the evidence rather than a reported fact, it is marked "Our assessment".</li>
+    <li><strong>Corrections are welcome.</strong> Every page has a link to suggest a correction, with a source.</li>
+  </ul>
+</section>
+<section class="card" id="target-check">
+  <h2>Climate target check</h2>
+  <p>A target is only as good as what it covers. Each profile checks the company's climate target against four widely used principles for credible net zero targets:</p>
+  <div class="table-wrap"><table><tbody>{"".join(f"<tr><td><strong>{e(l)}</strong></td><td>{e(h)}</td></tr>" for _, l, h in TARGET_CHECKS)}</tbody></table></div>
+  <p>Each "Yes" scores 1 and each "Partly" scores half. 3.5 or more is <strong>Strong</strong>, 2 to 3 is <strong>Partial</strong>, below 2 is <strong>Weak</strong>, and no target at all is <strong>No target</strong>. We also note when a target relies on carbon offsets or "net" accounting.</p>
+  <p>The check looks at what a company has promised. Its progress shows in the climate points and in the official emissions figures, so you can see both the promise and the results.</p>
+  <p class="small-note">Principles drawn from the Climateworks Centre's best practice principles for corporate net zero targets: <a href="{CHECKWORKS_URL}" rel="noopener" target="_blank">Monash Lens (2021)</a>.</p>
+</section>
+<section class="card" id="other-data">
+  <h2>Other data we use</h2>
+  <ul>
+    <li><strong>Official emissions:</strong> scope 1 and 2 emissions that companies report to the Clean Energy Regulator under the National Greenhouse and Energy Reporting Scheme, updated each year. See the <a href="emissions.html">Emissions</a> page.</li>
+    <li><strong>Climate lobbying:</strong> where available, the InfluenceMap performance band, from A (strongly supports climate policy) to F (strongly opposes it). Lobbying can undo a company's own targets.</li>
+    <li><strong>Fossil fuel expansion:</strong> a flag is marked "Expanding" when a company is named on a recognised list of companies with major new coal, oil or gas plans, such as Market Forces' Fossil Fuel Expansion Index.</li>
+    <li><strong>Governance scores:</strong> ISS Governance QualityScores, where published.</li>
+  </ul>
+  <p>We link to other trusted tools on every company page under "Check it yourself", including gender pay gaps from the Workplace Gender Equality Agency and the Modern Slavery Register.</p>
 </section>
 <section class="card">
   <h2><i class="fas fa-list-check"></i> How profiles work</h2>
@@ -1289,6 +1363,9 @@ def compare():
             "strengths": len(p.get("strengths") or []), "concerns": len(p.get("concerns") or []),
             "hq": p.get("headquarters") or c["hq"], "employees": p.get("employees") or "",
             "index": c["index"], "reviewed": p.get("last_reviewed", ""),
+            "check": (target_score(p["climate"].get("check")) or {}).get("label", ""),
+            "em": ((c["nger"]["scope1"] or 0) + (c["nger"]["scope2"] or 0)) if c.get("nger") else None,
+            "lobby": plain(p.get("lobbying")) if p.get("lobbying") else "",
         }
     opts = "".join(f'<option value="{c["slug"]}">{e(c["name"])}</option>' for c in rated)
     selects = "".join(
@@ -1317,6 +1394,9 @@ def compare():
     P.forEach(function(l,i){{rows.push([l,function(c){{return badge(c.grades[i]);}}]);}});
     rows=rows.concat([["Sector",function(c){{return '<a href="sectors/'+c.sectorSlug+'.html">'+esc(c.sector)+'</a>';}}],
       ["In short",function(c){{return esc(c.summary);}}],["Climate target",function(c){{return esc(c.target);}}],
+      ["Target check",function(c){{return esc(c.check)||'<span class="missing">Not checked</span>';}}],
+      ["Reported emissions (Australia)",function(c){{return c.em==null?'<span class="missing">Not reported</span>':esc(c.em.toLocaleString())+" t";}}],
+      ["Climate lobbying",function(c){{return esc(c.lobby)||'<span class="missing">Not assessed</span>';}}],
       ["Flags",function(c){{return c.flags.length?esc(c.flags.join(", ")):'<span class="missing">None found</span>';}}],
       ["Strengths and concerns",function(c){{function n(k,w){{return k+" "+w+(k===1?"":"s");}}return n(c.strengths,"strength")+", "+n(c.concerns,"concern");}}],
       ["Headquarters",function(c){{return esc(c.hq)||'<span class="missing">Not yet recorded</span>';}}],
@@ -1338,7 +1418,7 @@ def compare():
 
 DOWNLOAD_FIELDS = ["slug", "name", "asx_code", "nzx_code", "other_codes", "sector", "headquarters", "website", "index",
                    "profile", "overall_rating", "climate", "environment", "social", "governance", "rating_capped",
-                   "flags", "nger_scope1_t", "nger_scope2_t", "nger_year", "last_reviewed", "url"]
+                   "flags", "target_check", "climate_lobbying", "nger_scope1_t", "nger_scope2_t", "nger_year", "last_reviewed", "url"]
 
 
 def downloads():
@@ -1358,6 +1438,8 @@ def downloads():
             "climate": r.get("climate", ""), "environment": r.get("environment", ""), "social": r.get("social", ""),
             "governance": r.get("governance", ""), "rating_capped": "yes" if c["rating"] and c["rating"]["capped"] else "",
             "flags": "; ".join(f'{f["label"]} ({f.get("level", "")})' for f in p.get("flags") or []),
+            "target_check": (target_score((p.get("climate") or {}).get("check")) or {}).get("label", ""),
+            "climate_lobbying": plain(p.get("lobbying")) if p.get("lobbying") else "",
             "nger_scope1_t": (c["nger"] or {}).get("scope1", "") if c["nger"] else "",
             "nger_scope2_t": (c["nger"] or {}).get("scope2", "") if c["nger"] else "",
             "nger_year": NGER.get("year", "") if c["nger"] else "",

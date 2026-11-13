@@ -470,3 +470,4 @@ a.tile:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0
 }
 .grid.stats + .card { margin-top: var(--gap); }
 .em-table td:last-child { white-space: nowrap; }
+.check-table td:last-child { width: 110px; text-align: right; } .check-table td { vertical-align: top; } .check-table .row-code { font-size: 13px; color: var(--muted); margin-top: 2px; }

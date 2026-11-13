@@ -1,49 +1,174 @@
 {
   "slug": "amcor",
-  "old_urls": ["businesses/Infrastructure_&_Industry/amc.html", "businesses/Infrastructure_&_Industry/AMC.html"],
+  "old_urls": [
+    "businesses/Infrastructure_&_Industry/amc.html",
+    "businesses/Infrastructure_&_Industry/AMC.html"
+  ],
   "headquarters": "Zurich, Switzerland (Australian-founded; listed on the ASX and NYSE)",
   "founded": "",
   "employees": "More than 75,000",
   "website": "https://www.amcor.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "The world's largest consumer packaging maker after merging with Berry Global in 2025, supplying plastic films, pouches, bottles and closures to food, drink and healthcare brands. It met its recycled-plastic goal, but missed its 2018 pledge to make all packaging recyclable or reusable by 2025: less than half of its flexible packaging was designed to be recyclable.", "s": [1, 2, 3]},
-  "does": {"t": "Makes flexible packaging (films, pouches, sachets), rigid plastic containers, cartons and closures for consumer and healthcare brands worldwide.", "s": [2]},
-  "flags": [
-    {"label": "Plastics", "level": "high", "note": "Most products are plastic packaging; only 49% of flexible packaging was designed for recycling in FY25", "s": [1]}
-  ],
-  "rating": {
-    "climate": "C", "environment": "D", "social": "C", "governance": "C",
-    "why": {"t": "Science-based climate targets and real progress on recycled content, but the business is built on plastic packaging and it fell short of its flagship recyclability pledge.", "s": [1, 4]}
-  },
-  "climate": {
-    "target": {"t": "Near- and long-term greenhouse gas targets validated by the Science Based Targets initiative", "s": [4]},
-    "points": [
-      {"t": "Baseline emissions across the combined Amcor and Berry business are about 21 million tonnes CO2e, mostly in its value chain.", "s": [4]},
-      {"t": "Has engaged more than 100 of its highest-emitting suppliers to set emissions goals.", "s": [4]}
+  "summary": {
+    "t": "The world's largest consumer packaging maker after merging with Berry Global in 2025, supplying plastic films, pouches, bottles and closures to food, drink and healthcare brands. It met its recycled-plastic goal, but missed its 2018 pledge to make all packaging recyclable or reusable by 2025: less than half of its flexible packaging was designed to be recyclable.",
+    "s": [
+      1,
+      2,
+      3
     ]
   },
+  "does": {
+    "t": "Makes flexible packaging (films, pouches, sachets), rigid plastic containers, cartons and closures for consumer and healthcare brands worldwide.",
+    "s": [
+      2
+    ]
+  },
+  "flags": [
+    {
+      "label": "Plastics",
+      "level": "high",
+      "note": "Most products are plastic packaging; only 49% of flexible packaging was designed for recycling in FY25",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "D",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Science-based climate targets and real progress on recycled content, but the business is built on plastic packaging and it fell short of its flagship recyclability pledge.",
+      "s": [
+        1,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Near- and long-term greenhouse gas targets validated by the Science Based Targets initiative",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Baseline emissions across the combined Amcor and Berry business are about 21 million tonnes CO2e, mostly in its value chain.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Has engaged more than 100 of its highest-emitting suppliers to set emissions goals.",
+        "s": [
+          4
+        ]
+      }
+    ],
+    "check": {
+      "net_zero": "u",
+      "scope3": "u",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
+  },
   "strengths": [
-    {"t": "Met its target of 10% post-consumer recycled plastic in FY25 (218,000 tonnes).", "s": [1]},
-    {"t": "96% of rigid packaging by weight was recyclable.", "s": [1, 5]},
-    {"t": "Recycled 75% of operational waste in FY25.", "s": [6]}
+    {
+      "t": "Met its target of 10% post-consumer recycled plastic in FY25 (218,000 tonnes).",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "96% of rigid packaging by weight was recyclable.",
+      "s": [
+        1,
+        5
+      ]
+    },
+    {
+      "t": "Recycled 75% of operational waste in FY25.",
+      "s": [
+        6
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Only 72% of packaging was designed for recyclability by FY25, short of its pledge of 100% recyclable or reusable by 2025.", "s": [1]},
-    {"t": "Just 49% of flexible packaging was designed for recycling; flexible plastics are rarely recycled in practice.", "s": [1]},
-    {"t": "FY25 data covers only legacy Amcor, not the much larger merged business.", "s": [2]}
+    {
+      "t": "Only 72% of packaging was designed for recyclability by FY25, short of its pledge of 100% recyclable or reusable by 2025.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Just 49% of flexible packaging was designed for recycling; flexible plastics are rarely recycled in practice.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "FY25 data covers only legacy Amcor, not the much larger merged business.",
+      "s": [
+        2
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "Completed its merger with Berry Global on 30 April 2025.", "s": [2]}]
+    "points": [
+      {
+        "t": "Completed its merger with Berry Global on 30 April 2025.",
+        "s": [
+          2
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [9, 12, 13],
+  "sdgs": [
+    9,
+    12,
+    13
+  ],
   "references": [
-    {"author": "Recycling Today", "year": "2025", "title": "Fiscal year 2025 sustainability report shows Amcor reached postconsumer recycled plastic target", "url": "https://www.recyclingtoday.com/news/fiscal-year-2025-sustainability-report-shows-amcor-reached-postconsumer-recycled-plastic-target"},
-    {"author": "Amcor", "year": "2025", "title": "Amcor 2025 sustainability report (via MarketScreener)", "url": "https://in.marketscreener.com/news/amcor-2025-sustainability-report-ce7d5ddfd889f023"},
-    {"author": "Amcor", "year": "n.d.", "title": "Our commitment to circularity", "url": "https://www.amcor.com/sustainability/our-pledge"},
-    {"author": "Amcor", "year": "2026", "title": "Amcor decarbonization roadmap", "url": "https://bulletin.webull.com/qbd/announcement/20260303/499502677/1c3df756297e40ed85ffab95cb82b878.pdf"},
-    {"author": "Packaging News", "year": "2025", "title": "Amcor reaches circular packaging milestones in FY25", "url": "https://www.packagingnews.com.au/sustainability/amcor-reaches-circular-packaging-milestones-in-fy25"},
-    {"author": "Bhowmik, S.", "year": "2025, October 28", "title": "Amcor hits 10% PCR plastics goal in FY25 and makes sustainability gains. Packaging Gateway", "url": "https://www.packaging-gateway.com/news/amcor-pcr-plastics-sustainability-gains/"}
+    {
+      "author": "Recycling Today",
+      "year": "2025",
+      "title": "Fiscal year 2025 sustainability report shows Amcor reached postconsumer recycled plastic target",
+      "url": "https://www.recyclingtoday.com/news/fiscal-year-2025-sustainability-report-shows-amcor-reached-postconsumer-recycled-plastic-target"
+    },
+    {
+      "author": "Amcor",
+      "year": "2025",
+      "title": "Amcor 2025 sustainability report (via MarketScreener)",
+      "url": "https://in.marketscreener.com/news/amcor-2025-sustainability-report-ce7d5ddfd889f023"
+    },
+    {
+      "author": "Amcor",
+      "year": "n.d.",
+      "title": "Our commitment to circularity",
+      "url": "https://www.amcor.com/sustainability/our-pledge"
+    },
+    {
+      "author": "Amcor",
+      "year": "2026",
+      "title": "Amcor decarbonization roadmap",
+      "url": "https://bulletin.webull.com/qbd/announcement/20260303/499502677/1c3df756297e40ed85ffab95cb82b878.pdf"
+    },
+    {
+      "author": "Packaging News",
+      "year": "2025",
+      "title": "Amcor reaches circular packaging milestones in FY25",
+      "url": "https://www.packagingnews.com.au/sustainability/amcor-reaches-circular-packaging-milestones-in-fy25"
+    },
+    {
+      "author": "Bhowmik, S.",
+      "year": "2025, October 28",
+      "title": "Amcor hits 10% PCR plastics goal in FY25 and makes sustainability gains. Packaging Gateway",
+      "url": "https://www.packaging-gateway.com/news/amcor-pcr-plastics-sustainability-gains/"
+    }
   ]
 }

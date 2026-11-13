@@ -27,7 +27,13 @@
       "s": [
         2,
         3
-      ]
+      ],
+      "expansion": {
+        "t": "Named by Market Forces in its Fossil Fuel Expansion Index (FFX 200), a list of the 200 listed companies with the biggest coal, oil and gas expansion plans",
+        "s": [
+          11
+        ]
+      }
     },
     {
       "label": "Land and biodiversity",
@@ -78,7 +84,14 @@
           7
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
   },
   "strengths": [
     {
@@ -186,6 +199,24 @@
       "year": "2024",
       "title": "Woodside shareholders reject climate plan",
       "url": "https://www.canberratimes.com.au/story/8603405/woodside-shareholders-reject-climate-plan/"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
+    },
+    {
+      "author": "AAP",
+      "year": "2025",
+      "title": "Super funds plunge billions into fossil fuel companies",
+      "url": "https://aapnews.aap.com.au/news/super-funds-plunge-billions-into-fossil-fuel-companies"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band D, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      10
+    ]
+  }
 }

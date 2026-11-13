@@ -70,7 +70,14 @@
           3
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "p",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

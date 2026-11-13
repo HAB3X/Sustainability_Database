@@ -30,7 +30,14 @@
   },
   "climate": {
     "target": "No climate target identified in our review",
-    "points": []
+    "points": [],
+    "check": {
+      "net_zero": "n",
+      "scope3": "n",
+      "interim": "n",
+      "absolute": "n",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {

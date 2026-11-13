@@ -68,7 +68,14 @@
           6
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -171,6 +178,18 @@
       "year": "2025",
       "title": "Stakeholder engagement",
       "url": "https://www.wesfarmers.com.au/sustainability/fy2025/our-reporting/stakeholder-engagement"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band C-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      8
+    ]
+  }
 }

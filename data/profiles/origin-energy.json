@@ -77,7 +77,14 @@
           5
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -167,6 +174,18 @@
       "year": "2022",
       "title": "Origin Energy: Climate transition action plan analysis",
       "url": "https://www.accr.org.au/research/origin-energy-climate-transition-action-plan-analysis/"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band C-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      8
+    ]
+  }
 }

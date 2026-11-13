@@ -20,7 +20,13 @@
       "note": "Major gas and oil producer expanding through Barossa LNG and Pikka",
       "s": [
         1
-      ]
+      ],
+      "expansion": {
+        "t": "Named by Market Forces in its Fossil Fuel Expansion Index (FFX 200), a list of the 200 listed companies with the biggest coal, oil and gas expansion plans",
+        "s": [
+          9
+        ]
+      }
     },
     {
       "label": "Indigenous rights",
@@ -72,7 +78,14 @@
           6
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "p",
+      "scope3": "n",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "y"
+    }
   },
   "strengths": [
     {
@@ -148,6 +161,24 @@
       "year": "2021",
       "title": "Santos shareholders repudiate board's climate direction in world first vote",
       "url": "https://accr.org.au/news/santos-shareholders-repudiate-boards-climate-direction-in-world-first-vote"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
+    },
+    {
+      "author": "AAP",
+      "year": "2025",
+      "title": "Super funds plunge billions into fossil fuel companies",
+      "url": "https://aapnews.aap.com.au/news/super-funds-plunge-billions-into-fossil-fuel-companies"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band D-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      8
+    ]
+  }
 }

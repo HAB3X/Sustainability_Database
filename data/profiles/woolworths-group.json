@@ -54,7 +54,14 @@
           2
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -112,6 +119,18 @@
       "year": "n.d.",
       "title": "Climate and nature",
       "url": "https://woolworthsgroup.com.au/au/en/our-impact/sustainability/climate-and-nature.html"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band C-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      5
+    ]
+  }
 }

@@ -91,7 +91,14 @@
           4
         ]
       }
-    ]
+    ],
+    "check": {
+      "net_zero": "y",
+      "scope3": "y",
+      "interim": "y",
+      "absolute": "y",
+      "offsets": "n"
+    }
   },
   "strengths": [
     {
@@ -220,6 +227,18 @@
       "year": "2025",
       "title": "AGL Energy Ltd 2025 annual report with sustainability disclosures",
       "url": "https://www.sustainabilityreports.com/agl-energy/2025/annual-report"
+    },
+    {
+      "author": "InfluenceMap",
+      "year": "n.d.",
+      "title": "Australia platform: corporate climate policy engagement rankings",
+      "url": "https://australia.influencemap.org"
     }
-  ]
+  ],
+  "lobbying": {
+    "t": "InfluenceMap band C+, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",
+    "s": [
+      9
+    ]
+  }
 }
