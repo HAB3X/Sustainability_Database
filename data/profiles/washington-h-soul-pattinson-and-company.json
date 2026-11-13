@@ -47,9 +47,10 @@
         ]
       },
       {
-        "t": "Now owns Brickworks, Australia's largest brickmaker, whose kilns use a lot of energy.",
+        "t": "Now owns building products maker Brickworks outright.",
         "s": [
-          4
+          1,
+          2
         ]
       }
     ]
@@ -59,7 +60,7 @@
       "t": "The 2025 merger ended a 56-year cross-shareholding with Brickworks that was set up to fend off takeovers.",
       "s": [
         1,
-        5
+        4
       ]
     }
   ],
@@ -96,12 +97,6 @@
       "year": "2025",
       "title": "Soul Patts",
       "url": "https://cliffipedia.org/content/wikipedia_en_all_maxi_2025-08/Soul_Patts"
-    },
-    {
-      "author": "All Mind",
-      "year": "2025",
-      "title": "Soul Patts and Brickworks agree to merge",
-      "url": "https://allmind.ai/news/32a6abb330490f42b5651a91820a37e4eb3545f435d2fdb8dfa14a0060c70fe1"
     },
     {
       "author": "Small Caps",

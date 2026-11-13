@@ -9,8 +9,7 @@
     "t": "A Queensland-based general insurer behind AAMI, GIO, Apia and Vero. It has phased out underwriting thermal coal and oil and gas, and has cut its own emissions 88% since 2020.",
     "s": [
       1,
-      2,
-      3
+      2
     ]
   },
   "does": "Sells home, car, business and life-related insurance in Australia and New Zealand through brands including AAMI, Suncorp Insurance, GIO, Apia, Shannons and Vero. It sold Suncorp Bank to ANZ.",
@@ -23,9 +22,9 @@
     "why": {
       "t": "Among the strongest fossil fuel underwriting policies of Australian insurers, with deep cuts to its own emissions, though most of its footprint is in what it insures and invests in.",
       "s": [
+        1,
         2,
-        3,
-        4
+        3
       ]
     }
   },
@@ -33,27 +32,20 @@
     "target": {
       "t": "Net zero scope 1 and 2 emissions by 2030 (from FY20), and net zero across investments, underwriting and claims supply chain by 2050",
       "s": [
-        4,
-        5
+        3
       ]
     },
     "points": [
       {
         "t": "Had cut scope 1 and 2 emissions 88% from FY20 by FY26.",
         "s": [
-          3
+          2
         ]
       },
       {
         "t": "Phased out underwriting thermal coal and oil and gas by 2025, and plans to stop directly investing in oil and gas by 2040.",
         "s": [
-          2
-        ]
-      },
-      {
-        "t": "Bought or generated 89% renewable electricity in FY25.",
-        "s": [
-          6
+          1
         ]
       }
     ]
@@ -62,22 +54,14 @@
     {
       "t": "Fossil fuel exposure is less than 0.5% of its insurance and shareholder investment assets.",
       "s": [
-        2
-      ]
-    },
-    {
-      "t": "Held $947 million in low-carbon investments in FY25.",
-      "s": [
-        6
+        1
       ]
     }
   ],
   "concerns": [
     {
-      "t": "More than 90% of its emissions come from underwriting and investments.",
-      "s": [
-        5
-      ]
+      "t": "Like other insurers, most of its emissions are likely to sit in what it insures and invests in rather than its own operations.",
+      "basis": "assessment"
     }
   ],
   "governance": {
@@ -90,12 +74,6 @@
     13
   ],
   "references": [
-    {
-      "author": "Suncorp Group",
-      "year": "n.d.",
-      "title": "Responsible underwriting, lending and investing",
-      "url": "https://suncorpgroup.com.au/corporate-responsibility/sustainable-growth/responsible-banking-insurance-investing"
-    },
     {
       "author": "Insurance Business",
       "year": "2020",
@@ -113,18 +91,6 @@
       "year": "n.d.",
       "title": "Suncorp accelerates net-zero ambition",
       "url": "https://www.suncorpgroup.com.au/news/news/suncorp-accelerates-net-zero-ambition"
-    },
-    {
-      "author": "Suncorp Group",
-      "year": "n.d.",
-      "title": "Suncorp supports the ICA Climate Change Roadmap",
-      "url": "https://www.suncorpgroup.com.au/news/news/ICA-Climate-Change-Roadmap"
-    },
-    {
-      "author": "Suncorp Group",
-      "year": "2025",
-      "title": "Independent limited assurance opinion FY25",
-      "url": "https://www.suncorpgroup.com.au/uploads/Independent-Limited-Assurance-Opinion-Final.pdf"
     }
   ]
 }
