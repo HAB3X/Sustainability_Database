@@ -11,34 +11,79 @@
   "employees": "Not disclosed",
   "website": "https://espireclothing.com.au",
   "last_reviewed": "6 September 2025",
-  "summary": "An Australian-made label stitching basics in regional Victoria, with strong circular and traceability messaging. The story is good, but it is told through product descriptions rather than data, targets or audits.",
+  "summary": {
+    "t": "An Australian-made label stitching basics in regional Victoria, with strong circular and traceability messaging. The story is good, but it is told through product descriptions rather than data, targets or audits.",
+    "s": [
+      1,
+      2
+    ]
+  },
   "does": "Makes shirts, linen pieces, hoodies and trackwear, woven and dyed in Melbourne and sewn in Bright and Mansfield. Its zero-waste line, The Bad Batch, uses off-cuts and misprints.",
   "flags": [],
   "climate": {
     "target": "Not yet recorded",
     "points": [
-      "Product pages explain fibre choice, water use and transport distances, but no totals are published."
+      {
+        "t": "Explains fibre choice, water use and transport distances, but publishes no totals.",
+        "basis": "assessment"
+      }
     ]
   },
   "strengths": [
-    "On-shore manufacturing in regional Victoria.",
-    "Names fibre sources (Good Earth Cotton, Bendigo wool, Belgian linen).",
-    "Zero-waste Bad Batch line uses off-cuts.",
-    "Acknowledges Traditional Custodians and commits to local communities."
+    {
+      "t": "On-shore manufacturing in regional Victoria.",
+      "s": [
+        1,
+        4
+      ]
+    },
+    {
+      "t": "Names fibre sources (Good Earth Cotton, Bendigo wool, Belgian linen).",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Zero-waste Bad Batch line uses off-cuts.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Acknowledges Traditional Custodians and commits to local communities.",
+      "s": [
+        1
+      ]
+    }
   ],
   "concerns": [
-    "No sustainability report, targets or key performance data.",
-    "Traceability claims are self-reported, with no audits or certifications.",
-    "Circularity claims lack outcomes such as take-back or recycling volumes."
+    {
+      "t": "No sustainability report, targets or key performance data.",
+      "basis": "assessment"
+    },
+    {
+      "t": "Traceability claims are self-reported, with no audits or certifications.",
+      "basis": "assessment"
+    },
+    {
+      "t": "Circularity claims lack outcomes such as take-back or recycling volumes.",
+      "basis": "assessment"
+    }
   ],
   "governance": {
     "iss": null,
     "points": [
-      "Small private brand; no formal ESG report or third-party rating."
+      {
+        "t": "Small private brand; no formal ESG report or third-party rating.",
+        "basis": "assessment"
+      }
     ]
   },
   "people": [
-    "No diversity or gender balance data disclosed."
+    {
+      "t": "No diversity or gender balance data disclosed.",
+      "basis": "assessment"
+    }
   ],
   "sdgs": [
     8,

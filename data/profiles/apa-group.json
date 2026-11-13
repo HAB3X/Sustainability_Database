@@ -1,54 +1,214 @@
 {
   "slug": "apa-group",
-  "old_urls": ["businesses/Infrastructure_&_Industry/apa.html", "businesses/Infrastructure_&_Industry/APA.HTML"],
+  "old_urls": [
+    "businesses/Infrastructure_&_Industry/apa.html",
+    "businesses/Infrastructure_&_Industry/APA.HTML"
+  ],
   "headquarters": "Sydney, NSW",
   "founded": "",
-  "employees": "",
+  "employees": "About 2,800 (2025)",
   "website": "https://www.apa.com.au",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "Australia's largest gas pipeline owner, moving gas to power stations, industry and homes, with a growing electricity transmission and renewables business. Its climate targets cover its own operations, but plans for new pipelines from the Beetaloo Basin could add emissions several times larger than the cuts it has promised.", "s": [1, 3, 4]},
-  "does": {"t": "Owns and operates about 15,000 km of gas transmission pipelines, gas distribution networks, gas power stations, high-voltage electricity transmission, and solar, wind and battery assets.", "s": [2]},
+  "summary": {
+    "t": "Australia's largest gas pipeline owner, moving gas to power stations, industry and homes, with a growing electricity transmission and renewables business. Its climate targets cover its own operations, but plans for new pipelines from the Beetaloo Basin could add emissions several times larger than the cuts it has promised.",
+    "s": [
+      1,
+      3,
+      4
+    ]
+  },
+  "does": {
+    "t": "Owns and operates about 15,000 km of gas transmission pipelines, gas distribution networks, gas power stations, high-voltage electricity transmission, and solar, wind and battery assets.",
+    "s": [
+      2
+    ]
+  },
   "flags": [
-    {"label": "Oil and gas", "level": "high", "note": "Gas transmission, distribution, storage and gas-fired power; plans for Beetaloo Basin pipelines", "s": [3, 4]}
+    {
+      "label": "Oil and gas",
+      "level": "high",
+      "note": "Gas transmission, distribution, storage and gas-fired power; plans for Beetaloo Basin pipelines",
+      "s": [
+        3,
+        4
+      ]
+    }
   ],
   "rating": {
-    "climate": "D", "environment": "C", "social": "C", "governance": "B",
-    "why": {"t": "Has a climate plan with interim targets and links executive pay to climate performance, but its targets exclude customer emissions and it is backing new gas basin development. Governance is strong.", "s": [1, 5]}
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Has a climate plan with interim targets and links executive pay to climate performance, but its targets exclude customer emissions and it is backing new gas basin development. Governance is strong.",
+      "s": [
+        1,
+        5
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Net zero operational (scope 1 and 2) emissions by 2050; 30% cut in gas infrastructure emissions by 2030; net zero power generation and transmission by 2040", "s": [1, 5]},
+    "target": {
+      "t": "Net zero operational (scope 1 and 2) emissions by 2050; 30% cut in gas infrastructure emissions by 2030; net zero power generation and transmission by 2040",
+      "s": [
+        1,
+        5
+      ]
+    },
     "points": [
-      {"t": "Cut gas infrastructure emissions 6.5% gross and 13.3% net (including offsets) since FY21.", "s": [6]},
-      {"t": "Retired 32,008 offsets in FY24 using REDD+ and IFM methods, whose real abatement has been questioned by academic research.", "s": [3]},
-      {"t": "Estimated costs of its emissions cuts to 2030 rose by 58% to 66% compared with its 2022 plan.", "s": [3]},
-      {"t": "Has only an ambition, not a target, for scope 3 net zero.", "s": [1]}
+      {
+        "t": "Cut gas infrastructure emissions 6.5% gross and 13.3% net (including offsets) since FY21.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Retired 32,008 offsets in FY24 using REDD+ and IFM methods, whose real abatement has been questioned by academic research.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Estimated costs of its emissions cuts to 2030 rose by 58% to 66% compared with its 2022 plan.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Has only an ambition, not a target, for scope 3 net zero.",
+        "s": [
+          1
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Executive pay is linked to climate-related performance.", "s": [5]},
-    {"t": "Cut emissions intensity of its power generation by 11.6% through renewable investment.", "s": [7]},
-    {"t": "Investing in electricity transmission that supports renewable energy.", "s": [2]},
-    {"t": "Strong ISS governance scores on audit, shareholder rights and pay.", "s": []}
+    {
+      "t": "Executive pay is linked to climate-related performance.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Cut emissions intensity of its power generation by 11.6% through renewable investment.",
+      "s": [
+        7
+      ]
+    },
+    {
+      "t": "Investing in electricity transmission that supports renewable energy.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Strong ISS governance scores on audit, shareholder rights and pay.",
+      "s": [
+        9
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Proposed Beetaloo Basin pipelines could enable emissions that would cancel out its 2030 gas target nearly three times over.", "s": [4]},
-    {"t": "10.2% of votes opposed its 2025 climate plan; 15.7% backed a shareholder call to disclose Beetaloo emissions.", "s": [8]},
-    {"t": "Long-lived gas assets face stranded asset risk as Australia decarbonises.", "s": [2]}
+    {
+      "t": "Proposed Beetaloo Basin pipelines could enable emissions that would cancel out its 2030 gas target nearly three times over.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "10.2% of votes opposed its 2025 climate plan; 15.7% backed a shareholder call to disclose Beetaloo emissions.",
+      "s": [
+        8
+      ]
+    },
+    {
+      "t": "Long-lived gas assets face stranded asset risk as Australia decarbonises.",
+      "s": [
+        2
+      ]
+    }
   ],
   "governance": {
-    "iss": {"overall": 2, "audit": 1, "board": 4, "shareholder_rights": 1, "compensation": 1, "date": "1 November 2025"},
-    "points": [{"t": "Shareholders vote on its climate transition plan.", "s": [7]}]
+    "iss": {
+      "overall": 2,
+      "audit": 1,
+      "board": 4,
+      "shareholder_rights": 1,
+      "compensation": 1,
+      "date": "1 November 2025",
+      "s": [
+        9
+      ]
+    },
+    "points": [
+      {
+        "t": "Shareholders vote on its climate transition plan.",
+        "s": [
+          7
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [7, 9, 13],
+  "sdgs": [
+    7,
+    9,
+    13
+  ],
   "references": [
-    {"author": "APA Group", "year": "n.d.", "title": "Climate and net zero", "url": "https://www.apa.com.au/sustainability/climate"},
-    {"author": "APA Group", "year": "n.d.", "title": "Company information", "url": "https://www.apa.com.au"},
-    {"author": "Principles for Responsible Investment", "year": "2025", "title": "APA Group: Climate risk safeguarding shareholder resolution", "url": "https://collaborate.unpri.org/group/34891/home"},
-    {"author": "Principles for Responsible Investment", "year": "2024", "title": "APA Group: Report analysing capital expenditure against climate commitments", "url": "https://collaborate.unpri.org/group/27166/home"},
-    {"author": "Australian Associated Press", "year": "2022", "title": "Gas influencer sets 2030 emissions targets", "url": "https://www.inkl.com/news/gas-influencer-sets-2030-emissions-targets"},
-    {"author": "APA Group", "year": "2025, August 20", "title": "APA releases 2025 climate transition plan", "url": "https://www.apa.com.au/news/asx-and-media-releases/apa-releases-2025-climate-transition-plan"},
-    {"author": "APA Group", "year": "2025", "title": "2025 APA annual meeting speeches", "url": "https://www.apa.com.au/news/asx-and-media-releases/2025-apa-annual-meeting-speeches"},
-    {"author": "Market Forces", "year": "2025", "title": "APA Group AGM vote results", "url": "https://www.marketforces.org.au/?p=81427"}
+    {
+      "author": "APA Group",
+      "year": "n.d.",
+      "title": "Climate and net zero",
+      "url": "https://www.apa.com.au/sustainability/climate"
+    },
+    {
+      "author": "APA Group",
+      "year": "n.d.",
+      "title": "Company information",
+      "url": "https://www.apa.com.au"
+    },
+    {
+      "author": "Principles for Responsible Investment",
+      "year": "2025",
+      "title": "APA Group: Climate risk safeguarding shareholder resolution",
+      "url": "https://collaborate.unpri.org/group/34891/home"
+    },
+    {
+      "author": "Principles for Responsible Investment",
+      "year": "2024",
+      "title": "APA Group: Report analysing capital expenditure against climate commitments",
+      "url": "https://collaborate.unpri.org/group/27166/home"
+    },
+    {
+      "author": "Australian Associated Press",
+      "year": "2022",
+      "title": "Gas influencer sets 2030 emissions targets",
+      "url": "https://www.inkl.com/news/gas-influencer-sets-2030-emissions-targets"
+    },
+    {
+      "author": "APA Group",
+      "year": "2025, August 20",
+      "title": "APA releases 2025 climate transition plan",
+      "url": "https://www.apa.com.au/news/asx-and-media-releases/apa-releases-2025-climate-transition-plan"
+    },
+    {
+      "author": "APA Group",
+      "year": "2025",
+      "title": "2025 APA annual meeting speeches",
+      "url": "https://www.apa.com.au/news/asx-and-media-releases/2025-apa-annual-meeting-speeches"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2025",
+      "title": "APA Group AGM vote results",
+      "url": "https://www.marketforces.org.au/?p=81427"
+    },
+    {
+      "author": "Institutional Shareholder Services",
+      "year": "2025",
+      "title": "Governance QualityScore: APA (as shown on Yahoo Finance company profile)",
+      "url": "https://finance.yahoo.com/quote/APA.AX/profile/"
+    }
   ]
 }

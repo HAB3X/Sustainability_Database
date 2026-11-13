@@ -2,7 +2,7 @@
   "slug": "commonwealth-bank-of-australia",
   "headquarters": "Sydney, NSW",
   "founded": "1911",
-  "employees": "",
+  "employees": "More than 37,000 full-time equivalent in Australia (June 2025)",
   "website": "https://www.commbank.com.au",
   "last_reviewed": "13 November 2026",
   "summary": {
@@ -115,12 +115,7 @@
   ],
   "governance": {
     "iss": null,
-    "points": [
-      {
-        "t": "Regulated by APRA and ASIC.",
-        "s": []
-      }
-    ]
+    "points": []
   },
   "people": [],
   "sdgs": [

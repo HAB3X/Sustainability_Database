@@ -2,55 +2,222 @@
   "slug": "bhp-group",
   "headquarters": "Melbourne, VIC",
   "founded": "1885",
-  "employees": "",
+  "employees": "About 40,600, plus about 50,000 contractors (June 2025)",
   "website": "https://www.bhp.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "Australia's largest company and one of the world's biggest miners, producing iron ore, copper, steelmaking coal and potash. Its customers' use of its products creates over 400 million tonnes of emissions a year, it has scaled back decarbonisation projects, and a UK court found it liable for the 2015 Fundão dam collapse in Brazil that killed 19 people.", "s": [1, 2, 4]},
-  "does": {"t": "Mines iron ore in Western Australia, copper in Australia and South America, and steelmaking (coking) coal in Queensland, and runs the New South Wales Energy Coal operation. It is also developing a potash mine in Canada.", "s": [1, 6]},
+  "summary": {
+    "t": "Australia's largest company and one of the world's biggest miners, producing iron ore, copper, steelmaking coal and potash. Its customers' use of its products creates over 400 million tonnes of emissions a year, it has scaled back decarbonisation projects, and a UK court found it liable for the 2015 Fundão dam collapse in Brazil that killed 19 people.",
+    "s": [
+      1,
+      2,
+      4
+    ]
+  },
+  "does": {
+    "t": "Mines iron ore in Western Australia, copper in Australia and South America, and steelmaking (coking) coal in Queensland, and runs the New South Wales Energy Coal operation. It is also developing a potash mine in Canada.",
+    "s": [
+      1,
+      6
+    ]
+  },
   "flags": [
-    {"label": "Thermal coal", "level": "medium", "note": "New South Wales Energy Coal; burning energy coal makes up about 10% of BHP's scope 3 emissions", "s": [1]},
-    {"label": "Land and biodiversity", "level": "high", "note": "2015 Fundão tailings dam collapse polluted about 670 km of river; BHP found liable by the English High Court", "s": [4, 5]},
-    {"label": "Human rights and labour", "level": "medium", "note": "Hundreds of thousands of people affected by the Fundão disaster are still pursuing compensation", "s": [4, 5]}
+    {
+      "label": "Thermal coal",
+      "level": "medium",
+      "note": "New South Wales Energy Coal; burning energy coal makes up about 10% of BHP's scope 3 emissions",
+      "s": [
+        1
+      ]
+    },
+    {
+      "label": "Land and biodiversity",
+      "level": "high",
+      "note": "2015 Fundão tailings dam collapse polluted about 670 km of river; BHP found liable by the English High Court",
+      "s": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "Human rights and labour",
+      "level": "medium",
+      "note": "Hundreds of thousands of people affected by the Fundão disaster are still pursuing compensation",
+      "s": [
+        4,
+        5
+      ]
+    }
   ],
   "rating": {
-    "climate": "D", "environment": "E", "social": "D", "governance": "C",
-    "why": {"t": "Has cut operational emissions by a third, but value chain emissions keep rising, key decarbonisation projects have been shelved, and a court found BHP liable for one of the worst mining disasters in history.", "s": [1, 2, 4]}
+    "climate": "D",
+    "environment": "E",
+    "social": "D",
+    "governance": "C",
+    "why": {
+      "t": "Has cut operational emissions by a third, but value chain emissions keep rising, key decarbonisation projects have been shelved, and a court found BHP liable for one of the worst mining disasters in history.",
+      "s": [
+        1,
+        2,
+        4
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Net zero operational (scope 1 and 2) emissions by 2050 and a goal of net zero scope 3 by 2050, which BHP says is uncertain", "s": [1, 3]},
+    "target": {
+      "t": "Net zero operational (scope 1 and 2) emissions by 2050 and a goal of net zero scope 3 by 2050, which BHP says is uncertain",
+      "s": [
+        1,
+        3
+      ]
+    },
     "points": [
-      {"t": "Reported 9.4 million tonnes CO2e of scope 1 and 2 emissions in FY2026, 33% below its FY2020 baseline on an adjusted basis but 1% higher than FY2025.", "s": [1]},
-      {"t": "Scope 3 emissions reached 429 million tonnes in FY2026, 85% of it from customers processing its iron ore and steelmaking coal.", "s": [1]},
-      {"t": "Postponed a board-approved solar and battery project and a 500 MW renewables project in the Pilbara, and dropped plans for a low-emissions iron ore processing plant.", "s": [2]},
-      {"t": "Relies on carbon capture for steelmaking, which has no commercial blast-furnace plant anywhere in the world, according to IEEFA.", "s": [7]},
-      {"t": "Expects to need 3 to 5 million carbon credits for residual emissions.", "s": [1]}
+      {
+        "t": "Reported 9.4 million tonnes CO2e of scope 1 and 2 emissions in FY2026, 33% below its FY2020 baseline on an adjusted basis but 1% higher than FY2025.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Scope 3 emissions reached 429 million tonnes in FY2026, 85% of it from customers processing its iron ore and steelmaking coal.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Postponed a board-approved solar and battery project and a 500 MW renewables project in the Pilbara, and dropped plans for a low-emissions iron ore processing plant.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Relies on carbon capture for steelmaking, which has no commercial blast-furnace plant anywhere in the world, according to IEEFA.",
+        "s": [
+          7
+        ]
+      },
+      {
+        "t": "Expects to need 3 to 5 million carbon credits for residual emissions.",
+        "s": [
+          1
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Long track record of meeting operational emissions targets since the 1990s.", "s": [3]},
-    {"t": "Large copper business supplies a key metal for electrification.", "s": [6]},
-    {"t": "Publishes detailed climate disclosures and its climate policy advocacy positions.", "s": [3, 8]}
+    {
+      "t": "Long track record of meeting operational emissions targets since the 1990s.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Large copper business supplies a key metal for electrification.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Publishes detailed climate disclosures and its climate policy advocacy positions.",
+      "s": [
+        3,
+        8
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Found liable in November 2025 by the English High Court for the Fundão dam collapse; BHP is appealing and a damages trial was set for October 2026.", "s": [4, 5]},
-    {"t": "Scope 3 emissions are about 45 times its operational emissions and still rising.", "s": [1]},
-    {"t": "Scaled back renewable energy and low-emissions iron projects, according to leaked internal documents.", "s": [2]},
-    {"t": "Methane makes up 12% of its operational emissions, mostly from coal mines.", "s": [1]}
+    {
+      "t": "Found liable in November 2025 by the English High Court for the Fundão dam collapse; BHP is appealing and a damages trial was set for October 2026.",
+      "s": [
+        4,
+        5
+      ]
+    },
+    {
+      "t": "Scope 3 emissions are about 45 times its operational emissions and still rising.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Scaled back renewable energy and low-emissions iron projects, according to leaked internal documents.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Methane makes up 12% of its operational emissions, mostly from coal mines.",
+      "s": [
+        1
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "Brandon Craig became chief executive on 1 July 2026.", "s": [7]}]
+    "points": [
+      {
+        "t": "Brandon Craig became chief executive on 1 July 2026.",
+        "s": [
+          7
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [6, 8, 12, 13, 15],
+  "sdgs": [
+    6,
+    8,
+    12,
+    13,
+    15
+  ],
   "references": [
-    {"author": "CarbonCredits.com", "year": "2026", "title": "BHP profit soars 30% while emissions rise, targets net zero with up to 5M carbon credits", "url": "https://carboncredits.com/?p=46983"},
-    {"author": "GMK Center", "year": "2026, May 26", "title": "BHP is likely slowing its climate strategy (citing Bloomberg, The Guardian and Four Corners)", "url": "https://gmk.center/?p=124083"},
-    {"author": "BHP", "year": "2024", "title": "Climate transition action plan 2024", "url": "https://www.bhp.com/ctap2024"},
-    {"author": "Coutinho, C.", "year": "2025, November 14", "title": "BHP liable for Brazil dam disaster, UK court rules. Australian Mining Review", "url": "https://australianminingreview.com.au/news/bhp-liable-for-brazil-dam-disaster-uk-court-rules/"},
-    {"author": "Linklaters", "year": "2025", "title": "English court finds BHP liable for Brazilian dam collapse", "url": "https://sustainablefutures.linklaters.com/post/102lw9m/english-court-finds-bhp-liable-for-brazilian-dam-collapse"},
-    {"author": "BHP", "year": "2026", "title": "Annual report 2026: Operating and financial review", "url": "https://www.bhp.com/AR2026_OFR6"},
-    {"author": "GMK Center", "year": "2026, June 27", "title": "BHP needs to review its ineffective decarbonisation strategy: IEEFA", "url": "https://gmk.center/en/news/bhp-needs-to-review-its-ineffective-decarbonisation-strategy-ieefa/"},
-    {"author": "BHP", "year": "2026", "title": "Direct climate policy advocacy", "url": "https://www.bhp.com/-/media/project/bhp1ip/bhp-com-en/documents/sustainability/2026/260722_directclimatepolicyadvocacy.pdf"}
+    {
+      "author": "CarbonCredits.com",
+      "year": "2026",
+      "title": "BHP profit soars 30% while emissions rise, targets net zero with up to 5M carbon credits",
+      "url": "https://carboncredits.com/?p=46983"
+    },
+    {
+      "author": "GMK Center",
+      "year": "2026, May 26",
+      "title": "BHP is likely slowing its climate strategy (citing Bloomberg, The Guardian and Four Corners)",
+      "url": "https://gmk.center/?p=124083"
+    },
+    {
+      "author": "BHP",
+      "year": "2024",
+      "title": "Climate transition action plan 2024",
+      "url": "https://www.bhp.com/ctap2024"
+    },
+    {
+      "author": "Coutinho, C.",
+      "year": "2025, November 14",
+      "title": "BHP liable for Brazil dam disaster, UK court rules. Australian Mining Review",
+      "url": "https://australianminingreview.com.au/news/bhp-liable-for-brazil-dam-disaster-uk-court-rules/"
+    },
+    {
+      "author": "Linklaters",
+      "year": "2025",
+      "title": "English court finds BHP liable for Brazilian dam collapse",
+      "url": "https://sustainablefutures.linklaters.com/post/102lw9m/english-court-finds-bhp-liable-for-brazilian-dam-collapse"
+    },
+    {
+      "author": "BHP",
+      "year": "2026",
+      "title": "Annual report 2026: Operating and financial review",
+      "url": "https://www.bhp.com/AR2026_OFR6"
+    },
+    {
+      "author": "GMK Center",
+      "year": "2026, June 27",
+      "title": "BHP needs to review its ineffective decarbonisation strategy: IEEFA",
+      "url": "https://gmk.center/en/news/bhp-needs-to-review-its-ineffective-decarbonisation-strategy-ieefa/"
+    },
+    {
+      "author": "BHP",
+      "year": "2026",
+      "title": "Direct climate policy advocacy",
+      "url": "https://www.bhp.com/-/media/project/bhp1ip/bhp-com-en/documents/sustainability/2026/260722_directclimatepolicyadvocacy.pdf"
+    }
   ]
 }

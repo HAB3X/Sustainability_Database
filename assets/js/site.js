@@ -5,6 +5,44 @@
 
   var root = document.body.getAttribute("data-root") || "";
 
+  // Built-in icons, so they work even if the icon font fails to load.
+  var SUN = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/>' +
+    '<g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>';
+  var MOON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>';
+
+  // ---------- Sortable tables ----------
+  // Any table header with data-sort becomes a button that sorts by that column.
+  [].forEach.call(document.querySelectorAll("table.dir-table"), function (table) {
+    var body = table.tBodies[0];
+    [].forEach.call(table.querySelectorAll("th[data-sort]"), function (th) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = th.textContent;
+      th.textContent = "";
+      th.appendChild(b);
+      b.addEventListener("click", function () {
+        var key = th.getAttribute("data-sort");
+        var dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+        if (key === "grade" && !th.hasAttribute("aria-sort")) { dir = "descending"; }
+        [].forEach.call(table.querySelectorAll("th[data-sort]"), function (o) { o.removeAttribute("aria-sort"); });
+        th.setAttribute("aria-sort", dir);
+        var rows = [].slice.call(body.rows);
+        rows.sort(function (a, b2) {
+          var x = a.getAttribute("data-" + key) || "", y = b2.getAttribute("data-" + key) || "", d;
+          var byName = (a.getAttribute("data-name") || "").localeCompare(b2.getAttribute("data-name") || "");
+          if (key === "grade") {
+            x = +x; y = +y;
+            if (!x || !y) { return x === y ? byName : (x ? -1 : 1); } // unrated always last
+            d = x - y;
+          } else { d = x.localeCompare(y); }
+          if (!d) { return byName; }
+          return dir === "ascending" ? d : -d;
+        });
+        rows.forEach(function (r) { body.appendChild(r); });
+      });
+    });
+  });
+
   // ---------- Theme ----------
   // The page head picks the starting theme (saved choice, else the device setting).
   function setTheme(theme, save) {
@@ -15,8 +53,8 @@
     var btn = document.getElementById("theme-toggle");
     if (btn) {
       btn.innerHTML = theme === "dark"
-        ? '<i class="fas fa-sun" aria-hidden="true"></i><span class="sr-only"> Light mode</span>'
-        : '<i class="fas fa-moon" aria-hidden="true"></i><span class="sr-only"> Dark mode</span>';
+        ? SUN + '<span class="sr-only"> Light mode</span>'
+        : MOON + '<span class="sr-only"> Dark mode</span>';
       btn.setAttribute("title", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
     }
   }
@@ -88,6 +126,8 @@
       .sort(function (a, b) { return b.s - a.s || a.page.title.localeCompare(b.page.title); })
       .slice(0, 12);
 
+    var status = document.getElementById("search-status");
+    if (status) { status.textContent = matches.length ? matches.length + " results" : "No results found"; }
     if (matches.length === 0) {
       var none = document.createElement("li");
       none.className = "no-results";
@@ -102,6 +142,15 @@
       a.href = root + m.page.url;
       var title = document.createElement("span");
       title.textContent = m.page.title;
+      if (m.page.grade) {
+        var g = document.createElement("span");
+        g.className = "grade small grade-" + m.page.grade.toLowerCase();
+        g.textContent = m.page.grade;
+        g.setAttribute("aria-label", "rated " + m.page.grade);
+        g.style.marginRight = "0.5rem";
+        g.style.verticalAlign = "-6px";
+        a.appendChild(g);
+      }
       var meta = document.createElement("span");
       meta.className = "result-meta";
       meta.textContent = [m.page.type, m.page.sector].filter(Boolean).join(" · ");

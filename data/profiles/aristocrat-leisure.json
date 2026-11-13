@@ -1,48 +1,190 @@
 {
   "slug": "aristocrat-leisure",
-  "old_urls": ["businesses/Gambling_&_Gaming/all.html", "businesses/Gambling_&_Gaming/ALL.HTML"],
+  "old_urls": [
+    "businesses/Gambling_&_Gaming/all.html",
+    "businesses/Gambling_&_Gaming/ALL.HTML"
+  ],
   "headquarters": "North Ryde, Sydney, NSW",
   "founded": "1953",
   "employees": "About 7,400",
   "website": "https://www.aristocrat.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "One of the world's biggest makers of poker machines and a major publisher of social casino mobile games. Its environmental footprint is modest; the main issue is social harm, because its products are closely linked to gambling addiction and financial loss.", "s": [1, 2]},
-  "does": {"t": "Designs and builds electronic gaming machines and casino systems, publishes free-to-play social casino apps that earn money from in-app purchases, and supplies online real-money gambling technology through its NeoGames acquisition.", "s": [2, 3]},
+  "summary": {
+    "t": "One of the world's biggest makers of poker machines and a major publisher of social casino mobile games. Its environmental footprint is modest; the main issue is social harm, because its products are closely linked to gambling addiction and financial loss.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": {
+    "t": "Designs and builds electronic gaming machines and casino systems, publishes free-to-play social casino apps that earn money from in-app purchases, and supplies online real-money gambling technology through its NeoGames acquisition.",
+    "s": [
+      2,
+      3
+    ]
+  },
   "flags": [
-    {"label": "Gambling", "level": "high", "note": "Poker machines, casino systems, social casino games and online gambling technology", "s": [2]}
+    {
+      "label": "Gambling",
+      "level": "high",
+      "note": "Poker machines, casino systems, social casino games and online gambling technology",
+      "s": [
+        2
+      ]
+    }
   ],
   "rating": {
-    "climate": "C", "environment": "B", "social": "E", "governance": "C",
-    "why": {"t": "Its core products cause well-documented gambling harm, which outweighs a modest environmental footprint and improving sustainability reporting. Operational emissions rose after its baseline year.", "s": [1, 4]}
+    "climate": "C",
+    "environment": "B",
+    "social": "E",
+    "governance": "C",
+    "why": {
+      "t": "Its core products cause well-documented gambling harm, which outweighs a modest environmental footprint and improving sustainability reporting. Operational emissions rose after its baseline year.",
+      "s": [
+        1,
+        4
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Cut scope 1 and 2 emissions 55% by 2033 and 90% by 2050, and scope 3 emissions 90% by 2050 (from 2022)", "s": [4]},
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 55% by 2033 and 90% by 2050, and scope 3 emissions 90% by 2050 (from 2022)",
+      "s": [
+        4
+      ]
+    },
     "points": [
-      {"t": "Scope 1 and 2 emissions were 23% above the 2022 baseline in 2023.", "s": [4]},
-      {"t": "Value chain (scope 3) emissions are far larger, at about 788,000 tonnes CO2e in 2022.", "s": [4]}
+      {
+        "t": "Scope 1 and 2 emissions were 23% above the 2022 baseline in 2023.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Value chain (scope 3) emissions are far larger, at about 788,000 tonnes CO2e in 2022.",
+        "s": [
+          4
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Publishes an annual sustainability report and, from FY25, a sustainability databook.", "s": [1]},
-    {"t": "Has a dedicated 'Empowering Safer Play' strategy pillar.", "s": [1]},
-    {"t": "Low environmental impact compared with heavy industry.", "s": [4]}
+    {
+      "t": "Publishes an annual sustainability report and, from FY25, a sustainability databook.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Has a dedicated 'Empowering Safer Play' strategy pillar.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Low environmental impact compared with heavy industry.",
+      "s": [
+        4
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Poker machines are strongly linked to problem gambling, especially for vulnerable people.", "s": []},
-    {"t": "Social casino apps use virtual currency and variable rewards that encourage heavy spending without being regulated as gambling.", "s": []},
-    {"t": "Operational emissions rose rather than fell after its baseline year.", "s": [4]},
-    {"t": "Very weak ISS score on shareholder rights (10).", "s": []}
+    {
+      "t": "Poker machines cause widespread harm: a 2023 national study found 87% of regular pokies gamblers surveyed were experiencing harm.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Social casino apps use virtual currency and variable rewards that encourage heavy spending without being regulated as gambling.",
+      "basis": "assessment"
+    },
+    {
+      "t": "A 2018 court case alleged one of its machines was designed to make losses look like wins.",
+      "s": [
+        7
+      ]
+    },
+    {
+      "t": "Operational emissions rose rather than fell after its baseline year.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Very weak ISS score on shareholder rights (10).",
+      "s": [
+        5
+      ]
+    }
   ],
   "governance": {
-    "iss": {"overall": 5, "audit": 6, "board": 5, "shareholder_rights": 10, "compensation": 3, "date": "1 November 2025"},
-    "points": [{"t": "Faces growing regulation of gambling advertising, machines and game mechanics in many markets.", "s": []}]
+    "iss": {
+      "overall": 5,
+      "audit": 6,
+      "board": 5,
+      "shareholder_rights": 10,
+      "compensation": 3,
+      "date": "1 November 2025",
+      "s": [
+        5
+      ]
+    },
+    "points": [
+      {
+        "t": "Faces growing regulation of gambling advertising, machines and game mechanics in many markets.",
+        "s": [],
+        "basis": "assessment"
+      }
+    ]
   },
   "people": [],
-  "sdgs": [3, 8],
+  "sdgs": [
+    3,
+    8
+  ],
   "references": [
-    {"author": "Aristocrat Leisure Limited", "year": "2025, December 2", "title": "Aristocrat releases FY25 sustainability report", "url": "https://aristocratleisurelimited.gcs-web.com/static-files/a32f55c3-022c-41e9-8fd5-6d121e15b075"},
-    {"author": "Aristocrat Leisure Limited", "year": "n.d.", "title": "Corporate information", "url": "https://www.aristocrat.com"},
-    {"author": "SustainabilityReports.com", "year": "2024", "title": "Aristocrat Leisure Ltd 2024 sustainability report", "url": "https://www.sustainabilityreports.com/aristocrat-leisure/2024/sustainability-report"},
-    {"author": "Tracenable", "year": "2025", "title": "Aristocrat Leisure: Climate targets", "url": "https://tracenable.com/company/aristocrat-leisure/climate-targets"}
+    {
+      "author": "Aristocrat Leisure Limited",
+      "year": "2025, December 2",
+      "title": "Aristocrat releases FY25 sustainability report",
+      "url": "https://aristocratleisurelimited.gcs-web.com/static-files/a32f55c3-022c-41e9-8fd5-6d121e15b075"
+    },
+    {
+      "author": "Aristocrat Leisure Limited",
+      "year": "n.d.",
+      "title": "Corporate information",
+      "url": "https://www.aristocrat.com"
+    },
+    {
+      "author": "SustainabilityReports.com",
+      "year": "2024",
+      "title": "Aristocrat Leisure Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/aristocrat-leisure/2024/sustainability-report"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Aristocrat Leisure: Climate targets",
+      "url": "https://tracenable.com/company/aristocrat-leisure/climate-targets"
+    },
+    {
+      "author": "Institutional Shareholder Services",
+      "year": "2025",
+      "title": "Governance QualityScore: ALL (as shown on Yahoo Finance company profile)",
+      "url": "https://finance.yahoo.com/quote/ALL.AX/profile/"
+    },
+    {
+      "author": "Australian Institute of Family Studies",
+      "year": "2024",
+      "title": "New research shows stronger interventions for pokies gamblers needed",
+      "url": "https://aifs.gov.au/media/new-research-shows-stronger-interventions-pokies-gamblers-needed"
+    },
+    {
+      "author": "Australian Ethical",
+      "year": "n.d.",
+      "title": "Australia needs to kick its pokies addiction",
+      "url": "https://www.australianethical.com.au/blog/australia-needs-to-kick-its-pokies-addiction/"
+    }
   ]
 }

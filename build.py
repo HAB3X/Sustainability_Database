@@ -17,6 +17,19 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 YEAR = datetime.date.today().year
 SITE_NAME = "Sustainability Database"
+REPO = "HAB3X/Sustainability_Database"
+TODAY = datetime.date.today()
+STALE_DAYS = 365
+
+# data/site.json holds the public address. Set "custom_domain" (for example
+# "sustainabilitydatabase.org") once you own one, and the build writes the CNAME file.
+try:
+    SITE_CONFIG = json.load(open(os.path.join(DATA, "site.json"), encoding="utf-8"))
+except (OSError, ValueError):
+    SITE_CONFIG = {}
+CUSTOM_DOMAIN = (SITE_CONFIG.get("custom_domain") or "").strip()
+SITE_URL = (f"https://{CUSTOM_DOMAIN}/" if CUSTOM_DOMAIN else
+            SITE_CONFIG.get("url") or "https://hab3x.github.io/Sustainability_Database/")
 
 
 def list_date():
@@ -76,6 +89,24 @@ INDEX_NAMES = ("S&P/ASX 20", "S&P/ASX 50", "S&P/ASX 100", "S&P/ASX 200", "S&P/AS
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
+SEARCH_SVG = ('<svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">'
+              '<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>'
+              '<path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>')
+LEAF_SVG = ('<svg class="leaf-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">'
+            '<path fill="currentColor" d="M21 3C11 3 4 7.6 4 15c0 1.5.3 2.8.9 4L3 20.9 4.1 22l1.9-1.9c1.2.6 2.6.9 4 .9 7.4 0 11.6-6.6 11-18Z'
+            'M10 19.5c-.9 0-1.8-.2-2.6-.5 2.3-3 5.4-5.6 8.8-7.3-3.9 1-7.4 3.6-10 6.4-.4-.9-.7-1.9-.7-3 0-5.4 5-9.3 13-9.6.3 8.8-3.1 14-8.5 14Z"/></svg>')
+
+GRADE_NUM = {g: i + 1 for i, g in enumerate(GRADES)}  # E=1 ... A=5
+
+
+def parse_date(text):
+    for fmt in ("%d %B %Y", "%B %Y", "%Y-%m-%d"):
+        try:
+            return datetime.datetime.strptime((text or "").strip(), fmt).date()
+        except ValueError:
+            pass
+    return None
+
 
 def slugify(s):
     s = s.lower().replace("&", " and ")
@@ -123,6 +154,11 @@ try:
 except (OSError, ValueError):
     DETAILS = {}
 
+try:
+    NZX_DETAILS = json.load(open(os.path.join(DATA, "listings", "nzx_details.json"), encoding="utf-8"))
+except (OSError, ValueError):
+    NZX_DETAILS = {}
+
 companies = []
 for row in csv.DictReader(open(os.path.join(DATA, "listings", "companies.csv"), encoding="utf-8")):
     companies.append({
@@ -160,12 +196,14 @@ for path in sorted(glob.glob(os.path.join(DATA, "profiles", "*.json"))):
         if f["label"] not in FLAG_TYPES:
             raise SystemExit(f"{path}: unknown flag '{f['label']}'. Use one of: {', '.join(FLAG_TYPES)}")
     c["profile"] = p
+    c["profile_path"] = os.path.relpath(path, ROOT)
 
 for c in companies:
     d = DETAILS.get(c["asx"], {}) if c["asx"] else {}
+    n = NZX_DETAILS.get(c["nzx"], {}) if c["nzx"] else {}
     c["description"] = c.get("description") or d.get("description", "")
-    c["website"] = d.get("website", "")
-    c["hq"] = c.get("hq") or headquarters(d.get("address", ""))
+    c["website"] = d.get("website") or n.get("website", "")
+    c["hq"] = c.get("hq") or headquarters(d.get("address", "")) or n.get("headquarters", "")
     idx = d.get("indices") or []
     c["index"] = next((n for n in INDEX_NAMES if any(i == n or i.startswith(n + " ") for i in idx)), "")
 
@@ -198,6 +236,97 @@ for c in companies:
     c["rating"] = rating(c["profile"])
 
 
+# ---------------------------------------------------------------- checks
+# The build stops if a full profile breaks the house rules, so every page meets the same standard.
+
+MUST_CITE = ("summary",)
+CITED_LISTS = ("strengths", "concerns")
+
+
+def check_profile(c):
+    p, path, errs = c["profile"], c["profile_path"], []
+    if p.get("example"):
+        return errs
+    refs = p.get("references") or []
+    n_refs = len(refs) + len(exchange_refs_for_check(c))
+
+    def claim(item, where, required=True):
+        if isinstance(item, dict):
+            if not (item.get("t") or "").strip():
+                errs.append(f"{where}: empty text")
+            nums = item.get("s") or []
+            if item.get("basis") not in (None, "assessment"):
+                errs.append(f"{where}: basis must be 'assessment'")
+            if required and not nums and item.get("basis") != "assessment":
+                errs.append(f"{where}: no source numbers")
+            for n in nums:
+                if not isinstance(n, int) or not 1 <= n <= n_refs:
+                    errs.append(f"{where}: source [{n}] does not exist (there are {n_refs})")
+        elif required:
+            errs.append(f"{where}: needs a source, written as {{\"t\": text, \"s\": [numbers]}}")
+        elif not (item or "").strip():
+            errs.append(f"{where}: empty")
+
+    for key in ("summary", "does", "rating", "climate", "last_reviewed"):
+        if not p.get(key):
+            errs.append(f"missing '{key}'")
+    if not refs:
+        errs.append("no references")
+    for i, r in enumerate(refs, 1):
+        for k in ("author", "year", "title"):
+            if not r.get(k):
+                errs.append(f"reference [{i}]: missing '{k}'")
+    if p.get("summary"):
+        claim(p["summary"], "summary")
+    if p.get("does"):
+        claim(p["does"], "does", required=False)
+    r = p.get("rating") or {}
+    for k, label in PILLARS:
+        if r.get(k) not in GRADES:
+            errs.append(f"rating: '{k}' must be one of A, B, C, D, E")
+    if r:
+        claim(r.get("why"), "rating why")
+    clim = p.get("climate") or {}
+    if clim.get("target"):
+        claim(clim["target"], "climate target", required=False)
+    for i, item in enumerate(clim.get("points") or [], 1):
+        claim(item, f"climate point {i}")
+    for key in CITED_LISTS:
+        for i, item in enumerate(p.get(key) or [], 1):
+            claim(item, f"{key} {i}")
+    for i, item in enumerate(((p.get("governance") or {}).get("points") or []) + (p.get("people") or []), 1):
+        claim(item, f"people and governance point {i}")
+    for f in p.get("flags") or []:
+        if f.get("level") not in LEVEL:
+            errs.append(f"flag '{f['label']}': level must be high, medium or low")
+        if f.get("level") == "high" and not f.get("s"):
+            errs.append(f"flag '{f['label']}': high exposure needs a source")
+        for n in f.get("s") or []:
+            if not 1 <= n <= n_refs:
+                errs.append(f"flag '{f['label']}': source [{n}] does not exist")
+    if p.get("last_reviewed") and not parse_date(p["last_reviewed"]):
+        errs.append("last_reviewed must look like '13 November 2026'")
+    for n in p.get("sdgs") or []:
+        if n not in SDG_NAMES:
+            errs.append(f"SDG {n} does not exist")
+    return [f"{path}: {x}" for x in errs]
+
+
+def exchange_refs_for_check(c):
+    return [1 for x in (c["asx"], c["nzx"], c.get("other") and c.get("exchange_url")) if x]
+
+
+problems = [x for c in companies if c["profile"] for x in check_profile(c)]
+if problems:
+    raise SystemExit("Profile checks failed:\n  " + "\n  ".join(problems))
+
+for c in companies:
+    reviewed = parse_date((c["profile"] or {}).get("last_reviewed"))
+    c["reviewed"] = reviewed
+    c["stale"] = bool(c["profile"] and not c["profile"].get("example") and reviewed
+                      and (TODAY - reviewed).days > STALE_DAYS)
+
+
 def codes_text(c):
     parts = []
     if c["asx"]:
@@ -223,18 +352,19 @@ def listing_text(c):
 # ---------------------------------------------------------------- layout
 
 NAV = [("index.html", "Home"), ("directory.html", "Directory"), ("sectors/index.html", "Sectors"),
-       ("screens.html", "Screens"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
+       ("screens.html", "Screens"), ("compare.html", "Compare"), ("frameworks.html", "Frameworks"), ("about_us.html", "About")]
 
 
 def search_box(compact=False):
     return f"""<div class="search{' compact' if compact else ''}" role="search">
-  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+  {SEARCH_SVG}
   <input type="search" id="search-input" placeholder="Search companies, codes, sectors or flags like coal" aria-label="Search the database" autocomplete="off">
-  <ul class="search-results" id="search-results"></ul>
+  <ul class="search-results" id="search-results" aria-label="Search results"></ul>
+  <p class="sr-only" id="search-status" aria-live="polite"></p>
 </div>"""
 
 
-def page(rel, title, body, *, current="", description="", search=True):
+def page(rel, title, body, *, current="", description="", search=True, og_type="website"):
     depth = rel.count("/")
     root = "../" * depth
     nav = "".join(
@@ -248,28 +378,42 @@ def page(rel, title, body, *, current="", description="", search=True):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}{"" if title == SITE_NAME else " · " + SITE_NAME}</title>
   <meta name="description" content="{desc}">
+  <link rel="canonical" href="{SITE_URL}{"" if rel == "index.html" else rel}">
+  <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:site_name" content="{SITE_NAME}">
+  <meta property="og:type" content="{og_type}">
+  <meta property="og:title" content="{e(title)}">
+  <meta property="og:description" content="{desc}">
+  <meta property="og:url" content="{SITE_URL}{"" if rel == "index.html" else rel}">
+  <meta property="og:image" content="{SITE_URL}assets/og-image.png">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
   <script>try{{var t=localStorage.getItem("sd-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}}catch(_){{document.documentElement.setAttribute("data-theme","light")}}</script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="{root}assets/css/site.css">
 </head>
 <body data-root="{root}">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="{root}index.html"><i class="fas fa-leaf" aria-hidden="true"></i> {SITE_NAME}</a>
+      <a class="brand" href="{root}index.html">{LEAF_SVG} {SITE_NAME}</a>
       <nav class="site-nav" aria-label="Main">{nav}
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </div>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 {search_box(compact=True) if search else ""}
-{body}
+{body.replace('<i class="fas ', '<i aria-hidden="true" class="fas ')}
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; {YEAR} Sustainability Database Project. Independent, open source and free to use.</p>
       <p>Company lists from the ASX ({ASX_LIST_DATE}), NZX ({NZX_LIST_DATE}), PNGX and SPX ({PACIFIC_LIST_DATE}). Profiles are general information, not financial advice.
-        · <a href="https://github.com/HAB3X/Sustainability_Database">Source on GitHub</a></p>
+        · <a href="{root}about_us.html#downloads">Download the data</a> · <a href="https://github.com/{REPO}">Source on GitHub</a></p>
     </div>
   </footer>
   <script src="{root}assets/js/site.js"></script>
@@ -289,7 +433,8 @@ def cited(item):
     """A claim is either plain text or {"t": text, "s": [reference numbers]}."""
     if isinstance(item, dict):
         sup = "".join(f'<a class="cite" href="#ref-{n}" aria-label="Source {n}">[{n}]</a>' for n in item.get("s") or [])
-        return e(item.get("t")) + (f"<sup>{sup}</sup>" if sup else "")
+        tag = ' <span class="assessment" title="A judgement by this database, based on the evidence on this page">Our assessment</span>' if item.get("basis") == "assessment" else ""
+        return e(item.get("t")) + (f"<sup>{sup}</sup>" if sup else "") + tag
     return e(item)
 
 
@@ -303,11 +448,21 @@ def ul(items):
     return "<ul>" + "".join(f"<li>{cited(i)}</li>" for i in items) + "</ul>"
 
 
+def text_on(bg):
+    """Dark or white text, whichever is easier to read on this background."""
+    def lum(h):
+        c = [int(h.lstrip("#")[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+        c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    l = lum(bg)
+    return "#1d1d1f" if (l + 0.05) / (lum("#1d1d1f") + 0.05) > 1.05 / (l + 0.05) else "#fff"
+
+
 def sdg_list(nums):
     if not nums:
         return '<p class="missing">Not yet mapped.</p>'
     return '<ul class="sdg-list">' + "".join(
-        f'<li><span class="sdg-num" style="background:{SDG_COLOURS[n]}">{n}</span>'
+        f'<li><span class="sdg-num" style="background:{SDG_COLOURS[n]};color:{text_on(SDG_COLOURS[n])}">{n}</span>'
         f'<span><span class="sdg-name">{e(SDG_NAMES[n])}</span></span></li>' for n in nums) + "</ul>"
 
 
@@ -315,11 +470,19 @@ def grade_badge(grade, size=""):
     return f'<span class="grade grade-{grade.lower()} {size}" title="Rating {grade}">{grade}</span>'
 
 
-def reference(r, n):
+try:
+    LINKS = json.load(open(os.path.join(DATA, "link_report.json"), encoding="utf-8")).get("links", {})
+except (OSError, ValueError):
+    LINKS = {}
+
+
+def reference(r, n, status=None):
     year = r.get("year") or "n.d."
     url = r.get("url")
     link = f' <a href="{e(url)}" rel="noopener" target="_blank">{e(url)}</a>' if url else ""
-    return f'<li id="ref-{n}"><span class="ref-num">[{n}]</span> {e(r["author"])}. ({e(year)}). <i>{e(r["title"])}</i>.{link}</li>'
+    broken = (f' <span class="link-warn">This link was not working when checked on {e(status["checked"])}.</span>'
+              if status and status.get("state") == "broken" else "")
+    return f'<li id="ref-{n}"><span class="ref-num">[{n}]</span> {e(r["author"])}. ({e(year)}). <i>{e(r["title"])}</i>.{link}{broken}</li>'
 
 
 def exchange_refs(c):
@@ -352,6 +515,21 @@ def facts_list(facts):
 
 
 # ---------------------------------------------------------------- company pages
+
+def correction_link(c):
+    from urllib.parse import quote
+    title = f"Correction: {c['name']}"
+    body = (f"Page: {SITE_URL}companies/{c['slug']}.html\n\n"
+            "What is wrong or missing?\n\n\nSource (link to a report, article or filing):\n")
+    return (f"https://github.com/{REPO}/issues/new?title={quote(title)}&body={quote(body)}&labels=correction")
+
+
+def page_actions(c, root):
+    links = [f'<a href="{e(correction_link(c))}" rel="noopener" target="_blank">Suggest a correction</a>']
+    if c["rating"]:
+        links.insert(0, f'<a href="{root}compare.html?a={c["slug"]}">Compare with another company</a>')
+    return '<p class="page-actions">' + " · ".join(links) + "</p>"
+
 
 def company_page(c):
     rel = f"companies/{c['slug']}.html"
@@ -400,7 +578,8 @@ def company_page(c):
 <section class="card">
   <h2><i class="fas fa-book"></i> Sources</h2>
   <ul class="references">{"".join(reference(r, i + 1) for i, r in enumerate(exchange_refs(c)))}</ul>
-</section>"""
+</section>
+{page_actions(c, root)}"""
         return rel, page(rel, c["name"], body, description=(c["description"] or f"{c['name']} ({codes_text(c)}): sustainability profile.")[:300])
 
     iss = (p.get("governance") or {}).get("iss")
@@ -454,6 +633,9 @@ def company_page(c):
     gov_points = (p.get("governance") or {}).get("points") or []
     people = p.get("people") or []
     example_note = '<div class="notice"><i class="fas fa-triangle-exclamation"></i> This is a made-up example used to show the profile layout. It is not a real business.</div>' if p.get("example") else ""
+    if c["stale"]:
+        example_note += (f'<div class="notice"><i class="fas fa-clock"></i> This profile was last reviewed on {e(p["last_reviewed"])}, '
+                         f'more than a year ago. Some details may be out of date.</div>')
 
     body = f"""{heading}
 {example_note}
@@ -498,20 +680,26 @@ def company_page(c):
 </section>
 <section class="card" id="sources">
   <h2><i class="fas fa-book"></i> Sources</h2>
-  {'<ul class="references">' + "".join(reference(x, i + 1) for i, x in enumerate(all_refs)) + "</ul>" if all_refs else '<p class="missing">No sources (example profile).</p>'}
-</section>"""
-    return rel, page(rel, c["name"], body, description=plain(p["summary"])[:300])
+  {'<ul class="references">' + "".join(reference(x, i + 1, LINKS.get(x.get("url"))) for i, x in enumerate(all_refs)) + "</ul>" if all_refs else '<p class="missing">No sources (example profile).</p>'}
+</section>
+{page_actions(c, root)}"""
+    return rel, page(rel, c["name"], body, description=plain(p["summary"])[:300], og_type="article")
 
 
 # ---------------------------------------------------------------- lists
 
 INDEX_SHORT = {"S&P/ASX 20": "20", "S&P/ASX 50": "50", "S&P/ASX 100": "100", "S&P/ASX 200": "200", "S&P/ASX 300": "300"}
-TABLE_HEAD = '<thead><tr><th>Company</th><th>Code</th><th>Sector</th><th>Profile</th></tr></thead>'
+TABLE_HEAD = ('<thead><tr><th data-sort="name" aria-sort="ascending">Company</th><th>Code</th><th data-sort="sector">Sector</th>'
+              '<th data-sort="grade">Rating</th><th>Profile</th></tr></thead>')
+
+
+def rating_cell(c):
+    if c["profile"] and c["profile"].get("example"):
+        return '<span class="missing small-note">Example</span>'
+    return grade_badge(c["rating"]["overall"], "small") if c["rating"] else '<span class="missing small-note">Not rated</span>'
 
 
 def profile_cell(c):
-    if c["rating"]:
-        return f'{grade_badge(c["rating"]["overall"], "small")} <span class="badge no">Full</span>'
     return '<span class="badge no">Full</span>' if c["profile"] else '<span class="badge unknown">Basic</span>'
 
 
@@ -522,11 +710,11 @@ def company_rows(rows, root):
         out.append(
             f'<tr data-name="{e(c["name"].lower())} {e(c["asx"].lower())} {e(c["nzx"].lower())} {e(c.get("other", "").lower())}" '
             f'data-sector="{e(SECTOR[c["sector"]]["slug"])}" data-full="{1 if c["profile"] else 0}" data-flags="{flags}" '
-            f'data-index="{INDEX_SHORT.get(c["index"], "")}">'
+            f'data-index="{INDEX_SHORT.get(c["index"], "")}" data-grade="{GRADE_NUM[c["rating"]["overall"]] if c["rating"] and not c["profile"].get("example") else 0}">'
             f'<td><a href="{root}companies/{c["slug"]}.html">{e(c["name"])}</a></td>'
             f'<td>{e(codes_text(c))}</td>'
             f'<td><a href="{root}sectors/{SECTOR[c["sector"]]["slug"]}.html">{e(SECTOR[c["sector"]]["short"])}</a></td>'
-            f'<td>{profile_cell(c)}</td></tr>')
+            f'<td>{rating_cell(c)}</td><td>{profile_cell(c)}</td></tr>')
     return "".join(out)
 
 
@@ -540,16 +728,36 @@ def company_tile(c, root):
             f'<span class="tile-link">Read profile ›</span></a>')
 
 
+def average_grade(cs):
+    nums = [GRADE_NUM[c["rating"]["overall"]] for c in cs]
+    return GRADES[math.floor(sum(nums) / len(nums) + 0.5) - 1]
+
+
 def sector_page(s):
     rel = f"sectors/{s['slug']}.html"
     root = "../"
     full = [c for c in s["companies"] if c["profile"] and not c["profile"].get("example")]
     tiles = "".join(company_tile(c, root) for c in full)
+    rated = sorted((c for c in full if c["rating"]), key=lambda c: (-GRADE_NUM[c["rating"]["overall"]], c["name"]))
+    stats = ""
+    if rated:
+        avg = average_grade(rated)
+        def few(cs):
+            return "".join(f'<li>{grade_badge(c["rating"]["overall"], "small")} <a href="{root}companies/{c["slug"]}.html">{e(c["name"])}</a></li>' for c in cs)
+        best, worst = rated[:3], [c for c in rated[::-1][:3] if c not in rated[:3]]
+        stats = f"""<section class="card" id="ratings">
+  <h2><i class="fas fa-star-half-stroke"></i> Ratings in this sector</h2>
+  <div class="rating-row">{grade_badge(avg, "large")}<div><p style="margin:0"><strong>Average rating {avg}</strong> across {len(rated)} rated {"company" if len(rated) == 1 else "companies"}.</p>
+  <p class="small-note" style="margin:.2rem 0 0">Only researched companies are rated, so this is not yet a full picture of the sector.</p></div></div>
+  <div class="two-col"><div><h3>Highest rated</h3><ul class="grade-list">{few(best)}</ul></div>
+  {f'<div><h3>Lowest rated</h3><ul class="grade-list">{few(worst)}</ul></div>' if worst else ''}</div>
+</section>"""
     body = f"""{crumbs(root, [("Sectors", "sectors/index.html"), (s["short"], None)])}
 <div class="page-title"><div>
   <h1><i class="fas {s['icon']}"></i> {e(s["short"])}</h1>
   <p class="page-subtitle">{e(s["summary"])}</p>
 </div></div>
+{stats}
 <section class="card">
   <h2><i class="fas fa-magnifying-glass-chart"></i> What matters most</h2>
   {ul(s["issues"])}
@@ -567,12 +775,17 @@ def sector_page(s):
     return rel, page(rel, s["short"], body, current="sectors/index.html", description=s["summary"])
 
 
+def sector_avg_text(s):
+    rated = [c for c in s["companies"] if c["rating"] and not c["profile"].get("example")]
+    return f" · average rating {average_grade(rated)} ({len(rated)} rated)" if rated else ""
+
+
 def sectors_index():
     rel = "sectors/index.html"
     root = "../"
     tiles = "".join(
         f'<a class="tile" href="{s["slug"]}.html"><div class="tile-icon"><i class="fas {s["icon"]}"></i></div>'
-        f'<h3>{e(s["short"])}</h3><p class="tile-meta">{len(s["companies"])} companies</p><p>{e(s["summary"])}</p></a>'
+        f'<h3>{e(s["short"])}</h3><p class="tile-meta">{len(s["companies"])} companies{sector_avg_text(s)}</p><p>{e(s["summary"])}</p></a>'
         for s in sorted(sectors, key=lambda s: -len(s["companies"])) if s["companies"])
     body = f"""{crumbs(root, [("Sectors", None)])}
 <div class="page-title"><div><h1>Sectors</h1>
@@ -614,6 +827,7 @@ def directory():
     <select id="dir-sector" aria-label="Filter by sector" {sel}><option value="">All sectors</option>{options}</select>
     <select id="dir-flag" aria-label="Filter by flag" {sel}><option value="">Any flags</option>{flag_opts}</select>
     <select id="dir-index" aria-label="Filter by size" {sel}><option value="">All sizes</option><option value="20">ASX 20</option><option value="50">ASX 50</option><option value="100">ASX 100</option><option value="200">ASX 200</option></select>
+    <select id="dir-sort" aria-label="Sort by" {sel}><option value="name">Sort: name</option><option value="best">Sort: best rated</option><option value="worst">Sort: lowest rated</option></select>
     <label class="check"><input type="checkbox" id="dir-full"> Full profiles only</label>
   </div>
   <p class="small-note" id="dir-count" style="margin-top:.8rem"></p>
@@ -632,9 +846,15 @@ def directory():
         &&(!flv||(" "+r.dataset.flags+" ").indexOf(" "+flv+" ")>-1)&&(!iv||ri<=rank[iv]);
       r.style.display=ok?"":"none";if(ok)shown++;}});
     n.textContent="Showing "+shown.toLocaleString()+" of "+rows.length.toLocaleString()+" companies";}}
+  var so=document.getElementById("dir-sort"),body=document.getElementById("dir-body");
+  function sortRows(){{var v=so.value;var sorted=rows.slice().sort(function(a,b){{
+      if(v!=="name"){{var d=(+b.dataset.grade)-(+a.dataset.grade);if(v==="worst"){{d=((+a.dataset.grade)||9)-((+b.dataset.grade)||9);}}if(d)return d;}}
+      return a.dataset.name.localeCompare(b.dataset.name);}});
+    sorted.forEach(function(r){{body.appendChild(r);}});}}
+  so.addEventListener("change",function(){{sortRows();if(so.value!=="name"&&!f.checked){{f.checked=true;}}run();}});
   [q,s,f,fl,ix].forEach(function(el){{el.addEventListener("input",run);el.addEventListener("change",run);}});
   try{{var p=new URLSearchParams(location.search);if(p.get("sector"))s.value=p.get("sector");if(p.get("flag"))fl.value=p.get("flag");
-    if(p.get("index"))ix.value=p.get("index");if(p.get("full"))f.checked=true;}}catch(_){{}}
+    if(p.get("index"))ix.value=p.get("index");if(p.get("full"))f.checked=true;if(p.get("sort")){{so.value=p.get("sort");f.checked=true;sortRows();}}}}catch(_){{}}
   run();
 }})();
 </script>"""
@@ -644,8 +864,9 @@ def directory():
 def home():
     rel = "index.html"
     listed = sum(1 for c in companies if not c["private"])
-    order = lambda c: (INDEX_NAMES.index(c["index"]) if c["index"] else 9, c["name"])
-    tiles = "".join(company_tile(c, "") for c in sorted(FULL, key=order))
+    order = lambda c: (-(c["reviewed"] or datetime.date.min).toordinal(), INDEX_NAMES.index(c["index"]) if c["index"] else 9, c["name"])
+    recent = sorted(FULL, key=order)[:6]
+    tiles = "".join(company_tile(c, "") for c in recent)
     top = sorted((s for s in sectors if s["companies"]), key=lambda s: -len(s["companies"]))[:8]
     sector_tiles = "".join(
         f'<a class="tile" href="sectors/{s["slug"]}.html"><div class="tile-icon"><i class="fas {s["icon"]}"></i></div>'
@@ -657,13 +878,19 @@ def home():
   {search_box()}
 </section>
 <div class="grid" style="text-align:center">
-  <div class="tile"><h3 style="font-size:40px;justify-content:center">{listed:,}</h3><p class="tile-meta">listed companies covered</p></div>
-  <div class="tile"><h3 style="font-size:40px;justify-content:center">{len(FULL)}</h3><p class="tile-meta">full researched profiles</p></div>
-  <div class="tile"><h3 style="font-size:40px;justify-content:center">{len(FLAG_TYPES)}</h3><p class="tile-meta">screens for coal, gambling and more</p></div>
+  <div class="tile"><p class="stat-number">{listed:,}</p><p class="tile-meta">listed companies covered</p></div>
+  <div class="tile"><p class="stat-number">{len(FULL)}</p><p class="tile-meta">full researched profiles</p></div>
+  <div class="tile"><p class="stat-number">{len(FLAG_TYPES)}</p><p class="tile-meta">screens for coal, gambling and more</p></div>
 </div>
-<h2 class="section-title">Full profiles</h2>
-<p class="section-lede">Researched in depth and rated A to E, with every claim linked to its source. <a href="directory.html?full=1">See all ›</a></p>
+<h2 class="section-title">Recently updated</h2>
+<p class="section-lede">The newest and most recently reviewed profiles, researched in depth and rated A to E, with every claim linked to its source.
+  <a href="directory.html?full=1">See all {len(FULL)} full profiles ›</a></p>
 <div class="grid">{tiles}</div>
+<div class="grid" style="margin-top:22px">
+  <a class="tile" href="directory.html?sort=best"><div class="tile-icon"><i class="fas fa-arrow-up-wide-short"></i></div><h3>Highest rated</h3><p>Researched companies sorted from A to E.</p><span class="tile-link">Browse ›</span></a>
+  <a class="tile" href="compare.html"><div class="tile-icon"><i class="fas fa-code-compare"></i></div><h3>Compare companies</h3><p>Put up to three companies side by side.</p><span class="tile-link">Compare ›</span></a>
+  <a class="tile" href="screens.html"><div class="tile-icon"><i class="fas fa-flag"></i></div><h3>Screens</h3><p>Find companies involved in coal, gambling, weapons and more.</p><span class="tile-link">See screens ›</span></a>
+</div>
 <h2 class="section-title">Browse by sector</h2>
 <p class="section-lede">Every company, grouped by industry, with what matters most in each. <a href="sectors/index.html">All sectors ›</a></p>
 <div class="grid">{sector_tiles}</div>
@@ -733,9 +960,24 @@ def about():
     <li>{excluded} securities that are not operating companies (ETFs, bond and note issuers, securitisation trusts and government borrowers) are left out.</li>
   </ul>
 </section>
+<section class="card" id="downloads">
+  <h2><i class="fas fa-download"></i> Download the data</h2>
+  <p>The whole database is free to download: every company, its codes, sector, headquarters, index, rating and flags. Please credit the Sustainability Database if you use it.</p>
+  <p><a class="pill" href="downloads/companies.csv" download>Download CSV</a> &nbsp; <a class="pill" href="downloads/companies.json" download>Download JSON</a></p>
+  <p class="small-note">Updated every time the site is rebuilt. Exchange descriptions are not included because they belong to the exchanges.</p>
+</section>
+<section class="card" id="standards">
+  <h2><i class="fas fa-shield-halved"></i> Quality checks</h2>
+  <ul>
+    <li><strong>Every claim has a source.</strong> The site will not build if a summary, rating reason, strength, concern or climate point in a full profile has no numbered source.</li>
+    <li><strong>Our assessment.</strong> A few points are judgements by this database rather than facts from a source, such as noting that a company publishes no data. These are labelled <span class="assessment">Our assessment</span>.</li>
+    <li><strong>Links are checked monthly.</strong> Sources that stop working are marked on the profile until they are replaced.</li>
+    <li><strong>Profiles older than a year</strong> show a notice that some details may be out of date.</li>
+  </ul>
+</section>
 <section class="card">
-  <h2><i class="fas fa-code-branch"></i> Contributing</h2>
-  <p>The database is maintained on <a href="https://github.com/HAB3X/Sustainability_Database">GitHub</a>. Profiles are plain data files, so corrections and new research can be added and tracked in the open. Nothing here is financial advice.</p>
+  <h2><i class="fas fa-code-branch"></i> Contributing and corrections</h2>
+  <p>The database is maintained on <a href="https://github.com/{REPO}">GitHub</a>. Profiles are plain data files, so corrections and new research can be added and tracked in the open. Every company page has a <strong>Suggest a correction</strong> link that opens a pre-filled report. Nothing here is financial advice.</p>
 </section>"""
     return rel, page(rel, "About", body, current=rel)
 
@@ -763,6 +1005,131 @@ def frameworks():
     return rel, page(rel, "Frameworks", body, current=rel)
 
 
+def compare():
+    rel = "compare.html"
+    rated = sorted((c for c in FULL if c["rating"]), key=lambda c: c["name"].upper())
+    data = {}
+    for c in rated:
+        p = c["profile"]
+        r = p["rating"]
+        data[c["slug"]] = {
+            "name": c["name"], "codes": codes_text(c), "sector": SECTOR[c["sector"]]["short"],
+            "sectorSlug": SECTOR[c["sector"]]["slug"], "overall": c["rating"]["overall"], "capped": c["rating"]["capped"],
+            "grades": [r[k] for k, _ in PILLARS], "summary": plain(p["summary"]),
+            "target": plain(p["climate"].get("target")) or "Not yet recorded",
+            "flags": [f'{f["label"]} ({f.get("level", "")})' for f in p.get("flags") or []],
+            "strengths": len(p.get("strengths") or []), "concerns": len(p.get("concerns") or []),
+            "hq": p.get("headquarters") or c["hq"], "employees": p.get("employees") or "",
+            "index": c["index"], "reviewed": p.get("last_reviewed", ""),
+        }
+    opts = "".join(f'<option value="{c["slug"]}">{e(c["name"])}</option>' for c in rated)
+    selects = "".join(
+        f'<select class="control grow" id="cmp-{i}" aria-label="Company {i + 1}"><option value="">{"Choose a company" if i < 2 else "Add a third (optional)"}</option>{opts}</select>'
+        for i in range(3))
+    pillar_labels = json.dumps([label for _, label in PILLARS])
+    body = f"""<div class="page-title" style="margin-top:28px"><div><h1>Compare</h1>
+<p class="page-subtitle">Put up to three rated companies side by side. Only companies with a full, rated profile can be compared.</p></div></div>
+<section class="card">
+  <div class="controls">{selects}</div>
+  <div class="table-wrap" style="margin-top:1rem"><table class="compare-table" id="cmp-table"></table></div>
+  <p class="small-note" id="cmp-note"></p>
+</section>
+<script>
+(function(){{
+  var D={json.dumps(data, ensure_ascii=False, separators=(",", ":"))},P={pillar_labels};
+  var sel=[0,1,2].map(function(i){{return document.getElementById("cmp-"+i);}}),t=document.getElementById("cmp-table");
+  function esc(x){{var d=document.createElement("div");d.textContent=x==null?"":String(x);return d.innerHTML;}}
+  function badge(g,big){{return '<span class="grade grade-'+g.toLowerCase()+(big?' large':' small')+'" title="Rating '+g+'">'+g+'</span>';}}
+  function draw(){{
+    var cs=sel.map(function(s){{return s.value;}}).filter(Boolean),seen={{}};cs=cs.filter(function(x){{if(seen[x])return false;seen[x]=1;return true;}});
+    if(!cs.length){{t.innerHTML="";document.getElementById("cmp-note").textContent="Choose at least one company.";return;}}
+    document.getElementById("cmp-note").textContent="";
+    var rows=[["", function(c,s){{return '<a href="companies/'+s+'.html"><strong>'+esc(c.name)+'</strong></a><br><span class="small-note">'+esc(c.codes)+'</span>';}}],
+      ["Overall rating",function(c){{return badge(c.overall,true)+(c.capped?'<br><span class="small-note">Capped at D</span>':'');}}]];
+    P.forEach(function(l,i){{rows.push([l,function(c){{return badge(c.grades[i]);}}]);}});
+    rows=rows.concat([["Sector",function(c){{return '<a href="sectors/'+c.sectorSlug+'.html">'+esc(c.sector)+'</a>';}}],
+      ["In short",function(c){{return esc(c.summary);}}],["Climate target",function(c){{return esc(c.target);}}],
+      ["Flags",function(c){{return c.flags.length?esc(c.flags.join(", ")):'<span class="missing">None found</span>';}}],
+      ["Strengths and concerns",function(c){{function n(k,w){{return k+" "+w+(k===1?"":"s");}}return n(c.strengths,"strength")+", "+n(c.concerns,"concern");}}],
+      ["Headquarters",function(c){{return esc(c.hq)||'<span class="missing">Not yet recorded</span>';}}],
+      ["Employees",function(c){{return esc(c.employees)||'<span class="missing">Not yet recorded</span>';}}],
+      ["Index",function(c){{return esc(c.index)||'<span class="missing">Not in the S&amp;P/ASX 300</span>';}}],
+      ["Last reviewed",function(c){{return esc(c.reviewed);}}]]);
+    t.innerHTML="<tbody>"+rows.map(function(r,i){{return "<tr>"+(i===0?'<td></td>':'<th scope="row">'+r[0]+'</th>')+cs.map(function(s){{return (i===0?'<th scope="col">':"<td>")+r[1](D[s],s)+(i===0?"</th>":"</td>");}}).join("")+"</tr>";}}).join("")+"</tbody>";
+    try{{history.replaceState(null,"","?"+cs.map(function(s,i){{return "abc"[i]+"="+s;}}).join("&"));}}catch(_){{}}
+  }}
+  var q={{}};try{{q=Object.fromEntries(new URLSearchParams(location.search));}}catch(_){{}}
+  var start=[q.a,q.b,q.c];if(!q.a&&!q.b){{start=["coles-group","woolworths-group"];}}
+  sel.forEach(function(s,i){{if(start[i]&&D[start[i]])s.value=start[i];s.addEventListener("change",draw);}});
+  draw();
+}})();
+</script>"""
+    return rel, page(rel, "Compare companies", body, current=rel,
+                     description="Compare the sustainability ratings of companies in Australia, New Zealand and the Pacific side by side.")
+
+
+DOWNLOAD_FIELDS = ["slug", "name", "asx_code", "nzx_code", "other_codes", "sector", "headquarters", "website", "index",
+                   "profile", "overall_rating", "climate", "environment", "social", "governance", "rating_capped",
+                   "flags", "last_reviewed", "url"]
+
+
+def downloads():
+    """Write the database as CSV and JSON. Exchange descriptions are left out because they belong to the exchanges."""
+    rows = []
+    for c in companies:
+        if (c["profile"] or {}).get("example"):
+            continue
+        p = c["profile"] or {}
+        r = p.get("rating") or {}
+        rows.append({
+            "slug": c["slug"], "name": c["name"], "asx_code": c["asx"], "nzx_code": c["nzx"], "other_codes": c.get("other", ""),
+            "sector": SECTOR[c["sector"]]["short"], "headquarters": p.get("headquarters") or c["hq"],
+            "website": p.get("website") or c["website"], "index": c["index"],
+            "profile": "full" if p else ("private" if c["private"] else "basic"),
+            "overall_rating": c["rating"]["overall"] if c["rating"] else "",
+            "climate": r.get("climate", ""), "environment": r.get("environment", ""), "social": r.get("social", ""),
+            "governance": r.get("governance", ""), "rating_capped": "yes" if c["rating"] and c["rating"]["capped"] else "",
+            "flags": "; ".join(f'{f["label"]} ({f.get("level", "")})' for f in p.get("flags") or []),
+            "last_reviewed": p.get("last_reviewed", ""), "url": f"{SITE_URL}companies/{c['slug']}.html",
+        })
+    os.makedirs(os.path.join(ROOT, "downloads"), exist_ok=True)
+    with open(os.path.join(ROOT, "downloads", "companies.csv"), "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=DOWNLOAD_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    meta = {"name": SITE_NAME, "source": SITE_URL, "generated": TODAY.isoformat(), "asx_list_date": ASX_LIST_DATE,
+            "licence": "Free to use with credit to the Sustainability Database. Not financial advice.",
+            "rating_scale": "A (best) to E (worst). Overall is the average of four areas, capped at D for high exposure to "
+                            + ", ".join(sorted(CAP_FLAGS)).lower() + ".",
+            "companies": rows}
+    write("downloads/companies.json", json.dumps(meta, ensure_ascii=False, indent=1))
+    return len(rows)
+
+
+def sitemap(rels):
+    urls = []
+    for rel in rels:
+        if rel.startswith("companies/"):
+            c = BY_SLUG.get(rel[len("companies/"):-5])
+            if c and not c["profile"]:
+                prio, mod = "0.4", None
+            else:
+                prio, mod = "0.8", (c["reviewed"] if c else None)
+        else:
+            prio, mod = ("1.0" if rel == "index.html" else "0.6"), None
+        loc = SITE_URL + ("" if rel == "index.html" else rel)
+        urls.append(f"<url><loc>{e(loc)}</loc>" + (f"<lastmod>{mod.isoformat()}</lastmod>" if mod else "")
+                    + f"<priority>{prio}</priority></url>")
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "\n".join(urls) + "\n</urlset>\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /businesses/\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    cname = os.path.join(ROOT, "CNAME")
+    if CUSTOM_DOMAIN:
+        write("CNAME", CUSTOM_DOMAIN + "\n")
+    elif os.path.exists(cname):
+        os.remove(cname)
+
+
 def redirect(rel, target_rel):
     target = "../" * rel.count("/") + target_rel
     return f"""<!DOCTYPE html>
@@ -781,6 +1148,8 @@ def search_index():
                  "ticker": " ".join(x for x in (c["asx"], c["nzx"], c.get("other", "").split(": ")[-1]) if x),
                  "sector": SECTOR[c["sector"]]["short"],
                  "type": (f"Rated {c['rating']['overall']}" if c["rating"] else "Full profile") if p else "Company"}
+        if c["rating"]:
+            entry["grade"] = c["rating"]["overall"]
         if p:
             entry["flags"] = " ".join(f["label"] for f in p.get("flags") or [])
             entry["summary"] = plain(p["summary"])
@@ -801,12 +1170,14 @@ def main():
     for d in ("companies", "sectors", "businesses"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
 
-    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens()]
+    outputs = [home(), directory(), about(), frameworks(), sectors_index(), screens(), compare()]
     outputs += [sector_page(s) for s in sectors if s["companies"]]
     outputs += [company_page(c) for c in companies]
     for rel, content in outputs:
         write(rel, content)
     write("assets/js/search-index.js", search_index())
+    n_rows = downloads()
+    sitemap([rel for rel, _ in outputs])
 
     redirects = {
         "businesses/fashion/fashion.html": "sectors/consumer-durables-and-apparel.html",
@@ -825,6 +1196,9 @@ def main():
         write(old, redirect(old, new))
     print(f"Built {len(outputs)} pages ({len(companies)} companies, {len(FULL)} full profiles, "
           f"{sum(1 for c in companies if c['rating'])} rated) and {len(seen)} redirects. ASX list as at {ASX_LIST_DATE}.")
+    stale = [c["name"] for c in FULL if c["stale"]]
+    print(f"Downloads: {n_rows} companies. Sitemap: {len(outputs)} pages."
+          + (f" Profiles due for review: {', '.join(stale)}." if stale else ""))
 
 
 if __name__ == "__main__":

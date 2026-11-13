@@ -2,7 +2,7 @@
   "slug": "transurban-group",
   "headquarters": "Melbourne, VIC",
   "founded": "1996",
-  "employees": "",
+  "employees": "About 4,100 (June 2025)",
   "website": "https://www.transurban.com",
   "last_reviewed": "13 November 2026",
   "summary": {
@@ -71,7 +71,10 @@
     }
   ],
   "concerns": [
-    "Its revenue depends on more cars using its roads, which sits uneasily with cutting transport emissions."
+    {
+      "t": "Its revenue depends on more cars using its roads, which sits uneasily with cutting transport emissions.",
+      "basis": "assessment"
+    }
   ],
   "governance": {
     "iss": null,

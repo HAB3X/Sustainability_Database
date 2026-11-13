@@ -11,35 +11,77 @@
   "employees": "Small local team",
   "website": "https://www.australianstitch.com.au",
   "last_reviewed": "6 September 2025",
-  "summary": "A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches. Its ethical claims are credible because production is local, but there is no sustainability report or external certification to back them up.",
+  "summary": {
+    "t": "A small Melbourne label making everyday basics (tees, hoodies, jumpers) entirely in Australia, in small batches. Its ethical claims are credible because production is local, but there is no sustainability report or external certification to back them up.",
+    "s": [
+      1,
+      3
+    ]
+  },
   "does": "Makes clothing basics in its Thornbury factory and sells them online and from its Fitzroy shop. Fabrics include premium cotton and bamboo, with local dye houses and fabric suppliers.",
   "flags": [],
   "climate": {
     "target": "Not yet recorded",
     "points": [
-      "Short local supply chains reduce transport impacts; no formal impact assessment published."
+      {
+        "t": "Short local supply chains reduce transport impacts; no formal impact assessment has been published.",
+        "basis": "assessment"
+      }
     ]
   },
   "strengths": [
-    "All garments made in Australia under Australian labour law.",
-    "Small-batch, durable basics instead of fast fashion.",
-    "Uses local dye houses and fabric suppliers.",
-    "No fur or exotic animal materials reported."
+    {
+      "t": "All garments made in Australia under Australian labour law.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Small-batch, durable basics instead of fast fashion.",
+      "s": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": "Uses local dye houses and fabric suppliers.",
+      "s": [
+        3
+      ]
+    }
   ],
   "concerns": [
-    "No sustainability or impact report (understandable for a small business).",
-    "No third-party certification or audit behind its ethical claims.",
-    "A separate site, Ausstitch, lists the same address; the link is unconfirmed."
+    {
+      "t": "No sustainability or impact report (understandable for a small business).",
+      "basis": "assessment"
+    },
+    {
+      "t": "No third-party certification or audit behind its ethical claims.",
+      "basis": "assessment"
+    }
   ],
   "governance": {
     "iss": null,
     "points": [
-      "Private company (Australian Stitch Pty Ltd, ACN 627 310 356), registered 4 July 2018."
+      {
+        "t": "Private company (Australian Stitch Pty Ltd, ACN 627 310 356), registered 4 July 2018.",
+        "s": [
+          4
+        ]
+      }
     ]
   },
   "people": [
-    "Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.",
-    "Gender balance not publicly reported."
+    {
+      "t": "Commits to fair pay, safe conditions, equal opportunity and anti-discrimination.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Gender balance not publicly reported.",
+      "basis": "assessment"
+    }
   ],
   "sdgs": [
     8,

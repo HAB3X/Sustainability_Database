@@ -2,50 +2,186 @@
   "slug": "csl",
   "headquarters": "Melbourne, VIC",
   "founded": "1916",
-  "employees": "",
+  "employees": "About 29,900 (June 2025)",
   "website": "https://www.csl.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "A global biotechnology company and one of the world's largest collectors of human plasma, which it turns into therapies for immune disorders, haemophilia and other conditions, alongside flu vaccines and iron medicines. It has science-based climate targets and is about two-thirds of the way to its 2030 operational emissions goal.", "s": [1, 2, 3]},
-  "does": {"t": "Collects plasma at centres in the US, Europe and China (CSL Plasma), manufactures plasma therapies (CSL Behring), makes influenza vaccines (CSL Seqirus) and iron and kidney medicines (CSL Vifor), supplying patients in more than 100 countries.", "s": [1, 4]},
+  "summary": {
+    "t": "A global biotechnology company and one of the world's largest collectors of human plasma, which it turns into therapies for immune disorders, haemophilia and other conditions, alongside flu vaccines and iron medicines. It has science-based climate targets and is about two-thirds of the way to its 2030 operational emissions goal.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Collects plasma at centres in the US, Europe and China (CSL Plasma), manufactures plasma therapies (CSL Behring), makes influenza vaccines (CSL Seqirus) and iron and kidney medicines (CSL Vifor), supplying patients in more than 100 countries.",
+    "s": [
+      1,
+      4
+    ]
+  },
   "flags": [],
   "rating": {
-    "climate": "B", "environment": "B", "social": "C", "governance": "C",
-    "why": {"t": "Its products save lives and it has validated science-based targets with steady progress, but most of its emissions reductions are still ahead of it and plasma collection raises safety and donor welfare questions that need closer research.", "s": [2, 3]}
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Its products save lives and it has validated science-based targets with steady progress, but most of its emissions reductions are still ahead of it and plasma collection raises safety and donor welfare questions that need closer research.",
+      "s": [
+        2,
+        3
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Cut scope 1 and 2 emissions 42% by FY2030 (from FY2021), validated by the Science Based Targets initiative; suppliers covering 67% of scope 3 emissions to set science-based targets", "s": [2, 5]},
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 42% by FY2030 (from FY2021), validated by the Science Based Targets initiative; suppliers covering 67% of scope 3 emissions to set science-based targets",
+      "s": [
+        2,
+        5
+      ]
+    },
     "points": [
-      {"t": "Scope 1 and 2 emissions were 238,213 tonnes CO2e in FY2026, 28% below the FY2021 baseline.", "s": [3]},
-      {"t": "Sourced 37% of its electricity globally from renewables in FY2025, including a renewable power agreement covering all Australian sites.", "s": [2]},
-      {"t": "CSL expects emissions to fall unevenly rather than in a straight line to 2030.", "s": [6]}
+      {
+        "t": "Scope 1 and 2 emissions were 238,213 tonnes CO2e in FY2026, 28% below the FY2021 baseline.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Sourced 37% of its electricity globally from renewables in FY2025, including a renewable power agreement covering all Australian sites.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "CSL expects emissions to fall unevenly rather than in a straight line to 2030.",
+        "s": [
+          6
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Science-based targets validated in FY2025.", "s": [3, 7]},
-    {"t": "Diverts most manufacturing waste from landfill, targeting over 90% at all sites.", "s": [8]},
-    {"t": "Added biodiversity as a sustainability focus area, with site impact assessments under way.", "s": [2]}
+    {
+      "t": "Science-based targets validated in FY2025.",
+      "s": [
+        3,
+        7
+      ]
+    },
+    {
+      "t": "Diverts most manufacturing waste from landfill, targeting over 90% at all sites.",
+      "s": [
+        8
+      ]
+    },
+    {
+      "t": "Added biodiversity as a sustainability focus area, with site impact assessments under way.",
+      "s": [
+        2
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Injury rates at plasma collection centres are much higher than at its other sites (TRIFR 6.9 versus 0.62 in FY2025).", "s": [9]},
-    {"t": "Plasma collection depends on paid donors, mainly in the US, which raises donor welfare questions not yet researched for this profile.", "s": [1]},
-    {"t": "Scope 3 targets cover suppliers' commitments rather than an absolute reduction.", "s": [5]}
+    {
+      "t": "Injury rates at plasma collection centres are much higher than at its other sites (TRIFR 6.9 versus 0.62 in FY2025).",
+      "s": [
+        9
+      ]
+    },
+    {
+      "t": "Plasma collection depends on paid donors, mainly in the US, which raises donor welfare questions not yet researched for this profile.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Scope 3 targets cover suppliers' commitments rather than an absolute reduction.",
+      "s": [
+        5
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "Preparing for mandatory AASB S2 climate reporting.", "s": [10]}]
+    "points": [
+      {
+        "t": "Preparing for mandatory AASB S2 climate reporting.",
+        "s": [
+          10
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [3, 9, 12, 13],
+  "sdgs": [
+    3,
+    9,
+    12,
+    13
+  ],
   "references": [
-    {"author": "CSL Limited", "year": "2025", "title": "CSL annual report 2025", "url": "https://www.csl.com/-/media/shared/documents/annual-report/csl-annual-report-2025.pdf"},
-    {"author": "CSL Limited", "year": "2025", "title": "CSL 2025 annual report: Sustainability strategy", "url": "https://investors.csl.com/annualreport/2025/14/"},
-    {"author": "CSL Limited", "year": "2026", "title": "CSL annual report 2026: Progress against GHG emissions target", "url": "https://investors.csl.com/annualreport/2026/154/"},
-    {"author": "CSL Limited", "year": "2025", "title": "CSL 2025 annual report: Key performance data", "url": "https://investors.csl.com/annualreport/2025/144/"},
-    {"author": "CSL Limited", "year": "n.d.", "title": "Environment", "url": "https://www.csl.com/sustainability/environment"},
-    {"author": "CSL Limited", "year": "2026", "title": "CSL annual report 2026: Climate targets", "url": "https://investors.csl.com/annualreport/2026/153/"},
-    {"author": "SustainabilityReports.com", "year": "2025", "title": "CSL Ltd 2025 annual report", "url": "https://www.sustainabilityreports.com/csl-ltd/2025/annual-report"},
-    {"author": "CSL Limited", "year": "2026", "title": "CSL annual report 2026: Waste", "url": "https://investors.csl.com/annualreport/2026/36/"},
-    {"author": "CSL Limited", "year": "2025", "title": "CSL 2025 annual report: Health and safety performance", "url": "https://investors.csl.com/annualreport/2025/36/"},
-    {"author": "CSL Limited", "year": "2025", "title": "CSL 2025 annual report: Climate-related risks", "url": "https://investors.csl.com/annualreport/2025/40/"}
+    {
+      "author": "CSL Limited",
+      "year": "2025",
+      "title": "CSL annual report 2025",
+      "url": "https://www.csl.com/-/media/shared/documents/annual-report/csl-annual-report-2025.pdf"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2025",
+      "title": "CSL 2025 annual report: Sustainability strategy",
+      "url": "https://investors.csl.com/annualreport/2025/14/"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2026",
+      "title": "CSL annual report 2026: Progress against GHG emissions target",
+      "url": "https://investors.csl.com/annualreport/2026/154/"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2025",
+      "title": "CSL 2025 annual report: Key performance data",
+      "url": "https://investors.csl.com/annualreport/2025/144/"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "n.d.",
+      "title": "Environment",
+      "url": "https://www.csl.com/sustainability/environment"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2026",
+      "title": "CSL annual report 2026: Climate targets",
+      "url": "https://investors.csl.com/annualreport/2026/153/"
+    },
+    {
+      "author": "SustainabilityReports.com",
+      "year": "2025",
+      "title": "CSL Ltd 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/csl-ltd/2025/annual-report"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2026",
+      "title": "CSL annual report 2026: Waste",
+      "url": "https://investors.csl.com/annualreport/2026/36/"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2025",
+      "title": "CSL 2025 annual report: Health and safety performance",
+      "url": "https://investors.csl.com/annualreport/2025/36/"
+    },
+    {
+      "author": "CSL Limited",
+      "year": "2025",
+      "title": "CSL 2025 annual report: Climate-related risks",
+      "url": "https://investors.csl.com/annualreport/2025/40/"
+    }
   ]
 }

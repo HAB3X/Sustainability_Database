@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /businesses/
+
+Sitemap: https://hab3x.github.io/Sustainability_Database/sitemap.xml

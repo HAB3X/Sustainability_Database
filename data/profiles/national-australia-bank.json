@@ -2,50 +2,181 @@
   "slug": "national-australia-bank",
   "headquarters": "Melbourne, VIC",
   "founded": "1858",
-  "employees": "",
+  "employees": "About 41,700 full-time equivalent (September 2025)",
   "website": "https://www.nab.com.au",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "One of Australia's four major banks and its biggest agricultural lender. Along with CBA, it has sharply cut its financing of major fossil fuel companies and now requires transition plans from fossil fuel clients, though its agriculture lending still has no emissions target.", "s": [1, 2, 3]},
-  "does": {"t": "Provides personal, business, agribusiness and corporate banking in Australia and New Zealand (through BNZ).", "s": [3]},
+  "summary": {
+    "t": "One of Australia's four major banks and its biggest agricultural lender. Along with CBA, it has sharply cut its financing of major fossil fuel companies and now requires transition plans from fossil fuel clients, though its agriculture lending still has no emissions target.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Provides personal, business, agribusiness and corporate banking in Australia and New Zealand (through BNZ).",
+    "s": [
+      3
+    ]
+  },
   "flags": [
-    {"label": "Fossil fuel finance", "level": "medium", "note": "Share of big-four financing to major fossil fuel companies fell from 43% in 2021 to 9% in 2025", "s": [2]}
+    {
+      "label": "Fossil fuel finance",
+      "level": "medium",
+      "note": "Share of big-four financing to major fossil fuel companies fell from 43% in 2021 to 9% in 2025",
+      "s": [
+        2
+      ]
+    }
   ],
   "rating": {
-    "climate": "C", "environment": "C", "social": "C", "governance": "C",
-    "why": {"t": "Covers most of its financed emissions with sector targets, includes bond facilitation in fossil fuel targets, and has cut fossil fuel financing, but agriculture (a large emissions source in its book) has no target yet.", "s": [2, 3, 4]}
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Covers most of its financed emissions with sector targets, includes bond facilitation in fossil fuel targets, and has cut fossil fuel financing, but agriculture (a large emissions source in its book) has no target yet.",
+      "s": [
+        2,
+        3,
+        4
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Net zero financed emissions by 2050, with 12 sector targets covering about 71% of financed emissions; thermal coal financed emissions to zero by 2030", "s": [3, 5]},
+    "target": {
+      "t": "Net zero financed emissions by 2050, with 12 sector targets covering about 71% of financed emissions; thermal coal financed emissions to zero by 2030",
+      "s": [
+        3,
+        5
+      ]
+    },
     "points": [
-      {"t": "Since 1 October 2025, requires transition plans from certain fossil fuel and power customers for new or renewed lending.", "s": [6]},
-      {"t": "Includes facilitated emissions (such as bonds) in its fossil fuel sector targets.", "s": [4]},
-      {"t": "Set an $80 billion environmental finance ambition by 2030.", "s": [3]}
+      {
+        "t": "Since 1 October 2025, requires transition plans from certain fossil fuel and power customers for new or renewed lending.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Includes facilitated emissions (such as bonds) in its fossil fuel sector targets.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Set an $80 billion environmental finance ambition by 2030.",
+        "s": [
+          3
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Market Forces says NAB and CBA have markedly reduced fossil fuel financing.", "s": [2]},
-    {"t": "Counts bond facilitation in its fossil fuel targets, unlike many peers.", "s": [4]},
-    {"t": "More than $2 billion in new green business lending.", "s": [7]}
+    {
+      "t": "Market Forces says NAB and CBA have markedly reduced fossil fuel financing.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Counts bond facilitation in its fossil fuel targets, unlike many peers.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "More than $2 billion in new green business lending.",
+      "s": [
+        7
+      ]
+    }
   ],
   "concerns": [
-    {"t": "Agriculture, about 9% of its financed emissions through a $40 billion loan book, has no decarbonisation target.", "s": [3]},
-    {"t": "Its transition plan rule does not cover all fossil fuel clients, such as pipeline companies.", "s": [8]}
+    {
+      "t": "Agriculture, about 9% of its financed emissions through a $40 billion loan book, has no decarbonisation target.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "Its transition plan rule does not cover all fossil fuel clients, such as pipeline companies.",
+      "s": [
+        8
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "28.3% of shareholders backed a 2023 resolution asking NAB to close gaps in its fossil fuel lending policy.", "s": [9]}]
+    "points": [
+      {
+        "t": "28.3% of shareholders backed a 2023 resolution asking NAB to close gaps in its fossil fuel lending policy.",
+        "s": [
+          9
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [2, 8, 13],
+  "sdgs": [
+    2,
+    8,
+    13
+  ],
   "references": [
-    {"author": "The Nightly (AAP)", "year": "2023", "title": "NAB says biggest emitters will need climate transition plans from 2025", "url": "https://thenightly.com.au/society/climate-change/nab-says-biggest-emitters-will-need-climate-transition-plans-from-2025-c-12494847"},
-    {"author": "Market Forces", "year": "2025", "title": "Fossil fuel blocklist: The companies Australia's big four banks can no longer touch", "url": "https://www.marketforces.org.au/nab"},
-    {"author": "NAB", "year": "2025, November 27", "title": "NAB takes balanced approach to scrutiny of climate transition plans", "url": "https://news.nab.com.au/news/nab-takes-balanced-approach-to-scrutiny-of-climate-transition-plans"},
-    {"author": "NAB", "year": "2025", "title": "NAB's approach to fossil fuel funding", "url": "https://news.nab.com.au/news/nabs-approach-to-fossil-fuel-funding"},
-    {"author": "AAP", "year": "2023", "title": "NAB: Biggest emitters will need climate transition plans", "url": "https://aapnews.aap.com.au/news/nab-biggest-emitters-will-need-climate-transition-plans"},
-    {"author": "NAB", "year": "2025", "title": "Taking action on climate change", "url": "https://www.nab.com.au/about-us/sustainability/environment/climate-change"},
-    {"author": "NAB", "year": "2025", "title": "NAB and energy financing", "url": "https://miblinks.nab.com.au/news/sustainability-community/nab-and-energy-financing"},
-    {"author": "Market Forces", "year": "2024, June 7", "title": "NAB responds to shareholder warning on fossil fuel funding", "url": "https://www.marketforces.org.au/?p=76713"},
-    {"author": "Market Forces", "year": "2023", "title": "NAB grilled over fossil fuel finance and human rights issues at 2023 AGM", "url": "https://www.marketforces.org.au/campaigns/banks/nab-agm-season-dec-2023"}
+    {
+      "author": "The Nightly (AAP)",
+      "year": "2023",
+      "title": "NAB says biggest emitters will need climate transition plans from 2025",
+      "url": "https://thenightly.com.au/society/climate-change/nab-says-biggest-emitters-will-need-climate-transition-plans-from-2025-c-12494847"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2025",
+      "title": "Fossil fuel blocklist: The companies Australia's big four banks can no longer touch",
+      "url": "https://www.marketforces.org.au/nab"
+    },
+    {
+      "author": "NAB",
+      "year": "2025, November 27",
+      "title": "NAB takes balanced approach to scrutiny of climate transition plans",
+      "url": "https://news.nab.com.au/news/nab-takes-balanced-approach-to-scrutiny-of-climate-transition-plans"
+    },
+    {
+      "author": "NAB",
+      "year": "2025",
+      "title": "NAB's approach to fossil fuel funding",
+      "url": "https://news.nab.com.au/news/nabs-approach-to-fossil-fuel-funding"
+    },
+    {
+      "author": "AAP",
+      "year": "2023",
+      "title": "NAB: Biggest emitters will need climate transition plans",
+      "url": "https://aapnews.aap.com.au/news/nab-biggest-emitters-will-need-climate-transition-plans"
+    },
+    {
+      "author": "NAB",
+      "year": "2025",
+      "title": "Taking action on climate change",
+      "url": "https://www.nab.com.au/about-us/sustainability/environment/climate-change"
+    },
+    {
+      "author": "NAB",
+      "year": "2025",
+      "title": "NAB and energy financing",
+      "url": "https://miblinks.nab.com.au/news/sustainability-community/nab-and-energy-financing"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2024, June 7",
+      "title": "NAB responds to shareholder warning on fossil fuel funding",
+      "url": "https://www.marketforces.org.au/?p=76713"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2023",
+      "title": "NAB grilled over fossil fuel finance and human rights issues at 2023 AGM",
+      "url": "https://www.marketforces.org.au/campaigns/banks/nab-agm-season-dec-2023"
+    }
   ]
 }

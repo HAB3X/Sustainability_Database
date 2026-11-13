@@ -2,52 +2,196 @@
   "slug": "woodside-energy-group",
   "headquarters": "Perth, WA",
   "founded": "1954",
-  "employees": "",
+  "employees": "About 4,700 (December 2025)",
   "website": "https://www.woodside.com",
   "last_reviewed": "13 November 2026",
-  "summary": {"t": "Australia's largest oil and gas producer, focused on liquefied natural gas (LNG) exports. It is expanding production through the Scarborough gas project and a North West Shelf extension to 2070, and in 2024 58% of shareholder votes went voted against its climate plan.", "s": [1, 2, 3]},
-  "does": {"t": "Produces and exports LNG and oil from Western Australia (North West Shelf, Pluto and the Scarborough project), Bass Strait, the Gulf of Mexico and Senegal (Sangomar).", "s": [2]},
+  "summary": {
+    "t": "Australia's largest oil and gas producer, focused on liquefied natural gas (LNG) exports. It is expanding production through the Scarborough gas project and a North West Shelf extension to 2070, and in 2024 58% of shareholder votes went voted against its climate plan.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": {
+    "t": "Produces and exports LNG and oil from Western Australia (North West Shelf, Pluto and the Scarborough project), Bass Strait, the Gulf of Mexico and Senegal (Sangomar).",
+    "s": [
+      2
+    ]
+  },
   "flags": [
-    {"label": "Oil and gas", "level": "high", "note": "Major LNG and oil producer expanding output through Scarborough and the North West Shelf extension", "s": [2, 3]},
-    {"label": "Land and biodiversity", "level": "medium", "note": "Plans to drill near Scott Reef and develop the Browse field, opposed by conservation groups", "s": [4]}
+    {
+      "label": "Oil and gas",
+      "level": "high",
+      "note": "Major LNG and oil producer expanding output through Scarborough and the North West Shelf extension",
+      "s": [
+        2,
+        3
+      ]
+    },
+    {
+      "label": "Land and biodiversity",
+      "level": "medium",
+      "note": "Plans to drill near Scott Reef and develop the Browse field, opposed by conservation groups",
+      "s": [
+        4
+      ]
+    }
   ],
   "rating": {
-    "climate": "E", "environment": "D", "social": "C", "governance": "D",
-    "why": {"t": "Expanding fossil fuel production for decades, with targets covering only its own operations, and one of the largest shareholder rejections of a climate plan in Australia.", "s": [1, 3, 5]}
+    "climate": "E",
+    "environment": "D",
+    "social": "C",
+    "governance": "D",
+    "why": {
+      "t": "Expanding fossil fuel production for decades, with targets covering only its own operations, and one of the largest shareholder rejections of a climate plan in Australia.",
+      "s": [
+        1,
+        3,
+        5
+      ]
+    }
   },
   "climate": {
-    "target": {"t": "Cut net scope 1 and 2 emissions 15% by 2025 and 30% by 2030; no target to reduce emissions from the gas and oil it sells", "s": [5]},
+    "target": {
+      "t": "Cut net scope 1 and 2 emissions 15% by 2025 and 30% by 2030; no target to reduce emissions from the gas and oil it sells",
+      "s": [
+        5
+      ]
+    },
     "points": [
-      {"t": "The North West Shelf extension could keep the Burrup processing hub running until 2070, which the Conservation Council of WA says would emit nearly nine times Australia's annual emissions.", "s": [2]},
-      {"t": "Its chief executive has said avoiding emissions at its gas plants would cost US$200 to US$400 per tonne.", "s": [6]},
-      {"t": "Released a new Climate Transition Plan in November 2026.", "s": [7]}
+      {
+        "t": "The North West Shelf extension could keep the Burrup processing hub running until 2070, which the Conservation Council of WA says would emit nearly nine times Australia's annual emissions.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its chief executive has said avoiding emissions at its gas plants would cost US$200 to US$400 per tonne.",
+        "s": [
+          6
+        ]
+      },
+      {
+        "t": "Released a new Climate Transition Plan in November 2026.",
+        "s": [
+          7
+        ]
+      }
     ]
   },
   "strengths": [
-    {"t": "Publishes climate plans and puts them to shareholder votes.", "s": [8]},
-    {"t": "Says Scarborough will create thousands of jobs and pay $19 billion in Australian taxes.", "s": [9]}
+    {
+      "t": "Publishes climate plans and puts them to shareholder votes.",
+      "s": [
+        8
+      ]
+    },
+    {
+      "t": "Says Scarborough will create thousands of jobs and pay $19 billion in Australian taxes.",
+      "s": [
+        9
+      ]
+    }
   ],
   "concerns": [
-    {"t": "58.4% of shareholder votes opposed its 2024 climate plan, with AustralianSuper, Aware Super and HESTA among critics.", "s": [1, 3]},
-    {"t": "HESTA said there remains a significant gap between its plan and a 1.5°C pathway.", "s": [5]},
-    {"t": "Pursuing a large slate of new oil and gas projects.", "s": [10]}
+    {
+      "t": "58.4% of shareholder votes opposed its 2024 climate plan, with AustralianSuper, Aware Super and HESTA among critics.",
+      "s": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": "HESTA said there remains a significant gap between its plan and a 1.5°C pathway.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Pursuing a large slate of new oil and gas projects.",
+      "s": [
+        10
+      ]
+    }
   ],
   "governance": {
     "iss": null,
-    "points": [{"t": "Chair Richard Goyder was re-elected in 2024 despite opposition from some major shareholders.", "s": [3]}]
+    "points": [
+      {
+        "t": "Chair Richard Goyder was re-elected in 2024 despite opposition from some major shareholders.",
+        "s": [
+          3
+        ]
+      }
+    ]
   },
   "people": [],
-  "sdgs": [7, 8, 13],
+  "sdgs": [
+    7,
+    8,
+    13
+  ],
   "references": [
-    {"author": "BNN Bloomberg", "year": "2024, April 24", "title": "Investors revolt on climate as Woodside expands in oil and gas", "url": "https://www.bnn.ca/investors-revolt-on-climate-as-woodside-expands-in-oil-and-gas-1.2062905"},
-    {"author": "The Nightly", "year": "2024", "title": "Woodside Energy under fire from investors for 'high-cost, high-emission' acquisitions", "url": "https://thenightly.com.au/business/woodside-energy-under-fire-from-investors-for-high-cost-high-emission-acquisitions-c-15548837"},
-    {"author": "ESD News", "year": "2024", "title": "Woodside's climate plan rejected by shareholders at AGM", "url": "https://esdnews.com.au/woodsides-climate-plan-rejected-by-shareholders-at-agm/"},
-    {"author": "Greenpeace Australia Pacific", "year": "2025, May 8", "title": "Greenpeace vows to keep pressing Woodside to protect climate and nature", "url": "https://www.greenpeace.org.au/news/greenpeace-vows-to-keep-pressing-antagonistic-evasive-woodside-to-protect-climate-and-nature/"},
-    {"author": "Net Zero Investor", "year": "2024", "title": "Shareholders reject Woodside Energy's transition strategy", "url": "https://netzeroinvestor.net/news-and-views/shareholders-reject-woodside-energys-transition-strategy"},
-    {"author": "Eco-Business", "year": "2024", "title": "Australia's Woodside Energy defends climate strategy, cites cost as a barrier to gas decarbonisation", "url": "https://www.eco-business.com/news/australias-woodside-energy-defends-climate-strategy-cites-cost-as-a-barrier-to-gas-decarbonisation"},
-    {"author": "Woodside Energy Group", "year": "2026", "title": "Climate transition plan: An LNG-led portfolio for the energy transition", "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/ctp/climate-transition-plan.pdf"},
-    {"author": "Woodside Energy Group", "year": "2025", "title": "Climate-related investor engagement", "url": "https://www.woodside.com/docs/default-source/investors/climate-related-investor-engagement-february-2025.pdf"},
-    {"author": "Canberra Times (AAP)", "year": "2024", "title": "Woodside shareholders reject climate plan", "url": "https://www.canberratimes.com.au/story/8603405/woodside-shareholders-reject-climate-plan/"},
-    {"author": "Yahoo Finance (Bloomberg)", "year": "2024", "title": "Investors rebuke Woodside's climate strategy as chairman spared", "url": "https://au.finance.yahoo.com/news/investors-revolt-climate-woodside-expands-220000899.html"}
+    {
+      "author": "BNN Bloomberg",
+      "year": "2024, April 24",
+      "title": "Investors revolt on climate as Woodside expands in oil and gas",
+      "url": "https://www.bnn.ca/investors-revolt-on-climate-as-woodside-expands-in-oil-and-gas-1.2062905"
+    },
+    {
+      "author": "The Nightly",
+      "year": "2024",
+      "title": "Woodside Energy under fire from investors for 'high-cost, high-emission' acquisitions",
+      "url": "https://thenightly.com.au/business/woodside-energy-under-fire-from-investors-for-high-cost-high-emission-acquisitions-c-15548837"
+    },
+    {
+      "author": "ESD News",
+      "year": "2024",
+      "title": "Woodside's climate plan rejected by shareholders at AGM",
+      "url": "https://esdnews.com.au/woodsides-climate-plan-rejected-by-shareholders-at-agm/"
+    },
+    {
+      "author": "Greenpeace Australia Pacific",
+      "year": "2025, May 8",
+      "title": "Greenpeace vows to keep pressing Woodside to protect climate and nature",
+      "url": "https://www.greenpeace.org.au/news/greenpeace-vows-to-keep-pressing-antagonistic-evasive-woodside-to-protect-climate-and-nature/"
+    },
+    {
+      "author": "Net Zero Investor",
+      "year": "2024",
+      "title": "Shareholders reject Woodside Energy's transition strategy",
+      "url": "https://netzeroinvestor.net/news-and-views/shareholders-reject-woodside-energys-transition-strategy"
+    },
+    {
+      "author": "Eco-Business",
+      "year": "2024",
+      "title": "Australia's Woodside Energy defends climate strategy, cites cost as a barrier to gas decarbonisation",
+      "url": "https://www.eco-business.com/news/australias-woodside-energy-defends-climate-strategy-cites-cost-as-a-barrier-to-gas-decarbonisation"
+    },
+    {
+      "author": "Woodside Energy Group",
+      "year": "2026",
+      "title": "Climate transition plan: An LNG-led portfolio for the energy transition",
+      "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/ctp/climate-transition-plan.pdf"
+    },
+    {
+      "author": "Woodside Energy Group",
+      "year": "2025",
+      "title": "Climate-related investor engagement",
+      "url": "https://www.woodside.com/docs/default-source/investors/climate-related-investor-engagement-february-2025.pdf"
+    },
+    {
+      "author": "Canberra Times (AAP)",
+      "year": "2024",
+      "title": "Woodside shareholders reject climate plan",
+      "url": "https://www.canberratimes.com.au/story/8603405/woodside-shareholders-reject-climate-plan/"
+    },
+    {
+      "author": "Yahoo Finance (Bloomberg)",
+      "year": "2024",
+      "title": "Investors rebuke Woodside's climate strategy as chairman spared",
+      "url": "https://au.finance.yahoo.com/news/investors-revolt-climate-woodside-expands-220000899.html"
+    }
   ]
 }
