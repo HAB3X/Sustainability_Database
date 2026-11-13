@@ -5,6 +5,12 @@ on:
   schedule:
     - cron: "17 19 1 * *"
   workflow_dispatch:
+    inputs:
+      task:
+        description: "What to run"
+        type: choice
+        default: full
+        options: [full, nzx-test, links-only]
 
 permissions:
   contents: write
@@ -12,7 +18,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
 
@@ -20,15 +26,36 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test the NZX reader (no changes saved)
+        if: inputs.task == 'nzx-test'
+        run: |
+          python3 tools/fetch_nzx.py --debug AIR
+          python3 tools/fetch_nzx.py --debug FPH
+          python3 tools/fetch_nzx.py
+          head -c 3000 data/listings/nzx_details.json
+
       - name: Download ASX list and company details
+        if: inputs.task == 'full' || inputs.task == ''
         run: python3 tools/fetch_asx.py
 
+      - name: Download NZX company details
+        if: inputs.task == 'full' || inputs.task == ''
+        continue-on-error: true
+        run: python3 tools/fetch_nzx.py
+
+      - name: Check source links
+        if: inputs.task != 'nzx-test'
+        continue-on-error: true
+        run: python3 tools/check_links.py
+
       - name: Rebuild company list and site
+        if: inputs.task != 'nzx-test'
         run: |
           python3 tools/prepare_listings.py
           python3 build.py
 
       - name: Commit changes
+        if: inputs.task != 'nzx-test'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -36,6 +63,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Monthly refresh of ASX company list and details"
+            git commit -m "Monthly refresh of company lists, details and link checks"
             git push
           fi
