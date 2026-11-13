@@ -1,0 +1,134 @@
+{
+  "slug": "qbe-insurance-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "1886",
+  "employees": "",
+  "website": "https://www.qbe.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global general insurer and reinsurer. It is heavily exposed to climate-driven disasters, yet its policy allows it to keep insuring new oil and gas projects without real restriction until at least 2029, which investors call an outlier among peers.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Sells general insurance and reinsurance, including property, agriculture, casualty and specialty cover, in Australia and the Pacific, North America and international markets.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "medium",
+      "note": "Underwrites new oil and gas projects; plans to phase out thermal coal exposure",
+      "s": [
+        2,
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Net zero operations target and a new oil and gas customer assessment framework, but its underwriting policy lags peers, and investors have raised conflict of interest questions about its board.",
+      "s": [
+        2,
+        4,
+        5
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero scope 1 and 2 operations by 2030; reassessing its 2050 net zero goal for underwriting and investments",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Its policy permits underwriting new oil and gas projects without restriction until at least 2029 for companies earning over 60% of revenue from oil and gas, and 2040 for those over 30%.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "From January 2026 it assesses the 'transition maturity' of in-scope oil and gas customers.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Almost half its gross written premiums come from property and agriculture, which are exposed to physical climate risk.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Committed to phase out thermal coal exposure by 2030.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Australian Ethical and other investors filed a resolution on its oversight of climate risk in underwriting.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Its chair also served on the Santos board when the 2025 fossil fuel policy was updated, and confirmed she did not recuse herself.",
+      "s": [
+        2,
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    1,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Australian Ethical",
+      "year": "2025, May 12",
+      "title": "We're asking QBE to do better",
+      "url": "https://www.australianethical.com.au/blog/asking-qbe-to-do-better/"
+    },
+    {
+      "author": "PRI Collaboration Platform",
+      "year": "2026",
+      "title": "QBE Insurance Group Ltd: Climate risk governance",
+      "url": "https://collaborate.unpri.org/group/36831/home"
+    },
+    {
+      "author": "Insurance Business",
+      "year": "n.d.",
+      "title": "QBE told to stop fuelling climate crisis",
+      "url": "https://insurancebusinessmag.com/au/news/breaking-news/qbe-told-to-stop-fuelling-climate-crisis-213905.aspx"
+    },
+    {
+      "author": "MT Newswires",
+      "year": "2025, December 8",
+      "title": "QBE to assess 'transition maturity' of in-scope oil, gas customers under new framework",
+      "url": "https://www-web.itiger.com/news/2589506807"
+    },
+    {
+      "author": "Net Zero Investor",
+      "year": "2026",
+      "title": "Australian Ethical flags climate-related conflict of interest concerns at QBE Insurance",
+      "url": "https://netzeroinvestor.net/news-and-views/australian-ethical-flags-climate-related-conflict-of-interest-concerns-at-qbe-insurance"
+    }
+  ]
+}

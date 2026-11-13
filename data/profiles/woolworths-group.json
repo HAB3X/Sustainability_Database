@@ -1,0 +1,117 @@
+{
+  "slug": "woolworths-group",
+  "headquarters": "Bella Vista, NSW",
+  "founded": "1924",
+  "employees": "",
+  "website": "https://www.woolworthsgroup.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest supermarket group. It cut its operational emissions by about 23% in two years and set science-based targets, but almost all of its climate impact comes from the food and goods it sells.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Runs Woolworths supermarkets in Australia and Countdown (now Woolworths) in New Zealand, BIG W discount stores, and related food and online businesses.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Strong operational targets and good progress, but supply chain emissions are about 23 times larger and harder to cut.",
+      "s": [
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 80% by FY30 and scope 3 energy and industrial emissions 55% by FY33 (from FY23); net zero across the value chain by 2050",
+      "s": [
+        3,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions by 22.9% from its FY23 base year.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Scope 3 emissions are about 23 times its own, making up 96% of its total footprint.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its near- and long-term targets were validated by the Science Based Targets initiative in FY24.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Reports more than $2.6 billion of net societal benefit over the five years to 2025.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Has a net-zero deforestation goal for key own-brand commodities.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Relies mainly on industry-average estimates for supply chain emissions because suppliers lack direct data.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    2,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Woolworths Group",
+      "year": "2025",
+      "title": "Sustainability",
+      "url": "https://www.woolworthsgroup.com.au/sustainability"
+    },
+    {
+      "author": "Woolworths Group",
+      "year": "2025",
+      "title": "Net zero carbon emissions by 2050",
+      "url": "https://woolworthsgroup.com.au/au/en/sustainability/Planet/net-positive-carbon-emissions-by-2050.html"
+    },
+    {
+      "author": "Sustainability Magazine",
+      "year": "2025",
+      "title": "Woolworths Group: Advancing nutrition, circularity and energy",
+      "url": "https://sustainabilitymag.com/news/woolworths-group-advancing-nutrition-circularity-energy"
+    },
+    {
+      "author": "Woolworths Group",
+      "year": "n.d.",
+      "title": "Climate and nature",
+      "url": "https://woolworthsgroup.com.au/au/en/our-impact/sustainability/climate-and-nature.html"
+    }
+  ]
+}

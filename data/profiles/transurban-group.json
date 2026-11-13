@@ -1,0 +1,125 @@
+{
+  "slug": "transurban-group",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1996",
+  "employees": "",
+  "website": "https://www.transurban.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest toll road operator, also running roads in North America. It met its 2030 operational emissions target years early, but its roads carry heavy car traffic and it has not had its targets revalidated.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Builds, owns and operates toll roads in Sydney, Melbourne, Brisbane, the Washington DC area and Montreal.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Strong progress on its own small operational footprint, but its business relies on car travel, and its science-based targets have lapsed pending new standards.",
+      "s": [
+        1,
+        2
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 50% by 2030 and reach net zero across scopes 1, 2 and 3 by 2050",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached its 2030 scope 1 and 2 target seven years early, with a 56% cut by FY23.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Its 2030 targets were validated by SBTi in 2020 but have not been revalidated within the required five years.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Estimates and reports the emissions from customer travel on its roads.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Engaged 157 major suppliers to report emissions through CDP.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Uses power purchase agreements and renewable certificates to cut electricity emissions.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    "Its revenue depends on more cars using its roads, which sits uneasily with cutting transport emissions."
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "Created a Sustainability Steering Committee of senior executives in May 2025.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Transurban",
+      "year": "2025",
+      "title": "ESG benchmarking",
+      "url": "https://www.transurban.com/investor-centre/environmental-social-governance/esg-benchmarking"
+    },
+    {
+      "author": "Transurban",
+      "year": "2025",
+      "title": "2025 corporate report: Climate governance",
+      "url": "https://online.flippingbook.com/view/842969538/52"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2023",
+      "title": "Transurban Group 2023 corporate report",
+      "url": "https://www.sustainabilityreports.com/transurban/2023/corporate-report-1"
+    },
+    {
+      "author": "Transurban",
+      "year": "2025",
+      "title": "2025 corporate report: Transition to net zero",
+      "url": "https://online.flippingbook.com/view/842969538/54"
+    },
+    {
+      "author": "Transurban",
+      "year": "2025",
+      "title": "2025 corporate report: Climate strategy",
+      "url": "https://online.flippingbook.com/view/842969538/53"
+    }
+  ]
+}

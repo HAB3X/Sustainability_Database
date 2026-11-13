@@ -37,9 +37,10 @@ ACRONYMS = {"AGL","ANZ","APA","ALS","IGO","QBE","IAG","AMP","ASX","NIB","REA","G
             "EML","OFX","DGL","CVC","BSA","GWA","HMC","MA","AUB","K2","L1","TPG","TPC","WT","CDL","KMD","SKY","PGG","EBOS",
             "ARB","FBR","FFI","FSA","G8","GBM","GR","GCM","HUB24","IDP","IDT","IPD","JCURVE","KGL","LGI","MLG","MCS","MPR",
             "NGE","NTAW","OM","OMG","PEXA","PPK","PRL","PWR","QEM","RBR","RMA","RPM","S2","SKS","SPC","SSH","SRJ","TZ","VBX",
-            "VEEM","WA","WA1","WAM","WCM","XRF","CBA","NAB","RIO","ORG","QAN","TLS","WES","WOW","COL","MQG","CAR","SEEK",
+            "VEEM","WA","WA1","WAM","WCM","XRF","CBA","NAB","ORG","QAN","TLS","WES","WOW","COL","MQG","CAR","SEEK",
             "GQG","DXN","EQT","CPT","H2G","H3","HMC","IMDEX","IODM","LCL","MGX","N1","NT","NH3","OD6","PC","PDI","PTR",
             "QX","RLF","S32","SIV","SQX","TG","US1","VHM","VRX","X2M","XPON","XREF","3D","3P","4DS","5G","6K","8I","DPM","EMC","EQ","PT","GMG","ATM"}
+NAME_FIXES = {"RIO Tinto": "Rio Tinto", "Wisetech": "WiseTech", "Seek Limited": "SEEK Limited", "Resmed": "ResMed", "Jb Hi-Fi": "JB Hi-Fi"}
 SMALL = {"AND","OF","THE","DE","Y","FOR"}
 
 def tidy_name(raw, code=None):
@@ -56,6 +57,8 @@ def tidy_name(raw, code=None):
     out = " ".join(words)
     out = re.sub(r"\bMc([a-z])", lambda m: "Mc" + m.group(1).upper(), out)
     out = re.sub(r"\bPLC\b", "plc", out).replace("(the)", "(The)")
+    for a, b in NAME_FIXES.items():
+        out = out.replace(a, b)
     return out
 
 def key(name):

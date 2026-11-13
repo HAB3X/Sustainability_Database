@@ -1,0 +1,136 @@
+{
+  "slug": "northern-star-resources",
+  "headquarters": "Perth, WA",
+  "founded": "2000",
+  "employees": "",
+  "website": "https://www.nsrltd.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest gold miner, owning the Kalgoorlie Super Pit. It aims to cut operational emissions 35% by 2030, but its emissions have risen above its 2020 baseline and its Fimiston operations went over their Safeguard Mechanism limit in 2024-25.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Mines gold at Kalgoorlie, the Yandal region and Carosue Dam in Western Australia, and at Pogo in Alaska.",
+  "flags": [
+    {
+      "label": "Land and biodiversity",
+      "level": "medium",
+      "note": "Large open-pit and underground gold mines, including the Kalgoorlie Super Pit"
+    }
+  ],
+  "rating": {
+    "climate": "D",
+    "environment": "C",
+    "social": "C",
+    "governance": "C",
+    "why": {
+      "t": "Has a 2030 target and net zero ambition, but operational emissions are rising, not falling, and it is planning to reset the target.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 35% by 2030 (from a 931,000 tonne 2020 baseline); net zero by 2050 ambition",
+      "s": [
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "FY25 emissions were 837,000 tonnes scope 1 and 468,000 tonnes scope 2, well above its 2020 baseline.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Says the 2030 target will be reset to account for the Hemi project.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Its Fimiston (Super Pit) operation was in an excess emissions situation under the Safeguard Mechanism in 2024-25, mainly from diesel use.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Its scope 1 and 2 emissions received reasonable assurance from an independent auditor.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Scope 1 and 2 emissions have risen about a third above its 2020 baseline.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Will not meet its 2 million ounce production goal for FY26.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    13,
+    15
+  ],
+  "references": [
+    {
+      "author": "Northern Star Resources",
+      "year": "2025",
+      "title": "FY25 climate change disclosure",
+      "url": "https://www.nsrltd.com/media/ytfnuq3u/fy25-climate-change.pdf"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "Northern Star Resources climate targets",
+      "url": "https://tracenable.com/company/northern-star-resources/climate-targets"
+    },
+    {
+      "author": "Clean Energy Regulator",
+      "year": "2025",
+      "title": "Safeguard Mechanism explanation letter: Fimiston Operations 2024-25",
+      "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-fimiston-operations"
+    },
+    {
+      "author": "Northern Star Resources",
+      "year": "2024",
+      "title": "FY24 ESR suite: Climate change",
+      "url": "https://nsrltd.com/media/ehhdzmqm/fy24-esr-suite-climate-change.pdf"
+    },
+    {
+      "author": "Northern Star Resources",
+      "year": "2025",
+      "title": "FY25 reasonable and limited assurance statement",
+      "url": "https://www.nsrltd.com/media/hy1k312h/fy25-reasonable-and-limited-assurance-statement.pdf"
+    },
+    {
+      "author": "Northern Star Resources",
+      "year": "2025",
+      "title": "2025 annual report",
+      "url": "https://www.nsrltd.com/media/vemd3ef5/2-2025-annual-report-double-page-21-08-2025.pdf"
+    }
+  ]
+}

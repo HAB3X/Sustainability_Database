@@ -1,0 +1,127 @@
+{
+  "slug": "coles-group",
+  "headquarters": "Hawthorn East, VIC",
+  "founded": "1914",
+  "employees": "",
+  "website": "https://www.colesgroup.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's two biggest supermarket chains. It now sources 100% renewable electricity and met its 2030 operational emissions target five years early, though most of its footprint sits in the food it sells.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Runs Coles supermarkets, Liquorland and First Choice liquor stores, and online grocery services across Australia.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "Hit its renewable electricity and operational emissions targets early and has a new farm and land emissions target, but its long-term net zero goal covers only its own operations.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions more than 75% by FY30 (from FY20), net zero scope 1 and 2 by 2050, and a 30.3% cut in farm and land (FLAG) scope 3 emissions by FY30",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 81.3% from FY20 by FY25, meeting its 2030 target five years early.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Reached 100% renewable electricity for its operations in FY25, partly through certificates.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Has solar panels on 139 sites.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Was the first major Australian retailer to sign a renewable power purchase agreement, in 2019.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "Co-invests with Origin Energy in solar and battery projects.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its 2050 net zero target covers only scope 1 and 2, not the much larger supply chain.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "Published its first Climate Transition Plan.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "people": [],
+  "sdgs": [
+    2,
+    7,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Coles Group",
+      "year": "2025, August 26",
+      "title": "Coles hits target to source 100% renewable electricity for its operations",
+      "url": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ZD2n6-Cs4kiufz91cjPU3Q/260825_MEDIA-RELEASE_COLES-GROUP-SUSTAINABILITY-REPORT.pdf"
+    },
+    {
+      "author": "Energy Digital",
+      "year": "2025",
+      "title": "How energy drives Coles' sustainability strategy",
+      "url": "https://energydigital.com/news/coles-driving-sustainability-energy-supply-chain-action"
+    },
+    {
+      "author": "Coles Group",
+      "year": "n.d.",
+      "title": "Climate change",
+      "url": "https://www.colesgroup.com.au/climatechange/"
+    },
+    {
+      "author": "Coles Group",
+      "year": "2026",
+      "title": "Climate transition plan",
+      "url": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Coles_Climate_Transition_Plan.pdf"
+    }
+  ]
+}

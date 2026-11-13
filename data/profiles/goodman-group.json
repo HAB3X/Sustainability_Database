@@ -1,0 +1,125 @@
+{
+  "slug": "goodman-group",
+  "headquarters": "Sydney, NSW",
+  "founded": "1989",
+  "employees": "",
+  "website": "https://www.goodman.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global developer and owner of warehouses and, increasingly, data centres. It has certified carbon neutral operations and large rooftop solar, but data centres now make up most of its development pipeline, and they use very large amounts of power.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Develops, owns and manages logistics warehouses, business parks and data centres in 12 countries, mostly with investment partners.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Good practice in its own operations and rooftop solar, but its fast shift into energy-hungry data centres raises its indirect climate impact, and it missed its 2025 solar target.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "400 MW of solar installed or committed by 2025, as part of its 2030 Sustainability Strategy",
+      "s": [
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Reached about 350 MW of solar installed or committed by FY25, short of its 400 MW target.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Kept its carbon neutral organisation certification and cut scope 1 and 2 emissions 11% since 2021.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Data centres made up 78% of its $19.7 billion development pipeline in FY26.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Large-scale rooftop solar, with battery storage pilots for customers.",
+      "s": [
+        4,
+        5
+      ]
+    },
+    {
+      "t": "Contributed $16.7 million to community and philanthropic causes in FY25.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Holds a 5 GW global power bank for data centres, which will use large amounts of electricity.",
+      "s": [
+        4
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    11,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Goodman Group 2025 annual report",
+      "url": "https://www.sustainabilityreports.com/goodman-group/2025/annual-report"
+    },
+    {
+      "author": "Goodman Group",
+      "year": "2026, August 20",
+      "title": "Goodman Group delivers strong FY26",
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072z29r0jt6q7j.pdf"
+    },
+    {
+      "author": "Goodman Group",
+      "year": "2026",
+      "title": "Climate Active public disclosure statement FY2024",
+      "url": "https://www.climateactive.org.au/sites/default/files/2026-01/Goodman%20FY2024%20-%20CA%20PDS%20%20%28v9%29_Signed.pdf"
+    },
+    {
+      "author": "Goodman Group",
+      "year": "2025, August 21",
+      "title": "Goodman Group FY25 results",
+      "url": "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n3yxdfts0m36.pdf"
+    },
+    {
+      "author": "Goodman Group",
+      "year": "n.d.",
+      "title": "Sitemap: Battery-ready solutions",
+      "url": "https://au.goodman.com/sitemap"
+    }
+  ]
+}

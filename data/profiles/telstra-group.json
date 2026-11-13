@@ -1,0 +1,137 @@
+{
+  "slug": "telstra-group",
+  "headquarters": "Melbourne, VIC",
+  "founded": "1975",
+  "employees": "",
+  "website": "https://www.telstra.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest telecommunications company. It has cut its operational emissions by 44% since 2019 and backs enough renewable energy projects to match its electricity use, but it does not yet claim that renewable energy as its own supply.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Runs Australia's largest mobile and fixed-line networks, sells phone, internet and business technology services, and owns Digicel Pacific.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "B",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Science-validated targets with good progress, and its renewable energy goal was met early, though its own electricity use is still mostly non-renewable.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions at least 70% and scope 3 emissions 50% by 2030 (from 2019), and reach net zero by 2050",
+      "s": [
+        1,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Has cut scope 1 and 2 emissions by 44% and scope 3 emissions by 43% so far.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Enabled renewable generation equal to 121% of its electricity use by December 2025, rising to 138% in FY26.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Says it does not claim the renewable energy from these projects as its own and that they have not directly cut its emissions to date.",
+        "s": [
+          3
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Supports renewable energy projects worth more than $1.6 billion.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Closing legacy networks and other efficiency work has saved about 31,000 tonnes of CO2e a year.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Its emissions targets are validated by the Science Based Targets initiative.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its renewable energy deals add clean power to the grid but have not yet reduced its own reported emissions.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    9,
+    10,
+    13
+  ],
+  "references": [
+    {
+      "author": "Telstra",
+      "year": "n.d.",
+      "title": "Our mobile plans are now carbon neutral",
+      "url": "https://www.telstra.com.au/carbon-offset"
+    },
+    {
+      "author": "Telstra",
+      "year": "n.d.",
+      "title": "Climate",
+      "url": "https://www.telstra.com.au/climate"
+    },
+    {
+      "author": "Telstra",
+      "year": "2026",
+      "title": "Target achieved: Powering more renewable energy generation than we use",
+      "url": "https://www.telstra.com.au/connected/environment/powering-more-energy-than-we-use"
+    },
+    {
+      "author": "Telstra",
+      "year": "n.d.",
+      "title": "How we're reducing our impact on climate change",
+      "url": "https://www.telstra.com.au/climate/how-telstra-continues-to-reduce-its-impact-on-climate-change"
+    },
+    {
+      "author": "Telstra",
+      "year": "n.d.",
+      "title": "Reducing our carbon footprint",
+      "url": "https://www.telstra.com.au/climate/reducing-our-carbon-footprint"
+    },
+    {
+      "author": "Telstra",
+      "year": "2025",
+      "title": "Sustaining our planet: In focus",
+      "url": "https://exchange.telstra.com.au/content/dam/tcom/about-us/community-environment/pdf/Telstra-In-focus-Sustaining-our-planet-Remediated.pdf"
+    }
+  ]
+}

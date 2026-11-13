@@ -1,0 +1,124 @@
+{
+  "slug": "wisetech-global",
+  "headquarters": "Sydney, NSW",
+  "founded": "1994",
+  "employees": "",
+  "website": "https://www.wisetechglobal.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's most valuable listed technology company, making CargoWise logistics software. Its environmental footprint is small, but it has had repeated governance crises involving founder Richard White, including the resignation of four independent directors in 2025.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Develops CargoWise, cloud software used by freight forwarders, customs brokers and logistics companies worldwide.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "C",
+    "governance": "E",
+    "why": {
+      "t": "A low-impact software business, but board collapse, a founder-dominated structure and allegations of misconduct, which White denies, make governance its main risk.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": "No climate target identified in our review",
+    "points": []
+  },
+  "strengths": [
+    {
+      "t": "An independent chair, Raelene Murphy, was appointed in 2026 and the board has been renewed.",
+      "s": [
+        3,
+        4
+      ]
+    },
+    {
+      "t": "Appointed Zubin Appoo as CEO in July 2025 as part of succession planning.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Four independent directors resigned in February 2025 in a dispute over White's role.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "HESTA has raised 'serious governance and leadership issues' for more than a year.",
+      "s": [
+        3
+      ]
+    },
+    {
+      "t": "The full report of the board's review into White's conduct was not released.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": [
+      {
+        "t": "White stepped down as executive chair in 2026 but stays on the board as an executive director and chief innovation officer.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9
+  ],
+  "references": [
+    {
+      "author": "FreightWaves",
+      "year": "2025",
+      "title": "WiseTech board members resign over governance dispute",
+      "url": "https://www.freightwaves.com/news/wisetech-board-members-resign-over-governance-dispute"
+    },
+    {
+      "author": "Fortune",
+      "year": "2025, February 26",
+      "title": "Richard White retakes control of WiseTech",
+      "url": "https://fortune.com/asia/2025/02/26/richard-white-retakes-control-wisetech-scandal-shares/"
+    },
+    {
+      "author": "Crain Currency (Bloomberg)",
+      "year": "2026",
+      "title": "WiseTech founder steps down as chair",
+      "url": "https://www.craincurrency.com/node/1024141"
+    },
+    {
+      "author": "Investing.com",
+      "year": "2026",
+      "title": "WiseTech founder Richard White steps down as chair amid scrutiny",
+      "url": "https://www.investing.com/news/stock-market-news/wisetech-founder-richard-white-steps-down-as-chair-amid-scrutiny-4778214"
+    },
+    {
+      "author": "Webull",
+      "year": "2026",
+      "title": "WiseTech board renewal continues",
+      "url": "https://www.webull.com.au/news-detail/15183720171103232"
+    },
+    {
+      "author": "Startup Daily",
+      "year": "2025, June 19",
+      "title": "WiseTech's board is changing again as long-term Richard White loyalists depart",
+      "url": "https://archive.startupdaily.net/?p=126556"
+    }
+  ]
+}
