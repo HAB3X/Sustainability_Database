@@ -8,7 +8,7 @@ A link counts as broken only when the site says the page is gone (404 or 410) or
 address cannot be reached at all. Many sites block automated checks (401, 403, 429),
 so those are listed as "blocked" for a person to check by hand, not as broken.
 """
-import datetime, glob, json, os, socket, ssl, sys, time, urllib.error, urllib.request
+import datetime, glob, json, os, socket, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +18,7 @@ TODAY = datetime.date.today().strftime("%-d %B %Y")
 
 
 def check(url):
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")  # encode spaces and other unsafe characters
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, headers=HEADERS, method=method)
@@ -33,7 +34,7 @@ def check(url):
                     continue
                 return "blocked", err.code
             return "ok", err.code
-        except (urllib.error.URLError, socket.timeout, ssl.SSLError, ConnectionError, ValueError) as err:
+        except (urllib.error.URLError, socket.timeout, ssl.SSLError, ConnectionError, ValueError, OSError) as err:
             if method == "HEAD":
                 continue
             reason = getattr(err, "reason", err)
