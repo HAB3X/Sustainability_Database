@@ -1,0 +1,124 @@
+{
+  "slug": "xero",
+  "headquarters": "Wellington, NZ",
+  "founded": "2006",
+  "employees": "",
+  "website": "https://www.xero.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A New Zealand cloud accounting software company used by millions of small businesses. Its own footprint is small, with about 98% of emissions in its supply chain, and its near-term targets have been validated by the Science Based Targets initiative.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Sells online accounting, payroll and payments software for small businesses and their accountants, mainly in Australia, New Zealand, the UK and the US.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "A",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Low-impact business with SBTi-validated targets, independent assurance of its emissions and supplier engagement goals.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut scope 1 and 2 emissions 60% and scope 3 emissions 35% by FY34 (from FY24), with 70% of suppliers by emissions having science-based targets by FY29; net zero ambition by 2050",
+      "s": [
+        1
+      ]
+    },
+    "points": [
+      {
+        "t": "Its near-term targets were validated by the Science Based Targets initiative in FY26.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "EY gave limited assurance over its scope 1, 2 and 3 emissions.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Says reaching net zero depends on many factors outside its direct control.",
+        "s": [
+          1
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Runs a free sustainability hub to help small businesses cut emissions.",
+      "s": [
+        1
+      ]
+    },
+    {
+      "t": "Is a member of the UN Global Compact Network Australia.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Most emissions come from cloud hosting and other suppliers it does not control.",
+      "s": [
+        2
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9,
+    13
+  ],
+  "references": [
+    {
+      "author": "Xero",
+      "year": "2026",
+      "title": "Environmental sustainability",
+      "url": "https://www.xero.com/about/social-and-environmental-impact/environmental-sustainability/"
+    },
+    {
+      "author": "Sustainability Tracker",
+      "year": "n.d.",
+      "title": "Xero sustainability",
+      "url": "https://www.sustainabilitytracker.com/article/xero-sustainability/"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2026",
+      "title": "Xero Ltd 2026 sustainability report",
+      "url": "https://www.sustainabilityreports.com/xero/2026/sustainability-report"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Xero Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/xero/2025/sustainability-report-1"
+    },
+    {
+      "author": "Xero",
+      "year": "2025",
+      "title": "Sustainability report 2025",
+      "url": "https://brandfolder.xero.com/NE531UQB/at/g3t5tp42thx52s7vxjhnq8/Xero_Sustainability_Report_FY25.pdf"
+    }
+  ]
+}

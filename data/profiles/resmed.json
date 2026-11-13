@@ -1,0 +1,125 @@
+{
+  "slug": "resmed",
+  "headquarters": "San Diego, USA (founded in Sydney)",
+  "founded": "1989",
+  "employees": "More than 10,800",
+  "website": "https://www.resmed.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A medical device maker best known for CPAP machines that treat sleep apnoea, plus home respiratory care software. Its products improve health for millions, and it has a net zero by 2050 commitment across its value chain.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Designs and sells sleep apnoea and respiratory devices, masks and connected-care software for patients, doctors and home care providers.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "B",
+    "social": "A",
+    "governance": "B",
+    "why": {
+      "t": "Core products directly improve health, and it has value chain net zero goals, but its interim targets are less ambitious than leaders and most emissions sit in its supply chain.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut absolute scope 1 and 2 emissions 42% by 2030 and reach net zero across its value chain by 2050",
+      "s": [
+        3,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Reports scope 1, 2 and 3 emissions annually and through CDP.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Says it will strengthen how it measures supply chain emissions to support credible targets.",
+        "s": [
+          4
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Aims to help 500 million people live healthier lives by 2030.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Recorded zero workplace fatalities in FY25 and supported 56 charities.",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Shareholders filed a 2022 resolution asking it to disclose how it would cut emissions in line with 1.5°C, before it set its current targets.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    3,
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "ResMed Inc 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/resmed/2025/sustainability-report"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "ResMed sustainability report insights",
+      "url": "https://ditchcarbon.com/r/resmed-sustainability-report-insights"
+    },
+    {
+      "author": "DitchCarbon",
+      "year": "n.d.",
+      "title": "ResMed",
+      "url": "https://production.ditchcarbon.com/organizations/resmed"
+    },
+    {
+      "author": "Resmed UK",
+      "year": "2025",
+      "title": "Carbon reduction plan 2025",
+      "url": "https://document.resmed.com/documents/uk/Resmed-UK-PPN-0621-Carbon-Reduction-Plan-2025-SIGNED.pdf"
+    },
+    {
+      "author": "Resmed",
+      "year": "2025",
+      "title": "Sustainability report 2025",
+      "url": "https://document.resmed.com/documents/global/SustainabilityReport_10.31.25_FINAL.pdf"
+    },
+    {
+      "author": "As You Sow",
+      "year": "2022",
+      "title": "ResMed: Net zero targets and climate transition plan",
+      "url": "https://asyousow.org/resolutions/2022/06/08-resmed-net-zero-targets-climate-transition-plan"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "santos",
+  "headquarters": "Adelaide, SA",
+  "founded": "1954",
+  "employees": "",
+  "website": "https://www.santos.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's largest oil and gas producers. It is growing production by more than 30% through the Barossa LNG and Pikka oil projects, while relying heavily on carbon capture and storage at Moomba for its climate plan.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Produces gas, LNG and oil in the Cooper Basin, Queensland, Western Australia, the Northern Territory, Papua New Guinea and Alaska.",
+  "flags": [
+    {
+      "label": "Oil and gas",
+      "level": "high",
+      "note": "Major gas and oil producer expanding through Barossa LNG and Pikka",
+      "s": [
+        1
+      ]
+    },
+    {
+      "label": "Indigenous rights",
+      "level": "medium",
+      "note": "Gomeroi Traditional Owners oppose its Narrabri coal seam gas project",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "E",
+    "environment": "D",
+    "social": "D",
+    "governance": "D",
+    "why": {
+      "t": "Expanding fossil fuel output, with independent analysis finding its new projects incompatible with global climate goals, and long-running disputes with Traditional Owners.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "An absolute scope 1 and 2 cut by 2030 and an aspiration to store more carbon than it emits over the longer term; no target to cut emissions from the gas and oil it sells",
+      "s": [
+        5,
+        7
+      ]
+    },
+    "points": [
+      {
+        "t": "Says it has achieved 84% of its 2030 absolute scope 1 and 2 target and invested over $740 million in its climate plan since 2022.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "Its Moomba carbon capture and storage project started in late 2024.",
+        "s": [
+          5
+        ]
+      },
+      {
+        "t": "14% of votes opposed its climate plan at the 2025 AGM.",
+        "s": [
+          6
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Methane intensity of 0.16% in 2024, below the industry target of 0.2%.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "The Barossa gas field has very high CO2 content and has been called a 'CO2 emissions factory with an LNG by-product'.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "In 2021, 46% of shareholders backed a resolution asking it to strengthen targets and review lobbying.",
+      "s": [
+        7
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    7,
+    8,
+    13
+  ],
+  "references": [
+    {
+      "author": "Santos",
+      "year": "2025, April 10",
+      "title": "Results of the 2025 annual general meeting",
+      "url": "https://www.santos.com/wp-content/uploads/2025/04/Results-of-the-2025-Annual-General-Meeting.pdf"
+    },
+    {
+      "author": "Santos",
+      "year": "2025",
+      "title": "2025 annual general meeting",
+      "url": "https://www.santos.com/news/2025-annual-general-meeting/"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2025, April 11",
+      "title": "Gomeroi Traditional Owners vow to continue fighting Santos to protect Country",
+      "url": "https://marketforces.org.au/gomeroi-traditional-owners-vow-to-continue-fighting-santos-to-protect-country"
+    },
+    {
+      "author": "PRI Collaboration Platform",
+      "year": "n.d.",
+      "title": "Santos Limited: Capital protection",
+      "url": "https://collaborate.unpri.org/group/10476/home"
+    },
+    {
+      "author": "Santos",
+      "year": "2025, April 9",
+      "title": "2025 annual general meeting addresses",
+      "url": "https://financialreports.eu/filings/santos-limited/agm-information/2025/38219079/"
+    },
+    {
+      "author": "Market Forces",
+      "year": "2025",
+      "title": "Santos climate plan vote",
+      "url": "https://www.marketforces.org.au/?p=79909"
+    },
+    {
+      "author": "Australasian Centre for Corporate Responsibility",
+      "year": "2021",
+      "title": "Santos shareholders repudiate board's climate direction in world first vote",
+      "url": "https://accr.org.au/news/santos-shareholders-repudiate-boards-climate-direction-in-world-first-vote"
+    }
+  ]
+}
