@@ -24,7 +24,7 @@
  "GXH": "Health Care Equipment & Services",
  "HLG": "Consumer Discretionary Distribution & Retail",
  "IPL": "Equity Real Estate Investment Trusts (REITs)",
- "IPR": "Class Pend",
+ "IPR": "Materials",
  "KPG": "Equity Real Estate Investment Trusts (REITs)",
  "LIC": "Food, Beverage & Tobacco",
  "LOC": "Technology Hardware & Equipment",
@@ -46,7 +46,6 @@
  "PYS": "Software & Services",
  "RAD": "Health Care Equipment & Services",
  "RGI": "Materials",
- "RTO": "Class Pend",
  "RUA": "Pharmaceuticals, Biotechnology & Life Sciences",
  "SAN": "Food, Beverage & Tobacco",
  "SCL": "Food, Beverage & Tobacco",
@@ -64,5 +63,6 @@
  "VCT": "Utilities",
  "VHP": "Equity Real Estate Investment Trusts (REITs)",
  "WCO": "Commercial & Professional Services",
- "WHS": "Consumer Discretionary Distribution & Retail"
+ "WHS": "Consumer Discretionary Distribution & Retail",
+ "BGH": "Real Estate Management & Development"
 }

@@ -31,8 +31,8 @@ jobs:
         run: |
           python3 tools/fetch_nzx.py --debug AIR
           python3 tools/fetch_nzx.py --debug FPH
-          python3 tools/fetch_nzx.py
-          head -c 3000 data/listings/nzx_details.json
+          python3 tools/fetch_nzx.py --list
+          cat reports/nzx-changes.md || true
 
       - name: Download ASX list and company details
         if: inputs.task == 'full' || inputs.task == ''
@@ -41,7 +41,9 @@ jobs:
       - name: Download NZX company details
         if: inputs.task == 'full' || inputs.task == ''
         continue-on-error: true
-        run: python3 tools/fetch_nzx.py
+        run: |
+          python3 tools/fetch_nzx.py
+          python3 tools/fetch_nzx.py --list
 
       - name: Check source links
         if: inputs.task != 'nzx-test'

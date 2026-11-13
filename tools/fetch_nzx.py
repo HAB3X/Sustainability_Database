@@ -77,7 +77,43 @@ def parse(page):
     return found
 
 
+MARKET_URL = "https://www.nzx.com/markets/NZSX"
+
+
+def list_changes(codes):
+    """Compare the NZX Main Board with our list and write reports/nzx-changes.md for a person to review.
+
+    The market page also lists funds and other non-company securities, so new codes are reported
+    rather than added automatically."""
+    page = get(MARKET_URL)
+    found = {}
+    for m in re.finditer(r'href="/instruments/([A-Z0-9]{2,6})"[^>]*>(.*?)</a>', page, flags=re.S):
+        code, inner = m.group(1), text_of(m.group(2)).replace("\n", " ").strip()
+        found.setdefault(code, inner)
+    if len(found) < 80:
+        print(f"NZX market page gave only {len(found)} codes; not writing a report.")
+        return
+    ours = set(codes)
+    new = sorted(set(found) - ours)
+    gone = sorted(ours - set(found))
+    os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
+    lines = ["# NZX Main Board changes", "",
+             f"Checked {len(found)} codes on {MARKET_URL}. Our list has {len(ours)} companies.", "",
+             "## On the NZX but not in our list", "",
+             "Add operating companies to data/listings/raw/nzx.csv (and a sector to nzx_sectors.json). Ignore funds and other non-company securities.", ""]
+    lines += [f"- {c} {found[c]}" for c in new] or ["None."]
+    lines += ["", "## In our list but not on the NZX page (possibly delisted or renamed)", ""]
+    lines += [f"- {c}" for c in gone] or ["None."]
+    with open(os.path.join(ROOT, "reports", "nzx-changes.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print(f"NZX list check: {len(new)} codes not in our list, {len(gone)} of ours not found.")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--list":
+        codes = [r["code"] for r in csv.DictReader(open(os.path.join(ROOT, "data", "listings", "raw", "nzx.csv"), encoding="utf-8"))]
+        list_changes(codes)
+        return
     if len(sys.argv) > 2 and sys.argv[1] == "--debug":
         page = get(URL.format(code=sys.argv[2]))
         print(json.dumps(parse(page), indent=1))
