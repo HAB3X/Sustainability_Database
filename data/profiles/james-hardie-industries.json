@@ -1,0 +1,134 @@
+{
+  "slug": "james-hardie-industries",
+  "headquarters": "Dublin, Ireland (operations HQ in Chicago, USA)",
+  "founded": "1888",
+  "employees": "",
+  "website": "https://www.jameshardie.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A global maker of fibre cement cladding and, since buying AZEK in 2025, composite decking. It has cut operational emissions and improved recycling, but shareholders ousted its chair after it bought AZEK without a vote.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Makes Hardie fibre cement siding and boards, fermacell fibre gypsum, and TimberTech and AZEK composite and PVC decking, mainly sold in North America, Europe, Australia and New Zealand.",
+  "flags": [
+    {
+      "label": "Plastics",
+      "level": "medium",
+      "note": "AZEK makes PVC and composite decking and building products, with a goal to use 1 billion pounds of recycled content a year",
+      "s": [
+        1
+      ]
+    }
+  ],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "D",
+    "why": {
+      "t": "Steady operational progress and strong recycling in Asia Pacific, but a large shift into PVC-based products and a governance backlash over the AZEK deal.",
+      "s": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Regional scope 1 and 2 targets that roll up to longer-term goals; scope 1 and 2 emissions cut 14% by FY2025 from 2021",
+      "s": [
+        1,
+        4
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions 14% in FY2025 from a 2021 baseline.",
+        "s": [
+          1
+        ]
+      },
+      {
+        "t": "Sends 98% less waste to landfill in Asia Pacific by recycling it or passing it to other companies.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Diverted just over 11% of manufacturing waste from landfill at its North American fibre cement plants.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Launched a global human rights policy and audited high-risk tier-one suppliers.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Fibre cement products are non-combustible, which can help protect homes from bushfires.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Shareholders voted out chair Anne Lloyd after the $8.4 billion AZEK acquisition went ahead without a shareholder vote.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    9,
+    11,
+    12
+  ],
+  "references": [
+    {
+      "author": "James Hardie Industries",
+      "year": "2025",
+      "title": "Form 6-K: 2025 sustainability report",
+      "url": "https://www.sec.gov/Archives/edgar/data/1159152/000115915225000034/ex9922025sustainabilityr.htm"
+    },
+    {
+      "author": "James Hardie Industries",
+      "year": "2025, August 25",
+      "title": "James Hardie releases annual sustainability report",
+      "url": "https://www.jameshardie.com/all-about-james-hardie/press-releases/performance/james-hardie-releases-annual-sustainability-report-2025/"
+    },
+    {
+      "author": "Bloomberg",
+      "year": "2025, October 29",
+      "title": "James Hardie investors oust chair after divisive AZEK deal",
+      "url": "https://www.bloomberg.com/news/articles/2025-10-29/james-hardie-shareholders-oust-chair-after-divisive-azek-deal"
+    },
+    {
+      "author": "Tirto (PR Newswire)",
+      "year": "2025",
+      "title": "James Hardie releases annual sustainability report",
+      "url": "https://tirto.id/james-hardie-releases-annual-sustainability-report-hg9G"
+    },
+    {
+      "author": "Finviz (PR Newswire)",
+      "year": "2025, September 3",
+      "title": "James Hardie releases annual sustainability report",
+      "url": "https://finviz.com/news/157347/james-hardie-releases-annual-sustainability-report"
+    }
+  ]
+}

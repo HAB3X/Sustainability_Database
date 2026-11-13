@@ -1,0 +1,156 @@
+{
+  "slug": "bluescope-steel",
+  "headquarters": "Melbourne, VIC",
+  "founded": "2002",
+  "employees": "",
+  "website": "https://www.bluescope.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "Australia's largest steelmaker, running the Port Kembla blast furnace steelworks plus plants in New Zealand and the US. Its blast furnace operations are among the most efficient globally, but it is relining a coal-based blast furnace while it develops lower-emissions ironmaking.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Makes flat steel and coated and painted steel products such as COLORBOND and ZINCALUME, at Port Kembla in NSW, Western Port in Victoria, Glenbrook in New Zealand and North Star in Ohio.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "B",
+    "governance": "B",
+    "why": {
+      "t": "Ahead of its 2030 steelmaking intensity target and investing in new ironmaking technology, but its targets are intensity-based, its net zero goal covers only its own operations and depends on outside enablers, and it is extending blast furnace life.",
+      "s": [
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut steelmaking emissions intensity 12% by 2030 (from FY2018) and reach net zero scope 1 and 2 by 2050, subject to five key enablers",
+      "s": [
+        2,
+        6
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut steelmaking emissions intensity 14% from FY2018 by FY2025, ahead of its 2030 target.",
+        "s": [
+          4
+        ]
+      },
+      {
+        "t": "Is relining Port Kembla's No. 6 blast furnace at a cost of about $1.15 billion.",
+        "s": [
+          3
+        ]
+      },
+      {
+        "t": "Leads the NeoSmelt project for an electric smelting furnace, which could cut emissions intensity by up to 80% compared with a typical blast furnace.",
+        "s": [
+          7
+        ]
+      },
+      {
+        "t": "Trialled biochar to replace up to 30% of coal injected into the blast furnace.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Port Kembla is in the top 15% of blast furnace steelworks worldwide for emissions intensity.",
+      "s": [
+        2
+      ]
+    },
+    {
+      "t": "Port Kembla and Western Port are certified under the ResponsibleSteel standard.",
+      "s": [
+        8
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Says reaching net zero depends on enablers including affordable renewable energy and hydrogen.",
+      "s": [
+        6
+      ]
+    },
+    {
+      "t": "Its targets measure emissions per tonne of steel rather than total emissions.",
+      "s": [
+        5
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9,
+    12,
+    13
+  ],
+  "references": [
+    {
+      "author": "BlueScope",
+      "year": "2025",
+      "title": "FY2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/bluescope-steel/2025/sustainability-report"
+    },
+    {
+      "author": "BlueScope",
+      "year": "n.d.",
+      "title": "Climate action",
+      "url": "https://bluescopesteel.com.au/resources/articles/climate-action"
+    },
+    {
+      "author": "NSW Net Zero Commission",
+      "year": "2025",
+      "title": "BlueScope submission",
+      "url": "https://www.netzerocommission.nsw.gov.au/sites/default/files/2025-07/BlueScope.pdf"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "BlueScope Steel Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/bluescope-steel/2025/sustainability-report"
+    },
+    {
+      "author": "Tracenable",
+      "year": "2025",
+      "title": "BlueScope Steel climate targets",
+      "url": "https://tracenable.com/company/bluescope-steel/climate-targets"
+    },
+    {
+      "author": "NAB",
+      "year": "2025",
+      "title": "Decarbonising steel: BlueScope's $400m bet on clean innovation",
+      "url": "https://www.nab.com.au/news/sustainability-community/decarbonising-steel-bluescope-s-400m-bet-on-clean-innovation"
+    },
+    {
+      "author": "BlueScope",
+      "year": "n.d.",
+      "title": "Decarbonisation update: Project NeoSmelt",
+      "url": "https://bluescopesteel.com.au/resources/articles/decarbonisation-update-project-neosmelt"
+    },
+    {
+      "author": "BlueScope",
+      "year": "2024",
+      "title": "FY2024 sustainability reporting suite",
+      "url": "https://steel.com.au/resources/articles/fy2024-sustainability-reporting-suite"
+    }
+  ]
+}

@@ -40,7 +40,7 @@ ACRONYMS = {"AGL","ANZ","APA","ALS","IGO","QBE","IAG","AMP","ASX","NIB","REA","G
             "VEEM","WA","WA1","WAM","WCM","XRF","CBA","NAB","ORG","QAN","TLS","WES","WOW","COL","MQG","CAR","SEEK",
             "GQG","DXN","EQT","CPT","H2G","H3","HMC","IMDEX","IODM","LCL","MGX","N1","NT","NH3","OD6","PC","PDI","PTR",
             "QX","RLF","S32","SIV","SQX","TG","US1","VHM","VRX","X2M","XPON","XREF","3D","3P","4DS","5G","6K","8I","DPM","EMC","EQ","PT","GMG","ATM"}
-NAME_FIXES = {"RIO Tinto": "Rio Tinto", "Wisetech": "WiseTech", "Seek Limited": "SEEK Limited", "Resmed": "ResMed", "Jb Hi-Fi": "JB Hi-Fi"}
+NAME_FIXES = {"RIO Tinto": "Rio Tinto", "Wisetech": "WiseTech", "Seek Limited": "SEEK Limited", "Resmed": "ResMed", "Jb Hi-Fi": "JB Hi-Fi", "Bluescope": "BlueScope", "Nextdc": "NEXTDC"}
 SMALL = {"AND","OF","THE","DE","Y","FOR"}
 
 def tidy_name(raw, code=None):

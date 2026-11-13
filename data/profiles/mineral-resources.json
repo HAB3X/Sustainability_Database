@@ -1,0 +1,166 @@
+{
+  "slug": "mineral-resources",
+  "headquarters": "Perth, WA",
+  "founded": "2006",
+  "employees": "",
+  "website": "https://www.mineralresources.com.au",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "A Perth mining services company that also runs iron ore and lithium mines, including the new Onslow Iron project in the Pilbara. It has a net zero 2050 goal, but it has been through a major governance scandal involving its founder and managing director.",
+    "s": [
+      1,
+      2,
+      3
+    ]
+  },
+  "does": "Provides crushing, haulage and other mining services, and mines iron ore at Onslow Iron and in the Yilgarn, and lithium at Mt Marion, Wodgina and Bald Hill in Western Australia.",
+  "flags": [],
+  "rating": {
+    "climate": "C",
+    "environment": "C",
+    "social": "C",
+    "governance": "E",
+    "why": {
+      "t": "A credible operational climate roadmap, but a board investigation found its managing director did not consistently act with integrity, and he has stayed on after promising to step down.",
+      "s": [
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Net zero operational (scope 1 and 2) emissions by 2050, and a 45% cut in emissions intensity by FY2035",
+      "s": [
+        1,
+        2
+      ]
+    },
+    "points": [
+      {
+        "t": "Published a net zero roadmap in FY2021 that focuses on displacing diesel, renewable power and electrifying equipment.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Plans to move Onslow Iron's road trains from diesel to electric.",
+        "s": [
+          7
+        ]
+      },
+      {
+        "t": "Installed a 2.1 megawatt solar and battery system at its Wonmunna iron ore project.",
+        "s": [
+          8
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Reported zero fatalities in FY2025.",
+      "s": [
+        9
+      ]
+    },
+    {
+      "t": "Onslow Iron uses enclosed transhippers instead of building a deep-water port, which reduces its environmental footprint.",
+      "s": [
+        10
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Its board found managing director Chris Ellison used company resources for his personal benefit, and fined him $8.8 million.",
+      "s": [
+        4
+      ]
+    },
+    {
+      "t": "ASIC closed its investigation in September 2026 without taking enforcement action.",
+      "s": [
+        5
+      ]
+    },
+    {
+      "t": "Dropped its plan for Ellison to step down by mid-2026.",
+      "s": [
+        6
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    8,
+    9
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2024",
+      "title": "Mineral Resources Ltd 2024 sustainability report",
+      "url": "https://www.sustainabilityreports.com/mineral-resources/2024/sustainability-report"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "n.d.",
+      "title": "Climate change",
+      "url": "https://www.mineralresources.com.au/sustainability/environment/climate-change/"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "n.d.",
+      "title": "Onslow Iron project",
+      "url": "https://www.mineralresources.com.au/our-business/onslow-iron-project/"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "2024, November 4",
+      "title": "Board update on governance matters [ASX announcement]",
+      "url": "https://announcements.asx.com.au/asxpdf/20241104/pdf/06b093tb1fn1dm.pdf"
+    },
+    {
+      "author": "Accounting Times",
+      "year": "2026, September 4",
+      "title": "ASIC ends alleged tax evasion investigation into minerals company",
+      "url": "https://www.accountingtimes.com.au/profession/asic-ends-alleged-tax-evasion-investigation-into-minerals-company"
+    },
+    {
+      "author": "Australian Mining Review",
+      "year": "2025",
+      "title": "MinRes bins succession plans, Ellison retains power",
+      "url": "https://australianminingreview.com.au/?p=50484"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "n.d.",
+      "title": "MinRes first to secure electric MEVCO utes",
+      "url": "https://www.mineralresources.com.au/news-media/minres-first-to-secure-electric-mevco-utes/"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "n.d.",
+      "title": "Wonmunna solar array helps power our energy future",
+      "url": "https://www.mineralresources.com.au/news-media/wonmunna-solar-array-helps-power-our-energy-future/"
+    },
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Mineral Resources Ltd 2025 sustainability report",
+      "url": "https://www.sustainabilityreports.com/mineral-resources/2025/sustainability-report"
+    },
+    {
+      "author": "Mineral Resources",
+      "year": "n.d.",
+      "title": "Onslow Iron project overview",
+      "url": "https://mineralresources.com.au/our-business/iron-ore/onslow-iron-project"
+    }
+  ]
+}

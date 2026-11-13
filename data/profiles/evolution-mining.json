@@ -1,0 +1,120 @@
+{
+  "slug": "evolution-mining",
+  "headquarters": "Sydney, NSW",
+  "founded": "2011",
+  "employees": "",
+  "website": "https://evolutionmining.com",
+  "last_reviewed": "13 November 2026",
+  "summary": {
+    "t": "One of Australia's largest gold miners, with mines in New South Wales, Queensland, Western Australia and Canada and a growing copper business. It is cutting emissions mostly by buying renewable electricity.",
+    "s": [
+      1,
+      2
+    ]
+  },
+  "does": "Mines gold and copper at Cowal and Northparkes in NSW, Ernest Henry and Mt Rawdon in Queensland, Mungari in WA, plus operations in Canada.",
+  "flags": [],
+  "rating": {
+    "climate": "B",
+    "environment": "C",
+    "social": "C",
+    "governance": "B",
+    "why": {
+      "t": "An absolute emissions target that it is on track to meet, strong safety gains and good reporting, though gold mining has a large land, water and waste footprint.",
+      "s": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "climate": {
+    "target": {
+      "t": "Cut absolute scope 1 and 2 emissions 30% by 2030 from FY2020 and reach net zero by 2050",
+      "s": [
+        2,
+        3
+      ]
+    },
+    "points": [
+      {
+        "t": "Cut scope 1 and 2 emissions about 17% from its FY2020 baseline in FY2025.",
+        "s": [
+          1,
+          3
+        ]
+      },
+      {
+        "t": "Signed renewable power contracts that step up clean electricity supply through 2030.",
+        "s": [
+          2
+        ]
+      },
+      {
+        "t": "Its target is for absolute emissions, not just emissions per tonne.",
+        "s": [
+          2
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "t": "Improved its injury rate by about 35% in FY2025 and recorded zero fatalities.",
+      "s": [
+        1,
+        4
+      ]
+    },
+    {
+      "t": "Met 93% of its sustainability targets in FY2025.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "t": "Women made up 21% of its workforce in FY2025, just short of its 22% target.",
+      "s": [
+        3
+      ]
+    }
+  ],
+  "governance": {
+    "iss": null,
+    "points": []
+  },
+  "people": [],
+  "sdgs": [
+    6,
+    8,
+    13
+  ],
+  "references": [
+    {
+      "author": "Sustainability Reports",
+      "year": "2025",
+      "title": "Evolution Mining Ltd 2025 annual report with sustainability disclosures",
+      "url": "https://www.sustainabilityreports.com/evolution-mining/2025/annual-report"
+    },
+    {
+      "author": "GreentechLead",
+      "year": "2025",
+      "title": "Evolution Mining sustainability report cuts GHG emissions",
+      "url": "https://greentechlead.com/?p=54809"
+    },
+    {
+      "author": "Evolution Mining",
+      "year": "n.d.",
+      "title": "Sustainability: FY25 highlights",
+      "url": "https://evolutionmining.com/?p=444"
+    },
+    {
+      "author": "FilingReader",
+      "year": "2025, October 15",
+      "title": "Evolution Mining hits record profit and production",
+      "url": "https://filingreader.com/news-wire/sydney/2025-10-15/evolution-mining-hits-record-profit-and-production-strengthens-balance"
+    }
+  ]
+}
