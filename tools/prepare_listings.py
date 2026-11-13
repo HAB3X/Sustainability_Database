@@ -74,9 +74,9 @@ def slugify(name):
 # company's main business; check and correct as profiles are researched)
 NZX_SECTORS = json.load(open(os.path.join(OUT, "nzx_sectors.json")))
 
-asx = []
-for f in sorted(glob.glob(os.path.join(RAW, "asx-*.csv"))):
-    asx += list(csv.reader(open(f, encoding="utf-8")))
+# ASX file format: a title line, a blank line, a header row, then one row per company
+with open(os.path.join(RAW, "asx.csv"), encoding="utf-8-sig") as fh:
+    asx = [r for r in csv.reader(fh) if len(r) == 3 and r[1] != "ASX code"]
 nzx = list(csv.DictReader(open(os.path.join(RAW, "nzx.csv"), encoding="utf-8")))
 
 kept, excluded = [], []
