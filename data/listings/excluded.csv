@@ -8,6 +8,7 @@ ASX,AC1,AIR CHANGE INTERNATIONAL LIMITED.,"Quoted on the NSX, not the ASX (liste
 ASX,AC2,ALLIED CREDIT ABS TRUST 2025-1P,Securitisation or debt trust
 ASX,AC3,ALLIED CREDIT ABS TRUST 2025-2,Securitisation or debt trust
 ASX,AC4,ALLIED CREDIT ABS TRUST 2026-1,Securitisation or debt trust
+ASX,AC5,ALLIED CREDIT ABS TRUST 2026-2P,Securitisation or debt trust
 ASX,AF2,ANGLE ASSET FINANCE - RADIAN TRUST 2025-1,Securitisation or debt trust
 ASX,AF7,ANGLE ASSET FINANCE - RADIAN TRUST 2025-2,Securitisation or debt trust
 ASX,AF9,ANGLE ASSET FINANCE - RADIAN TRUST 2026-1,Securitisation or debt trust
@@ -102,8 +103,8 @@ ASX,LO1,LLOYDS BANKING GROUP PLC,Foreign bank debt issuer
 ASX,ML3,MA MONEY PINNACLE RESIDENTIAL SECURITISATION TRUST 2025-1,Securitisation or debt trust
 ASX,ML4,MA MONEY RESIDENTIAL SECURITISATION TRUST 2024-1,Securitisation or debt trust
 ASX,ML2,MA MONEY RESIDENTIAL SECURITISATION TRUST 2025-1,Securitisation or debt trust
+ASX,ML5,MA MONEY RESIDENTIAL SECURITISATION TRUST 2026-1,Securitisation or debt trust
 ASX,MBL,MACQUARIE BANK LIMITED,Notes issuer (Macquarie subsidiary)
-ASX,MZF,MEDALLION TRUST SERIES 2016-1,Securitisation or debt trust
 ASX,MZT,MEDALLION TRUST SERIES 2016-2,Securitisation or debt trust
 ASX,MZ1,MEDALLION TRUST SERIES 2017-1,Securitisation or debt trust
 ASX,MZ2,MEDALLION TRUST SERIES 2017-2,Securitisation or debt trust
@@ -121,7 +122,6 @@ ASX,NFN,NUFARM FINANCE (NZ) LIMITED,Debt issuer (Nufarm subsidiary)
 ASX,OR2,ORDE SERIES 2025-1 TRUST,Securitisation or debt trust
 ASX,OR4,ORDE SERIES 2026-1 TRUST,Securitisation or debt trust
 ASX,ZOR,ORDINARY (UNLISTED/LISTED - COSACS),Exchange administrative code
-ASX,PA1,PANORAMA AUTO TRUST 2023-1,Securitisation or debt trust
 ASX,PA3,PANORAMA AUTO TRUST 2023-3,Securitisation or debt trust
 ASX,PA2,PANORAMA AUTO TRUST 2024-1,Securitisation or debt trust
 ASX,PA4,PANORAMA AUTO TRUST 2024-3,Securitisation or debt trust
@@ -130,10 +130,11 @@ ASX,PA6,PANORAMA AUTO TRUST 2025-3,Securitisation or debt trust
 ASX,PA7,PANORAMA AUTO TRUST 2026-1,Securitisation or debt trust
 ASX,PA8,PANORAMA AUTO TRUST 2026-2,Securitisation or debt trust
 ASX,PMI,PEGMONT MINES LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"
+ASX,PC3,PEPPER COMMERCIAL AND RESIDENTIAL SECURITIES TRUST NO. 2,Securitisation or debt trust
+ASX,PP3,PEPPER PRIME TRUST 2026-1,Securitisation or debt trust
 ASX,PEP,PEPPER RESIDENTIAL SECURITIES TRUST NO. 39,Securitisation or debt trust
 ASX,PR4,PEPPER RESIDENTIAL SECURITIES TRUST NO. 40,Securitisation or debt trust
 ASX,PR5,PEPPER RESIDENTIAL SECURITIES TRUST NO. 41,Securitisation or debt trust
-ASX,PU6,PEPPER SPARKZ TRUST NO.6,Securitisation or debt trust
 ASX,PU8,PEPPER SPARKZ TRUST NO.8,Securitisation or debt trust
 ASX,PU9,PEPPER SPARKZ TRUST NO.9,Securitisation or debt trust
 ASX,PEQ,PRITCHARD EQUITY LIMITED,"Quoted on the NSX, not the ASX (listed under NSX)"

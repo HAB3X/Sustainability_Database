@@ -15,10 +15,9 @@ slug,name,asx_code,nzx_code,other_codes,sector,headquarters,website,index,profil
 8common,8common Limited,8CO,,,Software & Services,"Sydney, NSW",http://www.8common.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/8common.html
 8i-holdings,8I Holdings Ltd,8IH,,,Financial Services,"Subiaco, WA",http://8iholdings.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/8i-holdings.html
 abacus-group,Abacus Group,ABG,,,Real estate investment trusts (REITs),"Sydney, NSW",http://www.abacusgroup.com.au,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/abacus-group.html
-abc-commodities,ABC Commodities Limited,ABC,,,Not yet classified,"Perth, WA",https://www.abccom.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/abc-commodities.html
+abc-commodities,ABC Commodities Limited,ABC,,,Materials,"Perth, WA",https://www.abccom.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/abc-commodities.html
 abx-group,ABX Group Limited,ABX,,,Materials,"Melbourne, VIC",http://www.abxgroup.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/abx-group.html
 academies-australasia-group,Academies Australasia Group Limited,AKG,,,Consumer Services,"Sydney, NSW",http://www.academies.edu.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/academies-australasia-group.html
-accelerate-resources,Accelerate Resources Limited,AX8,,,Materials,"West Perth, WA",http://www.ax8.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/accelerate-resources.html
 accent-group,Accent Group Limited,AX1,,,Consumer Discretionary Distribution & Retail,"Richmond, VIC",http://www.accentgr.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/accent-group.html
 accent-resources,Accent Resources NL,ACS,,,Materials,"Melbourne, VIC",http://www.accentresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/accent-resources.html
 accordant-group,Accordant Group Limited,,AGL,,Commercial & Professional Services,"Auckland, NZ",https://accordant.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/accordant-group.html
@@ -35,6 +34,7 @@ acusensus,Acusensus Limited,ACE,,,Software & Services,"Melbourne, VIC",https://w
 adairs,Adairs Limited,ADH,,,Consumer Discretionary Distribution & Retail,"Chadstone, VIC",http://www.adairs.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adairs.html
 adalta,Adalta Limited,1AD,,,"Pharmaceuticals, Biotechnology & Life Sciences","Camberwell, VIC",http://www.adalta.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adalta.html
 adavale-resources,Adavale Resources Limited,ADD,,,Energy,"West Leederville, WA",https://www.adavaleresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adavale-resources.html
+adaven,Adaven Limited,ADA,,,Materials,"Subiaco, WA",https://www.od6metals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adaven.html
 adheris-health,Adheris Health Limited,AHE,,,Health Care Equipment & Services,"Camberwell, VIC",https://adheris.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adheris-health.html
 adherium,Adherium Limited,ADR,,,Health Care Equipment & Services,"Melbourne, VIC",http://www.adherium.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adherium.html
 adisyn,Adisyn Ltd,AI1,,,Software & Services,"Victoria Park, WA",https://adisyn.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adisyn.html
@@ -52,7 +52,6 @@ advancetc,AdvanceTC Limited,,,NSX: A88,Not yet classified,,,,basic,,,,,,,,,,,,,,
 adveritas,Adveritas Limited,AV1,,,Software & Services,"Bentley, WA",http://www.adveritas.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adveritas.html
 adx-energy,ADX Energy Ltd,ADX,,,Energy,"Nedlands, WA",http://www.adxenergy.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adx-energy.html
 adyton-resources,Adyton Resources Corporation,,,PNGX: ADY,Materials,Papua New Guinea,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/adyton-resources.html
-aeeris,Aeeris Ltd,AER,,,Media & Entertainment,"Sydney, NSW",http://www.aeeris.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/aeeris.html
 aeris-environmental,Aeris Environmental Ltd,AEI,,,Commercial & Professional Services,"Rosebery, NSW",https://aeris.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/aeris-environmental.html
 aeris-resources,Aeris Resources Limited,AIS,,,Materials,"Brisbane, QLD",http://www.aerisresources.com.au/,,basic,,,,,,,,,,46358,84582,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/aeris-resources.html
 aerometrex,Aerometrex Limited,AMX,,,Commercial & Professional Services,"Glynde, SA",https://aerometrex.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/aerometrex.html
@@ -100,8 +99,9 @@ alterity-therapeutics,Alterity Therapeutics Limited,ATH,,,"Pharmaceuticals, Biot
 alternative-investment-trust,Alternative Investment Trust,AIQ,,,Investment Companies & Funds,"Sydney, NSW",http://www.thealternativeinvestmenttrust.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/alternative-investment-trust.html
 altitude-minerals,Altitude Minerals Ltd,ATT,,,Materials,"Norwood, SA",https://altitudeminerals.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/altitude-minerals.html
 altoro-metals,Altoro Metals Limited,ARO,,,Materials,"Perth, WA",https://www.variscan.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/altoro-metals.html
+altrica-advanced-materials,Altrica Advanced Materials Limited,AXM,,,Materials,"West Perth, WA",https://impactminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/altrica-advanced-materials.html
 alurion-resources,Alurion Resources Limited,ALU,,,Materials,"Sydney, NSW",https://alurionresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/alurion-resources.html
-alvear-tungsten,Alvear Tungsten Limited,ATW,,,Not yet classified,"Melbourne, VIC",https://alveartungsten.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/alvear-tungsten.html
+alvear-tungsten,Alvear Tungsten Limited,ATW,,,Materials,"Melbourne, VIC",https://alveartungsten.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/alvear-tungsten.html
 alvo-minerals,Alvo Minerals Limited,ALV,,,Materials,"Welshpool, WA",http://www.alvo.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/alvo-minerals.html
 ama-group,AMA Group Limited,AMA,,,Commercial & Professional Services,"Melbourne, VIC",http://www.amagroupltd.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ama-group.html
 amaero,Amaero Inc,3DA,,,Capital Goods,"Wilmington County Of New Castle, United States Of America",https://amaeroinc.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/amaero.html
@@ -138,6 +138,7 @@ anz-group-holdings,ANZ Group Holdings Limited,ANZ,ANZ,,Banks,"Melbourne, VIC",ht
 aofrio,AoFrio Limited,,AOF,,Capital Goods,"Auckland, NZ",http://www.wdtl.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/aofrio.html
 apa-group,APA Group,APA,,,Utilities,"Sydney, NSW",https://www.apa.com.au,S&P/ASX 50,full,D,D,C,C,B,yes,Oil and gas (high),Partial,,1862642,150470,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/apa-group.html
 apc-minerals,APC Minerals Limited,APC,,,Materials,"Perth, WA",http://www.australianpotash.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/apc-minerals.html
+apc-spatium-royalties,Apc Spatium Royalties Ltd,ARY,,,Not yet classified,"Carlton, VIC",https://apcspatiumroyalties.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/apc-spatium-royalties.html
 apollo-minerals,Apollo Minerals Limited,AON,,,Materials,"Perth, WA",http://www.apollominerals.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/apollo-minerals.html
 appen,Appen Limited,APX,,,Software & Services,"Sydney, NSW",http://www.appen.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/appen.html
 aquirian,Aquirian Limited,AQN,,,Commercial & Professional Services,"Perth, WA",https://www.aquirian.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/aquirian.html
@@ -269,7 +270,7 @@ bank-of-queensland,Bank of Queensland Limited,BOQ,,,Banks,"Brisbane, QLD",https:
 bannerman-energy,Bannerman Energy Ltd,BMN,,,Energy,"Subiaco, WA",http://www.bannermanenergy.com,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bannerman-energy.html
 bapcor,Bapcor Limited,BAP,,,Consumer Discretionary Distribution & Retail,"Melbourne Airport, VIC",http://www.bapcor.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bapcor.html
 barkly-rare-earths,Barkly Rare Earths Limited,BAK,,,Materials,"West Perth, WA",https://www.barklyrareearths.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barkly-rare-earths.html
-barramundi,Barramundi Limited,,BRM,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barramundi.html
+barramundi,Barramundi Limited,,BRM,,Investment Companies & Funds,"Auckland, NZ",http://www.barramundi.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barramundi.html
 barrenjoey-group,Barrenjoey Group Limited,BJY,,,Financial Services,"Sydney, NSW",https://barrenjoey.com/,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barrenjoey-group.html
 barton-gold-holdings,Barton Gold Holdings Limited,BGD,,,Materials,"Adelaide, SA",https://bartongold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barton-gold-holdings.html
 barys-resources,Barys Resources Limited,BRY,,,Materials,"Perth, WA",https://barysresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/barys-resources.html
@@ -305,6 +306,7 @@ besra-gold,Besra Gold Inc,BEZ,,,Materials,"On, Canada",http://www.besra.com/,,ba
 betmakers-technology-group,Betmakers Technology Group Ltd,BET,,,Consumer Services,"Melbourne, VIC",http://www.thebetmakers.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/betmakers-technology-group.html
 betr-entertainment,Betr Entertainment Limited,BBT,,,Consumer Services,"Sydney, NSW",https://www.betr.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/betr-entertainment.html
 bettube-corporation,BetTube Corporation Ltd,,,NSX: BOX,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bettube-corporation.html
+beyond-discovery,Beyond Discovery Limited,BYD,,,Materials,"Subiaco, WA",https://hightechmetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/beyond-discovery.html
 bg-holdings-group,BG Holdings Group Limited,,BGH,,Real Estate Management & Development,"Auckland, NZ",http://www.bgholdings.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bg-holdings-group.html
 bhagwan-marine,Bhagwan Marine Limited,BWN,,,Transportation,"Perth, WA",https://www.bhagwanmarine.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bhagwan-marine.html
 bhp-group,BHP Group Limited,BHP,,,Materials,"Melbourne, VIC",https://www.bhp.com,S&P/ASX 20,full,D,D,E,D,C,,Thermal coal (medium); Land and biodiversity (high); Human rights and labour (medium),Partial,"InfluenceMap band D+, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",3379337,1327099,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/bhp-group.html
@@ -329,6 +331,7 @@ blis-technologies,BLIS Technologies Limited,,BLT,,"Pharmaceuticals, Biotechnolog
 block,"Block, Inc",XYZ,,,Financial Services,"Barangaroo, NSW",https://block.xyz,S&P/ASX 100,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/block.html
 bls-pharmaceuticals,BLS Pharmaceuticals Limited,BLS,,,Household & Personal Products,"Sydney, NSW",http://www.bioxyne.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bls-pharmaceuticals.html
 blue-energy,Blue Energy Limited,BLU,,,Energy,"Brisbane, QLD",http://www.blueenergy.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/blue-energy.html
+blue-horizon-intel,Blue Horizon Intel Ltd,BHI,,,Media & Entertainment,"Sydney, NSW",http://www.aeeris.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/blue-horizon-intel.html
 blue-star-helium,Blue Star Helium Limited,BNL,,,Energy,"Perth, WA",http://www.bluestarhelium.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/blue-star-helium.html
 bluescope-steel,BlueScope Steel Limited,BSL,,,Materials,"Melbourne, VIC",https://www.bluescope.com,S&P/ASX 50,full,B,C,C,B,B,,,Weak,"InfluenceMap band C-, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",6223931,786481,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/bluescope-steel.html
 bluestone-prime-2024-1-trust,Bluestone Prime 2024-1 Trust,BS1,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/bluestone-prime-2024-1-trust.html
@@ -387,7 +390,7 @@ cann-group,Cann Group Limited,CAN,,,"Pharmaceuticals, Biotechnology & Life Scien
 cannindah-resources,Cannindah Resources Limited,CAE,,,Materials,"Perth, WA",http://www.cannindah.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/cannindah-resources.html
 canterbury-resources,Canterbury Resources Limited,CBY,,,Materials,"Pyrmont, NSW",http://www.canterburyresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/canterbury-resources.html
 canyon-resources,Canyon Resources Limited,CAY,,,Materials,"West Perth, WA",http://www.canyonresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/canyon-resources.html
-capability-x,Capability X Limited,CX8,,,Not yet classified,"West Leederville, WA",https://www.capabilityx.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/capability-x.html
+capability-x,Capability X Limited,CX8,,,Technology Hardware & Equipment,"West Leederville, WA",https://www.capabilityx.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/capability-x.html
 capral,Capral Limited,CAA,,,Materials,"Bundamba, QLD",http://www.capral.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/capral.html
 caprice-resources,Caprice Resources Ltd,CRS,,,Materials,"Daglish, WA",http://www.capriceresources.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/caprice-resources.html
 capricorn-metals,Capricorn Metals Ltd,CMM,,,Materials,"Perth, Western Australia",https://www.capmetals.com.au,S&P/ASX 100,full,C,D,C,C,B,,,,,109583,13,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/capricorn-metals.html
@@ -438,6 +441,7 @@ change-financial,Change Financial Limited,CCA,,,Financial Services,"Brisbane, QL
 channel-infrastructure-nz,Channel Infrastructure NZ Limited,CHI,CHI,,Energy,"Melbourne, VIC",https://channelnz.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/channel-infrastructure-nz.html
 charger-metals,Charger Metals NL,CHR,,,Materials,"West Perth, WA",https://chargermetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/charger-metals.html
 chariot-resources,Chariot Resources Ltd,CC9,,,Materials,"Perth, WA",https://www.chariotcorporation.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/chariot-resources.html
+charter-hall-deep-value-yield-reit,Charter Hall Deep Value Yield REIT,CDV,,,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/charter-hall-deep-value-yield-reit.html
 charter-hall-group,Charter Hall Group,CHC,,,Real estate investment trusts (REITs),"Sydney, New South Wales",https://www.charterhall.com.au,S&P/ASX 100,full,B,B,B,B,B,,,Strong,,8587,86482,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/charter-hall-group.html
 charter-hall-long-wale-reit,Charter Hall Long Wale REIT,CLW,,,Real estate investment trusts (REITs),"Sydney, NSW",http://www.charterhall.com.au/lwr,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/charter-hall-long-wale-reit.html
 charter-hall-retail-reit,Charter Hall Retail REIT,CQR,,,Real estate investment trusts (REITs),"Sydney, NSW",http://www.charterhall.com.au/cqr,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/charter-hall-retail-reit.html
@@ -565,11 +569,11 @@ dgl-group,DGL Group Limited,DGL,,,Materials,"Sydney, NSW",https://www.dglgroup.c
 dgr-global,DGR Global Limited,DGR,,,Materials,"Teneriffe, QLD",https://www.dgrglobal.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/dgr-global.html
 diablo-resources,Diablo Resources Limited,DBO,,,Materials,"Mount Hawthorn, WA",https://diabloresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/diablo-resources.html
 diatreme-resources,Diatreme Resources Limited,DRX,,,Materials,"Coorparoo, QLD",http://www.diatreme.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/diatreme-resources.html
-dicker-data,Dicker Data Limited,DDR,,,Technology Hardware & Equipment,"Kurnell, NSW",https://www.dickerdata.com.au,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/dicker-data.html
+dicker-data,Dicker Data Limited,DDR,,,Technology Hardware & Equipment,"Kurnell, NSW",https://www.dickerdata.com.au,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/dicker-data.html
 digico-infrastructure-reit,Digico Infrastructure REIT,DGT,,,Not yet classified,"Sydney, NSW",https://www.hmccapital.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/digico-infrastructure-reit.html
 digitalx,Digitalx Limited,DCC,,,Software & Services,"West Perth, WA",http://www.digitalx.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/digitalx.html
 dimerix,Dimerix Limited,DXB,,,"Pharmaceuticals, Biotechnology & Life Sciences","Fitzroy, VIC",http://www.dimerix.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/dimerix.html
-discovery-alaska,Discovery Alaska Limited,DAF,,,Materials,"Osborne Park, WA",http://www.discoveryalaska.com.au/IRM/content/default.aspx,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/discovery-alaska.html
+discovery-alaska,Discovery Alaska Limited,DAF,,,Materials,"Osborne Park, WA",http://www.discoveryresources.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/discovery-alaska.html
 djerriwarrh-investments,Djerriwarrh Investments Limited,DJW,,,Investment Companies & Funds,"Melbourne, VIC",http://www.djerri.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/djerriwarrh-investments.html
 doctor-care-anywhere-group,Doctor Care Anywhere Group plc,DOC,,,Health Care Equipment & Services,"United Kingdom, W1W 8Qb",https://doctorcareanywhere.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/doctor-care-anywhere-group.html
 dome-gold-mines,Dome Gold Mines Limited,DME,,,Materials,"Chippendale, NSW",http://www.domegoldmines.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/dome-gold-mines.html
@@ -595,7 +599,7 @@ dyno-nobel,Dyno Nobel Limited,DNL,,,Materials,"Melbourne, Victoria",https://www.
 e-plus,E-Plus Ltd,,,NSX: 8EP,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/e-plus.html
 e79-gold-mines,E79 Gold Mines Limited,E79,,,Materials,"Nedlands, WA",https://e79gold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/e79-gold-mines.html
 eagers-automotive,Eagers Automotive Limited,APE,,,Consumer Discretionary Distribution & Retail,"Newstead, QLD",http://www.eagersautomotive.com.au,S&P/ASX 100,basic,,,,,,,,,,38206,27686,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/eagers-automotive.html
-eagle-mountain-mining,Eagle Mountain Mining Limited,EM2,,,Materials,"Nedlands, WA",https://eaglemountain.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/eagle-mountain-mining.html
+eagle-mountain-mining,Eagle Mountain Mining Limited,EM2,,,Materials,"West Perth, WA",https://eaglemountain.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/eagle-mountain-mining.html
 earlypay,Earlypay Ltd,EPY,,,Financial Services,"North Sydney, NSW",https://www.earlypay.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/earlypay.html
 earths-energy,Earths Energy Limited,EE1,,,Materials,"Perth, WA",http://www.ee1.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/earths-energy.html
 east-gosford-districts-financial-services,East Gosford & Districts Financial Services Ltd,,,NSX: EGF,Banks,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/east-gosford-districts-financial-services.html
@@ -631,11 +635,11 @@ emerald-resources,Emerald Resources NL,EMR,,,Materials,"West Perth, WA",http://w
 emetals,Emetals Limited,EMT,,,Materials,"West Perth, WA",https://emetalslimited.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/emetals.html
 eminence-minerals,Eminence Minerals Limited,EMA,,,Materials,"Perth, WA",https://www.eqnx.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/eminence-minerals.html
 eml-payments,EML Payments Limited,EML,,,Financial Services,"Melbourne, VIC",http://www.emlpayments.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/eml-payments.html
+empax-group,Empax Group Ltd,EMD,,,Health Care Equipment & Services,"Subiaco, WA",https://emyria.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/empax-group.html
 emperor-energy,Emperor Energy Limited,EMP,,,Energy,"Sydney, NSW",http://www.emperorenergy.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/emperor-energy.html
 empire-resources,Empire Resources Limited,ERL,,,Materials,"Nedlands, WA",http://www.resourcesempire.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/empire-resources.html
 emu,EMU NL,EMU,,,Materials,"Kangaroo Point, QLD",http://www.emunl.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/emu.html
 emvision-medical-devices,Emvision Medical Devices Ltd,EMV,,,Health Care Equipment & Services,"Brisbane, QLD",http://www.emvision.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/emvision-medical-devices.html
-emyria,Emyria Limited,EMD,,,Health Care Equipment & Services,"Subiaco, WA",https://emyria.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/emyria.html
 encounter-resources,Encounter Resources Limited,ENR,,,Materials,"Subiaco, WA",http://www.encounterresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/encounter-resources.html
 endeavour-group,Endeavour Group Limited,EDV,,,Consumer Staples Distribution & Retail,"Sydney, NSW",https://www.endeavourgroup.com.au,S&P/ASX 100,full,D,C,C,D,C,yes,Alcohol (high); Gambling (high),Partial,,73548,283010,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/endeavour-group.html
 endless-solar-corporation,Endless Solar Corporation Limited,,,NSX: ESC,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/endless-solar-corporation.html
@@ -709,9 +713,9 @@ fijicare-insurance,FijiCare Insurance Ltd,,,SPX: FIL,Insurance,Fiji,,,basic,,,,,
 fin-resources,FIN Resources Limited,FIN,,,Materials,"West Perth, WA",http://www.finresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/fin-resources.html
 finbar-group,Finbar Group Limited,FRI,,,Real Estate Management & Development,"East Perth, WA",http://www.finbar.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/finbar-group.html
 finder-energy-holdings,Finder Energy Holdings Limited,FDR,,,Energy,"South Perth, WA",https://finderenergy.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/finder-energy-holdings.html
-findi,Findi Limited,FND,,,Software & Services,"Melbourne, VIC",http://www.findi.co,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/findi.html
+findi,Findi Limited,FND,,,Software & Services,"Nedlands, WA",http://www.findi.co,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/findi.html
 fineos-holdings,Fineos Corporation Holdings plc,FCL,,,Software & Services,"Ireland, D03 Ft97",http://www.fineos.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/fineos-holdings.html
-finexia-financial-group,Finexia Financial Group Limited,FNX,,,Financial Services,"Sydney, NSW",http://www.finexia.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/finexia-financial-group.html
+finexia-financial-group,Finexia Financial Group Limited,FNX,,,Financial Services,"Southport, QLD",http://www.finexia.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/finexia-financial-group.html
 firebird-metals,Firebird Metals Limited,FRB,,,Materials,"Osborne Park, WA",https://www.firebirdmetals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/firebird-metals.html
 firebrick-pharma,Firebrick Pharma Limited,FRE,,,"Pharmaceuticals, Biotechnology & Life Sciences","Melbourne, VIC",https://www.firebrickpharma.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/firebrick-pharma.html
 firefly-metals,Firefly Metals Ltd,FFM,,,Materials,"West Perth, WA",https://fireflymetals.com.au/,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/firefly-metals.html
@@ -739,11 +743,9 @@ foresta-group-holdings,Foresta Group Holdings Limited,FGH,,,Materials,"Melbourne
 forrestania-resources,Forrestania Resources Limited,FRS,,,Materials,"Perth, WA",https://forrestaniaresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/forrestania-resources.html
 forte-energy,Forte Energy Limited,FEL,,,Energy,"West Perth, WA",https://forteenergy.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/forte-energy.html
 fortescue,Fortescue Ltd,FMG,,,Materials,"Perth, WA",https://www.fortescue.com,S&P/ASX 20,full,C,B,C,C,C,,Indigenous rights (medium),Partial,,2255843,806331,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/fortescue.html
-fortifai,Fortifai Ltd,FTI,,,Media & Entertainment,"Sydney, NSW",,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/fortifai.html
 fortuna-metals,Fortuna Metals Ltd,FUN,,,Materials,"Perth, WA",https://fortunametals.limited/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/fortuna-metals.html
 fos-capital,FOS Capital Ltd,FOS,,,Capital Goods,"Richmond, VIC",https://www.foscapital.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/fos-capital.html
 free-bird-institute,Free Bird Institute Ltd,,,SPX: FBL,Consumer Services,Fiji,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/free-bird-institute.html
-freedom-care-group-holdings,Freedom Care Group Holdings Limited,FCG,,,Health Care Equipment & Services,"Sylvania, NSW",http://www.freedomcaregroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/freedom-care-group-holdings.html
 freehill-mining,Freehill Mining Limited,FHS,,,Materials,"Melbourne, VIC",http://www.freehillmining.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/freehill-mining.html
 freelancer,Freelancer Limited,FLN,,,Commercial & Professional Services,"Sydney, NSW",http://www.freelancer.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/freelancer.html
 freightways-group,Freightways Group Limited,FRW,FRW,,Transportation,"Auckland, New Zealand",https://www.freightways.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/freightways-group.html
@@ -778,6 +780,7 @@ gentrack-group,Gentrack Group Limited,GTK,GTK,,Software & Services,"Auckland, Ne
 genusplus-group,Genusplus Group Ltd,GNP,,,Capital Goods,"Belmont, WA",https://www.genus.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/genusplus-group.html
 geopacific-resources,Geopacific Resources Ltd,GPR,,,Materials,"Claremont, WA",http://www.geopacific.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/geopacific-resources.html
 gib-mining,GIB Mining Limited,GIB,,,Materials,"West Perth, WA",http://www.gibbriverdiamonds.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gib-mining.html
+gilmore-metals,Gilmore Metals Limited,GLM,,,Materials,"Perth, WA",https://koonenberrygold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gilmore-metals.html
 gladiator-metals,Gladiator Metals Corp.,,,NSX: GM1,Materials,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gladiator-metals.html
 glencore,Glencore plc,GLC,,,Materials,"Jersey, Je1 1Es",https://www.glencore.com/,,basic,,,,,,,,,,5675503,1295857,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/glencore.html
 glennon-small-companies,Glennon Small Companies Limited,GC1,,,Investment Companies & Funds,"Sydney, NSW",http://www.glennon.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/glennon-small-companies.html
@@ -838,14 +841,13 @@ gumtree-australia-markets,Gumtree Australia Markets Limited,GUM,,,Media & Entert
 guzman-y-gomez,Guzman y Gomez Limited,GYG,,,Consumer Services,"Sydney, NSW",https://www.guzmanygomez.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/guzman-y-gomez.html
 gwa-group,GWA Group Limited,GWA,,,Capital Goods,"North Sydney, NSW",http://www.gwagroup.com.au,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gwa-group.html
 gwardar-resources,Gwardar Resources Limited,GRS,,,Materials,"Perth, WA",https://www.gwardar.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gwardar-resources.html
-gwr-group,GWR Group Limited,GWR,,,Materials,"West Perth, WA",http://www.gwrgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gwr-group.html
+gwr-group,GWR Group Limited,GWR,,,Materials,"Perth, WA",http://www.gwrgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/gwr-group.html
 h-and-g-high-conviction,H&G High Conviction Limited,HCF,,,Investment Companies & Funds,"Sydney, NSW",https://www.hancockandgore.com.au/highconviction,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/h-and-g-high-conviction.html
 h2g,H2G Limited,H2G,,,Commercial & Professional Services,"Sydney, NSW",https://www.h2g.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/h2g.html
 h3-energy,H3 Energy Limited,H3E,,,Energy,"Adelaide, SA",https://www.h3energy.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/h3-energy.html
 hallenstein-glasson-holdings,Hallenstein Glasson Holdings Limited,,HLG,,Consumer Discretionary Distribution & Retail,"Auckland, NZ",http://www.hallensteinglasson.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hallenstein-glasson-holdings.html
 halo-technologies-holdings,Halo Technologies Holdings Ltd,HAL,,,Financial Services,"Sydney, NSW",https://www.halo-technologies.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/halo-technologies-holdings.html
 hamelin-gold,Hamelin Gold Limited,HMG,,,Materials,"Subiaco, WA",https://hamelingold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hamelin-gold.html
-hammer-metals,Hammer Metals Limited,HMX,,,Materials,"West Perth, WA",http://www.hammermetals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hammer-metals.html
 hansen-technologies,Hansen Technologies Limited,HSN,,,Software & Services,"Melbourne, VIC",http://www.hansencx.com,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hansen-technologies.html
 haranga-resources,Haranga Resources Limited,HAR,,,Materials,"Victoria Park, WA",https://haranga.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/haranga-resources.html
 harmoney,Harmoney Corp Limited,HMY,,,Financial Services,"Auckland Cbd, New Zealand",https://www.harmoney.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/harmoney.html
@@ -870,7 +872,6 @@ helloworld-travel,Helloworld Travel Limited,HLO,,,Consumer Services,"Southbank, 
 heramed,Heramed Limited,HMD,,,Health Care Equipment & Services,"Hawthorn East, VIC",http://www.hera-med.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/heramed.html
 heritage-brands,Heritage Brands Limited,,,NSX: HBA,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/heritage-brands.html
 high-peak-royalties,High Peak Royalties Limited,HPR,,,Energy,"Millers Point, NSW",http://www.highpeak.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/high-peak-royalties.html
-high-tech-metals,High-Tech Metals Ltd,HTM,,,Materials,"Subiaco, WA",https://hightechmetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/high-tech-metals.html
 highcom,Highcom Limited,HCL,,,Capital Goods,"Symonston, ACT",https://highcom.group/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/highcom.html
 highfield-resources,Highfield Resources Limited,HFR,,,Materials,"Dulwich, SA",http://www.highfieldresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/highfield-resources.html
 highland-metals,Highland Metals Limited,HLM,,,Materials,"Perth, WA",https://www.askarimetals.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/highland-metals.html
@@ -888,7 +889,7 @@ hub24,HUB24 Limited,HUB,,,Financial Services,"Sydney, NSW",http://www.hub24.com.
 hubify,Hubify Limited,HFY,,,Telecommunication Services,"Macquarie Park, NSW",https://www.hubify.com.au/investor-centre/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hubify.html
 humm-group,Humm Group Limited,HUM,,,Financial Services,"Sydney, NSW",https://www.shophumm.com/humm-group/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/humm-group.html
 hydrix,Hydrix Limited,HYD,,,Technology Hardware & Equipment,"Mulgrave, VIC",https://www.hydrixltd.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hydrix.html
-hyterra,Hyterra Ltd,HYT,,,Energy,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hyterra.html
+hyterra,Hyterra Ltd,HYT,,,Energy,"Subiaco, WA",http://www.hyterra.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/hyterra.html
 i-synergy-group,I Synergy Group Limited,IS3,,,Software & Services,"Millers Point, NSW",https://www.i-synergygroup.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/i-synergy-group.html
 iceni-gold,Iceni Gold Limited,ICL,,,Materials,"West Perth, WA",https://www.icenigold.com.au/site/content/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/iceni-gold.html
 icetana,Icetana Limited,ICE,,,Software & Services,"Perth, WA",https://icetana.ai/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/icetana.html
@@ -896,6 +897,7 @@ identifai-genetics,Identifai Genetics Limited,ID1,,,"Pharmaceuticals, Biotechnol
 identitii,Identitii Limited,ID8,,,Software & Services,"Sydney, NSW",https://www.identitii.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/identitii.html
 idp-education,IDP Education Limited,IEL,,,Consumer Services,"Docklands, VIC",http://www.idp.com,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/idp-education.html
 idt-australia,IDT Australia Limited,IDT,,,"Pharmaceuticals, Biotechnology & Life Sciences","Boronia, VIC",http://www.idtaus.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/idt-australia.html
+ig6-advanced-materials,IG6 Advanced Materials Limited,IG6,,,Capital Goods,"Subiaco, WA",http://www.ig6.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ig6-advanced-materials.html
 ignite,Ignite Limited,IGN,,,Commercial & Professional Services,"North Sydney, NSW",http://www.igniteco.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ignite.html
 igo,IGO Limited,IGO,,,Materials,"Perth, Western Australia",https://www.igo.com.au,S&P/ASX 100,full,B,C,C,B,B,,,Partial,,65858,3693,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/igo.html
 ikegps-group,ikeGPS Group Limited,IKE,IKE,,Technology Hardware & Equipment,"Wellington, New Zealand",http://ikegps.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ikegps-group.html
@@ -908,8 +910,6 @@ imdex,IMDEX Limited,IMD,,,Materials,"Balcatta, WA",http://www.imdexlimited.com,S
 imexhs,Imexhs Limited,IME,,,Health Care Equipment & Services,"North Sydney, NSW",http://www.imexhs.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/imexhs.html
 immuron,Immuron Limited,IMC,,,"Pharmaceuticals, Biotechnology & Life Sciences","Carlton, VIC",https://www.immuron.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/immuron.html
 immutep,Immutep Limited,IMM,,,"Pharmaceuticals, Biotechnology & Life Sciences","Sydney, NSW",http://www.immutep.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/immutep.html
-impact-minerals,Impact Minerals Limited,IPT,,,Materials,"West Perth, WA",https://impactminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/impact-minerals.html
-impedimed,Impedimed Limited,IPD,,,Health Care Equipment & Services,"Lindfield, NSW",http://www.impedimed.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/impedimed.html
 imperial-pacific,Imperial Pacific Limited,IPC,,,Financial Services,"The Rocks, NSW",http://www.imperialpacific.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/imperial-pacific.html
 imricor-medical-systems,Imricor Medical Systems Inc,IMR,,,Health Care Equipment & Services,"County Of Kent, United States Of America",http://www.imricor.com,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/imricor-medical-systems.html
 imugene,Imugene Limited,IMU,,,"Pharmaceuticals, Biotechnology & Life Sciences","Sydney, NSW",http://www.imugene.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/imugene.html
@@ -934,7 +934,6 @@ integrated-research,Integrated Research Limited,IRI,,,Software & Services,"Sydne
 intelicare-holdings,Intelicare Holdings Limited,ICR,,,Health Care Equipment & Services,"Leederville, WA",http://www.intelicare.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/intelicare-holdings.html
 intelligent-monitoring-group,Intelligent Monitoring Group Limited,IMB,,,Commercial & Professional Services,"East Perth, WA",http://www.intelligentmonitoringgroup.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/intelligent-monitoring-group.html
 international-equities,International Equities Corporation Limited,IEQ,,,Real Estate Management & Development,"Perth, WA",http://www.internationalequities.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/international-equities.html
-international-graphite,International Graphite Limited,IG6,,,Capital Goods,"Subiaco, WA",http://www.internationalgraphite.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/international-graphite.html
 invert-graphite,Invert Graphite Limited,IVG,,,"Pharmaceuticals, Biotechnology & Life Sciences","Brisbane, QLD",http://www.invertgraphite.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/invert-graphite.html
 investigator-silver,Investigator Silver Limited,IVR,,,Materials,"Unley, SA",http://www.investres.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/investigator-silver.html
 investor-centre,Investor Centre Limited,ICU,,,Financial Services,"Brisbane, QLD",https://investorcentreltd.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/investor-centre.html
@@ -964,7 +963,7 @@ jade-gas-holdings,Jade Gas Holdings Limited,JGH,,,Materials,"Kent Town, SA",http
 james-hardie-industries,James Hardie Industries plc,JHX,,,Materials,"Dublin, Ireland (operations HQ in Chicago, USA)",https://www.jameshardie.com,S&P/ASX 50,full,C,C,C,C,D,,Plastics (medium),Partial,,,,,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/james-hardie-industries.html
 jameson-resources,Jameson Resources Limited,JAL,,,Materials,"Sydney, NSW",https://jamesonresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/jameson-resources.html
 janison-education-group,Janison Education Group Limited,JAN,,,Software & Services,"Sydney, NSW",http://www.janison.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/janison-education-group.html
-janus-electric-holdings,Janus Electric Holdings Limited,JNS,,,Utilities,"Milton, QLD",https://www.januselectric.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/janus-electric-holdings.html
+janus-electric-holdings,Janus Electric Holdings Limited,JNS,,,Utilities,"Fountaindale, NSW",https://www.januselectric.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/janus-electric-holdings.html
 jatcorp,Jatcorp Limited,JAT,,,Consumer Discretionary Distribution & Retail,"Derrimut, VIC",http://www.jatcorp.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/jatcorp.html
 javelin-minerals,Javelin Minerals Limited,JAV,,,Materials,"West Perth, WA",http://www.javelinminerals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/javelin-minerals.html
 jb-hi-fi,JB Hi-Fi Limited,JBH,,,Consumer Discretionary Distribution & Retail,"Melbourne, Victoria",https://www.jbhifi.com.au,S&P/ASX 100,full,B,C,B,B,B,,,Partial,,742,59072,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/jb-hi-fi.html
@@ -1003,13 +1002,12 @@ kincora-copper,Kincora Copper Limited,KCC,,,Materials,"Bc, Canada",https://www.k
 kinetic-growth-fund,Kinetic Growth Fund Ltd,,,SPX: KGF,Investment Companies & Funds,Fiji,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kinetic-growth-fund.html
 kinetiko-energy,Kinetiko Energy Ltd,KKO,,,Energy,"Perth, WA",http://www.kinetiko.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kinetiko-energy.html
 king-river-resources,King River Resources Limited,KRR,,,Materials,"Perth, WA",http://www.kingriverresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/king-river-resources.html
-kingfish,Kingfish Limited,,KFL,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingfish.html
+kingfish,Kingfish Limited,,KFL,,Investment Companies & Funds,"Auckland, NZ",https://www.kingfish.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingfish.html
 kingfisher-mining,Kingfisher Mining Ltd,KFM,,,Materials,"Perth, WA",https://kingfishermining.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingfisher-mining.html
 kingsgate-consolidated,Kingsgate Consolidated Limited,KCN,,,Materials,"Sydney, NSW",http://www.kingsgate.com.au/,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingsgate-consolidated.html
 kingsland-minerals,Kingsland Minerals Ltd,KNG,,,Materials,"West Perth, WA",https://www.kingslandminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingsland-minerals.html
 kingsrose-mining,Kingsrose Mining Limited,KRM,,,Materials,"Nedlands, WA",https://www.kingsrose.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingsrose-mining.html
 kingston-resources,Kingston Resources Limited,KSN,,,Materials,"North Sydney, NSW",https://kingstonresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kingston-resources.html
-kip-mcgrath-education-centres,Kip McGrath Education Centres Limited,KME,,,Consumer Services,"Sydney, NSW",http://www.kipmcgrath.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kip-mcgrath-education-centres.html
 kiwi-property-group,Kiwi Property Group Limited,,KPG,,Real estate investment trusts (REITs),,https://www.kp.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kiwi-property-group.html
 kkr-credit-income-fund,KKR Credit Income Fund,KKC,,,Investment Companies & Funds,"Sydney, NSW",http://www.kkcaustralia.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kkr-credit-income-fund.html
 klevo-group,Klevo Group Limited,KLV,,,Commercial & Professional Services,"St Kilda, VIC",https://www.klevo.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/klevo-group.html
@@ -1018,7 +1016,6 @@ knosys,Knosys Limited,KNO,,,Software & Services,"Melbourne, VIC",http://www.knos
 koba-resources,Koba Resources Limited,KOB,,,Materials,"Subiaco, WA",https://kobaresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/koba-resources.html
 kogan-com,Kogan.com Ltd,KGN,,,Consumer Discretionary Distribution & Retail,"Sydney, NSW",http://www.kogancorporate.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kogan-com.html
 kontiki-finance,Kontiki Finance Ltd,,,SPX: KFL,Financial Services,Fiji,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kontiki-finance.html
-koonenberry-gold,Koonenberry Gold Limited,KNB,,,Materials,"Perth, WA",https://koonenberrygold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/koonenberry-gold.html
 kore-potash,Kore Potash plc,KP2,,,Materials,"United Kingdom, Ec2V 7Bg",http://www.korepotash.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/kore-potash.html
 korvest,Korvest Ltd,KOV,,,Capital Goods,"Kilburn, SA",http://www.korvest.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/korvest.html
 krakatoa-resources,Krakatoa Resources Limited,KTA,,,Materials,"Perth, WA",https://ktaresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/krakatoa-resources.html
@@ -1093,7 +1090,7 @@ lunnon-metals,Lunnon Metals Limited,LM8,,,Materials,"West Perth, WA",http://www.
 lux-copper,LUX Copper Corp. Ltd,LUX,,,Materials,"Subiaco, WA",https://www.luxcoppercorp.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/lux-copper.html
 lycopodium,Lycopodium Limited,LYL,,,Capital Goods,"East Perth, WA",http://www.lycopodium.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/lycopodium.html
 lynas-rare-earths,Lynas Rare Earths Limited,LYC,,,Materials,"Perth, WA",https://lynasrareearths.com,S&P/ASX 50,full,C,B,D,C,C,,,Weak,,53257,14066,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/lynas-rare-earths.html
-m-battery-materials,M Battery Materials Limited,MBM,,,Not yet classified,"Brisbane, QLD",https://mbatterymaterials.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/m-battery-materials.html
+m-battery-materials,M Battery Materials Limited,MBM,,,Capital Goods,"Brisbane, QLD",https://mbatterymaterials.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/m-battery-materials.html
 m3-mining,M3 Mining Limited,M3M,,,Materials,"Perth, WA",https://m3mining.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/m3-mining.html
 ma-credit-income-trust,MA Credit Income Trust,MA1,,,Investment Companies & Funds,"Melbourne, VIC",https://www.eqt.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ma-credit-income-trust.html
 ma-credit-portfolio-holdings,MA Credit Portfolio Holdings Limited,MA2,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ma-credit-portfolio-holdings.html
@@ -1115,7 +1112,9 @@ magontec,Magontec Limited,MGL,,,Materials,"Sydney, NSW",http://www.magontec.com,
 mainfreight,Mainfreight Limited,,MFT,,Transportation,"Auckland, NZ",http://www.mainfreight.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mainfreight.html
 mamba-exploration,Mamba Exploration Limited,M24,,,Materials,"Subiaco, WA",http://www.mambaexploration.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mamba-exploration.html
 mammoth-minerals,Mammoth Minerals Limited,M79,,,Materials,"Subianco, WA",https://www.firetailresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mammoth-minerals.html
+manda-resources,Manda Resources Ltd,MRL,,,Not yet classified,"West Perth, WA",https://www.mandaresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/manda-resources.html
 mandrake-resources,Mandrake Resources Limited,MAN,,,Materials,"West Perth, WA",http://www.mandrakeresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mandrake-resources.html
+mango-metals,Mango Metals Limited,MNO,,,Materials,"West Perth, WA",http://www.ax8.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mango-metals.html
 manhattan-gold,Manhattan Gold Corporation Limited,MHC,,,Energy,"Perth, WA",http://www.manhattcorp.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/manhattan-gold.html
 mantle-minerals,Mantle Minerals Limited,MTL,,,Materials,"Nedlands, WA",https://www.mantleminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mantle-minerals.html
 manuka-resources,Manuka Resources Limited,MKR,MKR,,Materials,"Sydney, NSW",http://www.manukaresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/manuka-resources.html
@@ -1128,10 +1127,9 @@ maronan-metals,Maronan Metals Limited,MMA,,,Materials,"Sydney, NSW",http://www.m
 marquee-resources,Marquee Resources Limited,MQR,,,Materials,"Subiaco, WA",http://www.marqueeresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/marquee-resources.html
 marvel-gold,Marvel Gold Limited,MVL,,,Materials,"West Perth, WA",https://marvelgold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/marvel-gold.html
 mastermyne-group,Mastermyne Group Limited,MYE,,,Materials,"Mackay, QLD",http://www.mastermyne.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mastermyne-group.html
-matrix-critical-minerals,Matrix Critical Minerals Limited,MTX,,,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/matrix-critical-minerals.html
 matsa-resources,Matsa Resources Limited,MAT,,,Materials,"Perth, WA",http://www.matsa.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/matsa-resources.html
 maverick-minerals-australia,Maverick Minerals Australia Ltd,M96,,,Materials,"Subiaco, WA",https://www.maverickmineralsaus.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/maverick-minerals-australia.html
-maverick-uranium,Maverick Uranium Limited,MAV,,,Not yet classified,"Subiaco, WA",https://www.maverickuranium.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/maverick-uranium.html
+maverick-uranium,Maverick Uranium Limited,MAV,,,Energy,"Subiaco, WA",https://www.maverickuranium.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/maverick-uranium.html
 maxiparts,Maxiparts Limited,MXI,,,Capital Goods,"Truganina, VIC",https://corporate.maxiparts.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/maxiparts.html
 mayfield-childcare,Mayfield Childcare Limited,MFD,,,Consumer Services,"Hawthorn, VIC",http://www.mayfieldchildcare.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mayfield-childcare.html
 mayfield-group-holdings,Mayfield Group Holdings Limited,MYG,,,Capital Goods,"Edinburgh, SA",https://mayfieldgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/mayfield-group-holdings.html
@@ -1230,7 +1228,7 @@ nanopac-innovation,Nanopac Innovation Limited,,,NSX: NNO,Not yet classified,,,,b
 nanosonics,Nanosonics Limited,NAN,,,Health Care Equipment & Services,"Macquarie Park, NSW",http://www.nanosonics.com,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nanosonics.html
 nanoveu,Nanoveu Limited,NVU,,,Technology Hardware & Equipment,"Perth, WA",http://www.nanoveu.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nanoveu.html
 naos-emerging-opportunities-company,Naos Emerging Opportunities Company Limited,NCC,,,Investment Companies & Funds,"Sydney, NSW",http://www.naos.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/naos-emerging-opportunities-company.html
-naos-ex-50-opportunities-company,Naos Ex-50 Opportunities Company Limited,NAC,,,Investment Companies & Funds,"Sydney, NSW",http://www.naos.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/naos-ex-50-opportunities-company.html
+naos-founders-and-owners-company,Naos Founders & Owners Company Limited,NAC,,,Investment Companies & Funds,"Sydney, NSW",http://www.naos.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/naos-founders-and-owners-company.html
 naos-small-cap-opportunities-company,Naos Small Cap Opportunities Company Limited,NSC,,,Investment Companies & Funds,"Sydney, NSW",https://www.naos.com.au/nsc-naos-small-cap-opportunities-company-limited,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/naos-small-cap-opportunities-company.html
 napier-port-holdings,Napier Port Holdings Limited,,NPH,,Transportation,"Napier, NZ",https://www.napierport.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/napier-port-holdings.html
 narryer-metals,Narryer Metals Limited,NYM,,,Materials,"Perth, WA",https://www.narryer.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/narryer-metals.html
@@ -1246,7 +1244,7 @@ neuren-pharmaceuticals,Neuren Pharmaceuticals Limited,NEU,,,"Pharmaceuticals, Bi
 neurizer,Neurizer Ltd,NRZ,,,Materials,"Adelaide, SA",http://www.neurizer.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/neurizer.html
 neurizon-therapeutics,Neurizon Therapeutics Limited,NUZ,,,"Pharmaceuticals, Biotechnology & Life Sciences","South Melbourne, VIC",https://www.neurizon.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/neurizon-therapeutics.html
 neurotech-international,Neurotech International Limited,NTI,,,Health Care Equipment & Services,"Melbourne, VIC",http://www.neurotechinternational.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/neurotech-international.html
-new-age-exploration,New Age Exploration Limited,NAE,,,Energy,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/new-age-exploration.html
+new-age-exploration,New Age Exploration Limited,NAE,,,Energy,"Melbourne, VIC",http://www.nae.net.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/new-age-exploration.html
 new-frontier-minerals,New Frontier Minerals Limited,NFM,,,Materials,"Subiaco, WA",https://newfrontierminerals.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/new-frontier-minerals.html
 new-guinea-islands-produce,New Guinea Islands Produce Company Limited,,,PNGX: NGP,"Food, Beverage & Tobacco",Papua New Guinea,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/new-guinea-islands-produce.html
 new-hope,New Hope Corporation Limited,NHC,,,Energy,"Brisbane, QLD",https://newhopegroup.com.au,S&P/ASX 200,full,D,E,D,C,C,,Thermal coal (high),No target,,771327,65918,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/new-hope.html
@@ -1278,6 +1276,7 @@ niuminco-group,Niuminco Group Limited,,,PNGX: NIU,Materials,Papua New Guinea,,,b
 noble-helium,Noble Helium Limited,NHE,,,Energy,"Perth, WA",https://noblehelium.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/noble-helium.html
 nobleoak-life,Nobleoak Life Limited,NOL,,,Insurance,"Sydney, NSW",https://www.nobleoak.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nobleoak-life.html
 nodestream,Nodestream Ltd,NS1,,,Technology Hardware & Equipment,"Bentley, WA",https://www.harvest.technology/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nodestream.html
+nol8,Nol8 Ltd,NL8,,,Media & Entertainment,"Sydney, NSW",,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nol8.html
 nordic-resources,Nordic Resources Ltd,NNL,,,Materials,"Perth, WA",https://nordicresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nordic-resources.html
 norfolk-metals,Norfolk Metals Limited,NFL,,,Materials,"Cottesloe, WA",https://norfolkmetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/norfolk-metals.html
 normandy-minerals,Normandy Minerals Ltd,NMD,,,Materials,"West Perth, WA",https://normandyminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/normandy-minerals.html
@@ -1288,7 +1287,6 @@ northern-star-resources,Northern Star Resources Ltd,NST,,,Materials,"Perth, WA",
 northstone-resources,Northstone Resources Limited,NRL,,,Materials,"West Perth, WA",http://www.minrex.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/northstone-resources.html
 norwest-minerals,Norwest Minerals Limited,NWM,,,Materials,"West Perth, WA",https://norwestminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/norwest-minerals.html
 norwood-systems,Norwood Systems Limited,NOR,,,Software & Services,"Nedlands, WA",http://www.norwoodsystems.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/norwood-systems.html
-noumi,Noumi Limited,NOU,,,"Food, Beverage & Tobacco","Ingleburn, NSW",http://www.noumi.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/noumi.html
 nova-eye-medical,Nova EYE Medical Limited,EYE,,,Health Care Equipment & Services,"Kent Town, SA",http://www.nova-eye.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nova-eye-medical.html
 nova-minerals,Nova Minerals Corp,NVA,,,Materials,"Nv, United States Of America",https://novamineralscorp.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/nova-minerals.html
 novatti-group,Novatti Group Limited,NOV,,,Software & Services,"Melbourne, VIC",http://www.novatti.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/novatti-group.html
@@ -1314,7 +1312,6 @@ ocean-sciences,Ocean Sciences Ltd,OSS,,,"Pharmaceuticals, Biotechnology & Life S
 oceana-metals,Oceana Metals Limited,OCN,,,Materials,"West Perth, WA",https://oceanalithium.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/oceana-metals.html
 oceania-healthcare,Oceania Healthcare Limited,OCA,OCA,,Health Care Equipment & Services,"Sydney, NSW",http://www.oceaniahealthcare.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/oceania-healthcare.html
 octava-minerals,Octava Minerals Limited,OCT,,,Materials,"Nedlands, WA",https://octavaminerals.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/octava-minerals.html
-od6-metals,OD6 Metals Limited,OD6,,,Materials,"Subiaco, WA",https://www.od6metals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/od6-metals.html
 odessa-minerals,Odessa Minerals Limited,ODE,,,Materials,"West Perth, WA",https://odessaminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/odessa-minerals.html
 odyssey-gold,Odyssey Gold Ltd,ODY,,,Materials,"Perth, WA",https://odysseygold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/odyssey-gold.html
 ofx-group,OFX Group Limited,OFX,,,Financial Services,"Sydney, NSW",http://www.ofx.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ofx-group.html
@@ -1322,7 +1319,7 @@ oliver-s-real-food,Oliver's Real Food Limited,OLI,,,Consumer Services,"Melbourne
 olympio-metals,Olympio Metals Limited,OLY,,,Materials,"Wellington, New Zealand",http://www.olympiometals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/olympio-metals.html
 olympus-2024-2-trust,Olympus 2024-2 Trust,OYS,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/olympus-2024-2-trust.html
 olympus-2025-1-trust,Olympus 2025-1 Trust,OY1,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/olympus-2025-1-trust.html
-om-holdings,OM Holdings Limited,OMH,,,Materials,"Singapore Post Centre, Singapore",http://www.omholdingsltd.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/om-holdings.html
+om-materials-holdings,OM Materials Holdings Limited,OMH,,,Materials,"Singapore Post Centre, Singapore",http://www.omholdingsltd.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/om-materials-holdings.html
 omega-oil-and-gas,Omega Oil & Gas Limited,OMA,,,Energy,"Brisbane, QLD",https://omegaoilandgas.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/omega-oil-and-gas.html
 omg-group,OMG Group Limited,OMG,,,"Food, Beverage & Tobacco","Melbourne, VIC",https://www.forbiddenfoodsgroup.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/omg-group.html
 omni-bridgeway,Omni Bridgeway Limited,OBL,,,Financial Services,"Sydney, NSW",https://omnibridgeway.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/omni-bridgeway.html
@@ -1330,7 +1327,7 @@ omnia-metals-group,Omnia Metals Group Ltd,OM1,,,Materials,"Subiaco, WA",https://
 oncosil-medical,Oncosil Medical Ltd,OSL,,,"Pharmaceuticals, Biotechnology & Life Sciences","Macquarie Park, NSW",http://www.oncosil.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/oncosil-medical.html
 one-click-group,One Click Group Limited,1CG,,,Capital Goods,"Subiaco, WA",https://oneclickgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/one-click-group.html
 oneview-healthcare,Oneview Healthcare plc,ONE,,,Health Care Equipment & Services,"Dub, Ireland",http://www.oneviewhealthcare.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/oneview-healthcare.html
-ooh-media,Ooh!media Limited,OML,,,Media & Entertainment,"North Sydney, NSW",http://www.oohmedia.com.au,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ooh-media.html
+ooh-media,Ooh!media Limited,OML,,,Media & Entertainment,"North Sydney, NSW",http://www.oohmedia.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ooh-media.html
 openlearning,Openlearning Limited,OLL,,,Software & Services,"Pyrmont, NSW",http://www.openlearning.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/openlearning.html
 ophir-high-conviction-fund,Ophir High Conviction Fund,OPH,,,Investment Companies & Funds,"Sydney, NSW",http://www.ophiram.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ophir-high-conviction-fund.html
 optiscan-imaging,Optiscan Imaging Limited,OIL,,,Health Care Equipment & Services,"Mulgrave, VIC",http://www.optiscan.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/optiscan-imaging.html
@@ -1350,10 +1347,11 @@ orion-minerals,Orion Minerals Ltd,ORN,,,Materials,"Melbourne, VIC",http://www.or
 orora,Orora Limited,ORA,,,Materials,"Hawthorn, VIC",http://www.ororagroup.com,S&P/ASX 200,basic,,,,,,,,,,147960,72187,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/orora.html
 orpheus-uranium,Orpheus Uranium Limited,ORP,,,Materials,"Unley, SA",http://www.orpheusuranium.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/orpheus-uranium.html
 orthocell,Orthocell Limited,OCC,,,"Pharmaceuticals, Biotechnology & Life Sciences","Murdoch, WA",http://www.orthocell.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/orthocell.html
+ortus-minerals,Ortus Minerals Ltd,ORT,,,Materials,"West Perth, WA",http://www.vrxsilica.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ortus-minerals.html
 osmond-resources,Osmond Resources Limited,OSM,,,Materials,"Melbourne, VIC",https://osmondresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/osmond-resources.html
 osteopore,Osteopore Limited,OSX,,,Health Care Equipment & Services,"Perth, WA",http://www.osteopore.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/osteopore.html
 otto-energy,Otto Energy Limited,OEL,,,Energy,"Adelaide, SA",http://www.ottoenergy.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/otto-energy.html
-ovanti,Ovanti Limited,OVT,,,Media & Entertainment,"Double Bay, NSW",http://www.ovanti.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ovanti.html
+ovanti,Ovanti Limited,OVT,,,Media & Entertainment,"Sydney, NSW",http://www.ovanti.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ovanti.html
 overwatch-technologies,Overwatch Technologies Limited,OWL,,,Capital Goods,"Perth, WA",https://www.overwatchtechnologies.ai/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/overwatch-technologies.html
 ozaurum-resources,Ozaurum Resources Limited,OZM,,,Materials,"West Kalgoorlie, WA",https://ozaurumresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ozaurum-resources.html
 ozz-resources,OZZ Resources Limited,OZZ,,,Materials,"Perth, WA",https://www.ozzresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ozz-resources.html
@@ -1459,7 +1457,6 @@ pritchard-equity,Pritchard Equity Limited,,,NSX: PEQ,Investment Companies & Fund
 prl-global,PRL Global Ltd,PRG,,,Materials,"West Perth, WA",https://prlgroup.com.au/investors/invest/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/prl-global.html
 pro-medicus,Pro Medicus Limited,PME,,,Health Care Equipment & Services,"Richmond, VIC",http://www.promedicus.com.au/,S&P/ASX 100,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/pro-medicus.html
 prodigy-gold,Prodigy Gold NL,PRX,,,Materials,"Darwin, NT",https://www.prodigygold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/prodigy-gold.html
-progress-2017-2-trust,Progress 2017-2 Trust,POT,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/progress-2017-2-trust.html
 progress-2022-1-trust,Progress 2022-1 Trust,POC,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/progress-2022-1-trust.html
 progress-2022-2-trust,Progress 2022-2 Trust,POF,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/progress-2022-2-trust.html
 progress-2023-1-trust,Progress 2023-1 Trust,POE,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/progress-2023-1-trust.html
@@ -1523,7 +1520,7 @@ reach-resources,Reach Resources Limited,RR1,,,Materials,"Perth, WA",http://www.r
 readcloud,Readcloud Limited,RCL,,,Software & Services,"Brighton, VIC",http://www.readcloud.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/readcloud.html
 readytech-holdings,Readytech Holdings Limited,RDY,,,Software & Services,"Sydney, NSW",http://www.readytech.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/readytech-holdings.html
 recce-pharmaceuticals,Recce Pharmaceuticals Ltd,RCE,,,"Pharmaceuticals, Biotechnology & Life Sciences","Bentley, WA",http://www.recce.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/recce-pharmaceuticals.html
-recharge-metals,Recharge Metals Limited,REC,,,Materials,"Subiaco, WA",https://rechargemetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/recharge-metals.html
+recharge-metals,Recharge Metals Limited,REC,,,Materials,"Perth, WA",https://rechargemetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/recharge-metals.html
 reckon,Reckon Limited,RKN,,,Software & Services,"North Sydney, NSW",http://www.reckon.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/reckon.html
 rectifier-technologies,Rectifier Technologies Ltd,RFT,,,Capital Goods,"Burwood, VIC",http://www.rectifiertechnologies.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rectifier-technologies.html
 red-hill-minerals,Red Hill Minerals Limited,RHI,,,Materials,"West Perth, WA",http://www.redhillminerals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/red-hill-minerals.html
@@ -1572,7 +1569,7 @@ riedel-resources,Riedel Resources Limited,RIE,,,Materials,"Melbourne, VIC",http:
 right-resources,Right Resources Limited,RRE,,,Materials,"West Perth, WA",https://www.rightresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/right-resources.html
 rimfire-pacific-mining,Rimfire Pacific Mining Limited,RIM,,,Materials,"Melbourne, VIC",http://www.rimfire.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rimfire-pacific-mining.html
 rincon-resources,Rincon Resources Limited,RCR,,,Materials,"Subiaco, WA",https://www.rinconresources.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rincon-resources.html
-rio-de-oro,Rio de Oro Corp Ltd,RDO,,,Not yet classified,"Brisbane, QLD",https://riodeoro.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rio-de-oro.html
+rio-de-oro,Rio de Oro Corp Ltd,RDO,,,Materials,"Brisbane, QLD",https://riodeoro.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rio-de-oro.html
 rio-tinto,Rio Tinto Limited,RIO,,,Materials,"London, UK and Melbourne, VIC (dual-listed)",https://www.riotinto.com,S&P/ASX 20,full,C,C,D,D,C,,Indigenous rights (high); Land and biodiversity (medium),Partial,"InfluenceMap band D, on a scale from A (strongly supports climate policy) to F (strongly opposes it), as at November 2026",7413234,6938447,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/rio-tinto.html
 rivco-australia,Rivco Australia Ltd,RIV,,,Utilities,"Unley, SA",http://www.rivco.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/rivco-australia.html
 riversgold,Riversgold Limited,RGL,,,Materials,"Subiaco, WA",http://www.riversgold.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/riversgold.html
@@ -1686,6 +1683,7 @@ southern-cross-gold-consolidated,Southern Cross Gold Consolidated Ltd,SX2,,,Mate
 southern-hemisphere-mining,Southern Hemisphere Mining Limited,SUH,,,Materials,"Perth, WA",http://www.shmining.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/southern-hemisphere-mining.html
 southern-palladium,Southern Palladium Limited,SPD,,,Materials,"Sydney, NSW",https://www.southernpalladium.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/southern-palladium.html
 sovereign-metals,Sovereign Metals Limited,SVM,,,Materials,"Perth, WA",http://www.sovereignmetals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sovereign-metals.html
+sozohealth-holdings,Sozohealth Holdings Limited,SZH,,,Health Care Equipment & Services,"Lindfield, NSW",http://www.impedimed.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sozohealth-holdings.html
 spacetalk,Spacetalk Ltd,SPA,,,Software & Services,"Sydney, NSW",http://www.spacetalk.co,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/spacetalk.html
 sparc-technologies,Sparc Technologies Limited,SPN,,,Materials,"Kent Town, SA",https://sparctechnologies.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sparc-technologies.html
 spark-new-zealand,Spark New Zealand Limited,SPK,SPK,,Telecommunication Services,"Auckland, NZ",https://www.spark.co.nz,S&P/ASX 300,full,B,B,B,B,B,,,Partial,,,,,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/spark-new-zealand.html
@@ -1698,7 +1696,7 @@ sportshero,Sportshero Limited,SHO,,,Media & Entertainment,"Sydney, NSW",http://s
 sprintex,Sprintex Limited,SIX,,,Automobiles & Components,"Subiaco, WA",http://www.sprintex.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sprintex.html
 sqx-resources,SQX Resources Limited,SQX,,,Materials,"Subiaco, WA",https://sqxresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sqx-resources.html
 srg-global,SRG Global Limited,SRG,,,Capital Goods,"Subiaco, WA",http://srgglobal.com.au,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/srg-global.html
-srj-technologies-group,SRJ Technologies Group plc,SRJ,,,Energy,"Jersey, Je2 3Tn",https://www.srj-technologies.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/srj-technologies-group.html
+srj-technologies-group,SRJ Technologies Group plc,SRJ,,,Energy,"Jersey, Je2 3Nb",https://www.srj-technologies.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/srj-technologies-group.html
 sse,Sse plc,SS2,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/sse.html
 ssh-group,SSH Group Ltd,SSH,,,Energy,"Belmont, WA",https://sshgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/ssh-group.html
 st-barbara,ST Barbara Limited,SBM,,,Materials,"Perth, WA",http://www.stbarbara.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/st-barbara.html
@@ -1707,7 +1705,7 @@ stakk,Stakk Limited,SKK,,,Telecommunication Services,"Sydney, NSW",https://stakk
 stanmore-resources,Stanmore Resources Limited,SMR,,,Materials,"Brisbane, QLD",http://www.stanmore.au,S&P/ASX 300,basic,,,,,,,,,,1027380,108419,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/stanmore-resources.html
 star-combo-pharma,Star Combo Pharma Limited,S66,,,Household & Personal Products,"Smithfield, NSW",http://www.starcombo.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/star-combo-pharma.html
 star-minerals,Star Minerals Limited,SMS,,,Materials,"Leederville, WA",https://www.starminerals.com.au/site/content/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/star-minerals.html
-starpharma-holdings,Starpharma Holdings Limited,SPL,,,"Pharmaceuticals, Biotechnology & Life Sciences","Melbourne, VIC",http://www.starpharma.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/starpharma-holdings.html
+starpharma-holdings,Starpharma Holdings Limited,SPL,,,"Pharmaceuticals, Biotechnology & Life Sciences","Richmond, VIC",http://www.starpharma.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/starpharma-holdings.html
 state-gas,State GAS Limited,GAS,,,Energy,"Brisbane, QLD",https://stategas.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/state-gas.html
 staude-capital-global-value-fund,Staude Capital Global Value Fund Limited,GVF,,,Investment Companies & Funds,"Carlton, VIC",http://www.globalvaluefund.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/staude-capital-global-value-fund.html
 stavely-minerals,Stavely Minerals Limited,SVY,,,Materials,"Nedlands, WA",http://www.stavely.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/stavely-minerals.html
@@ -1722,7 +1720,7 @@ stepchange-holdings,Stepchange Holdings Limited,STH,,,Software & Services,"Perth
 stockland,Stockland,SGP,,,Real estate investment trusts (REITs),"Sydney, NSW",https://www.stockland.com.au,S&P/ASX 50,full,B,A,B,B,B,,,Strong,,,,,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/stockland.html
 stonehorse-energy,Stonehorse Energy Limited,SHE,,,Energy,"Perth, WA",https://investorhub.stonehorseenergy.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/stonehorse-energy.html
 stonepeak-plus-infra-debt,Stonepeak-Plus Infra Debt Limited,SPP,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/stonepeak-plus-infra-debt.html
-stonepeak-plus-infra2-trust,Stonepeak-Plus Infra2 Trust,SP2,,,Not yet classified,"Melbourne, VIC",https://www.eqt.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/stonepeak-plus-infra2-trust.html
+stonepeak-plus-infra2-trust,Stonepeak-Plus Infra2 Trust,SP2,,,Investment Companies & Funds,"Melbourne, VIC",https://www.eqt.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/stonepeak-plus-infra2-trust.html
 storage-king-group,Storage King Group,SKG,,,Real estate investment trusts (REITs),"North Sydney, NSW",https://www.storageking.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/storage-king-group.html
 strata-minerals,Strata Minerals Limited,SMX,,,Materials,"Perth, WA",https://stratamineralslimited.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/strata-minerals.html
 strategic-elements,Strategic Elements Limited,SOR,,,Financial Services,"Subiaco, WA",http://www.strategicelements.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/strategic-elements.html
@@ -1775,9 +1773,10 @@ taruga-minerals,Taruga Minerals Limited,TAR,,,Materials,"Perth, WA",https://taru
 tasfoods,Tasfoods Limited,TFL,,,"Food, Beverage & Tobacco","Launceston, TAS",http://www.tasfoods.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tasfoods.html
 tasman-resources,Tasman Resources Ltd,TAS,,,Materials,"Perth, WA",http://www.tasmanresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tasman-resources.html
 tasmea,Tasmea Limited,TEA,,,Capital Goods,"Jandakot, WA",https://tasmea.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tasmea.html
-teaminvest-private-group,Teaminvest Private Group Limited,TIP,,,Financial Services,"Pymble, NSW",http://www.teaminvestprivate.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/teaminvest-private-group.html
+teaminvest-group,Teaminvest Group Limited,TIP,,,Financial Services,"Pymble, NSW",https://www.tipgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/teaminvest-group.html
 techgen-metals,Techgen Metals Ltd,TG1,,,Materials,"West Perth, WA",https://techgenmetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/techgen-metals.html
 technology-one,Technology One Limited,TNE,,,Software & Services,"Fortitude Valley, QLD",http://www.technology1.com,S&P/ASX 100,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/technology-one.html
+telefonica-emisiones-s-a-u,"Telefonica Emisiones, S.a.u",TFQ,,,Investment Companies & Funds,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/telefonica-emisiones-s-a-u.html
 telix-pharmaceuticals,Telix Pharmaceuticals Limited,TLX,,,"Pharmaceuticals, Biotechnology & Life Sciences","North Melbourne, VIC",http://www.telixpharma.com,S&P/ASX 100,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/telix-pharmaceuticals.html
 telstra-group,Telstra Group Limited,TLS,,,Telecommunication Services,"Melbourne, VIC",https://www.telstra.com.au,S&P/ASX 20,full,B,B,B,B,B,,,Strong,,31422,677664,2024–25,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/telstra-group.html
 temas-resources,Temas Resources Corp,TIO,,,Materials,"Mount Hawthorn, WA",https://temasresources.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/temas-resources.html
@@ -1818,7 +1817,7 @@ tinybeans-group,Tinybeans Group Ltd,TNY,,,Media & Entertainment,"Sydney, NSW",ht
 tissue-repair,Tissue Repair Ltd,TRP,,,"Pharmaceuticals, Biotechnology & Life Sciences","Chatswood, NSW",https://tissuerepair.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tissue-repair.html
 titan-minerals,Titan Minerals Limited,TTM,,,Materials,"Subiaco, WA",http://www.titanminerals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/titan-minerals.html
 titanium-sands,Titanium Sands Limited,TSL,,,Materials,"Perth, WA",http://www.titaniumsands.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/titanium-sands.html
-titomic,Titomic Limited,TTT,,,Materials,"Mount Waverley, VIC",http://www.titomic.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/titomic.html
+titomic,"Titomic, Inc",TTT,,,Materials,"Mount Waverley, VIC",http://www.titomic.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/titomic.html
 tivan,Tivan Limited,TVN,,,Materials,"Darwin, NT",https://tivan.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tivan.html
 tlou-energy,Tlou Energy Limited,TOU,,,Energy,"Brisbane, QLD",http://www.tlouenergy.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tlou-energy.html
 tmk-energy,TMK Energy Limited,TMK,,,Energy,"West Perth, WA",http://www.tmkenergy.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tmk-energy.html
@@ -1846,7 +1845,7 @@ true-north-copper,True North Copper Limited,TNC,,,Materials,"Brisbane, QLD",http
 truscott-mining,Truscott Mining Corporation Limited,TRM,,,Materials,"Nedlands, WA",http://www.truscottmining.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/truscott-mining.html
 truscreen-group,TruScreen Group Limited,TRU,TRU,,Health Care Equipment & Services,"Auckland, New Zealand",https://truscreen.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/truscreen-group.html
 tuas,Tuas Limited,TUA,,,Telecommunication Services,"Macquarie Park, NSW",https://www.tuas.com.au/,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tuas.html
-tungsten-mining,Tungsten Mining NL,TGN,,,Materials,"West Perth, WA",http://www.tungstenmining.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tungsten-mining.html
+tungsten-mining,Tungsten Mining NL,TGN,,,Materials,"Perth, WA",http://www.tungstenmining.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/tungsten-mining.html
 turaco-gold,Turaco Gold Limited,TCG,,,Materials,"West Perth, WA",http://www.turacogold.com.au,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/turaco-gold.html
 turners-automotive-group,Turners Automotive Group Limited,TRA,TRA,,Consumer Discretionary Distribution & Retail,"Auckland, New Zealand",http://www.turnersautogroup.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/turners-automotive-group.html
 turnstone-resources,Turnstone Resources Ltd,TSR,,,Materials,"West Perth, WA",http://www.southharzpotash.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/turnstone-resources.html
@@ -1870,7 +1869,6 @@ uscom,Uscom Limited,UCM,,,Health Care Equipment & Services,"Sydney, NSW",http://
 valiant-gold,Valiant Gold Limited,VAL,,,Materials,"West Perth, WA",https://www.valiantgold.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/valiant-gold.html
 vanadium-resources,Vanadium Resources Limited,VR8,,,Materials,"Victoria Park, WA",http://www.tandoresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vanadium-resources.html
 vantage-metals,Vantage Metals Limited,VAN,,,Materials,"Perth, WA",http://www.belararox.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vantage-metals.html
-vault-minerals,Vault Minerals Limited,VAU,,,Materials,"West Perth, WA",http://www.vaultminerals.com,S&P/ASX 200,basic,,,,,,,,,,280892,19832,2024–25,,https://hab3x.github.io/Sustainability_Database/companies/vault-minerals.html
 vb-holdings,VB Holdings Ltd,,,SPX: VBH,Real Estate Management & Development,Fiji,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vb-holdings.html
 vbx,VBX Limited,VBX,,,Materials,"West Perth, WA",https://www.vbx.limited/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vbx.html
 vection-technologies,Vection Technologies Ltd,VR1,,,Software & Services,"Sydney, NSW",https://vection-technologies.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vection-technologies.html
@@ -1882,7 +1880,7 @@ ventia-services-group,Ventia Services Group Limited,VNT,VNT,,Capital Goods,"Nort
 venus-metals,Venus Metals Corporation Limited,VMC,,,Materials,"Subiaco, WA",http://www.venusmetals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/venus-metals.html
 verbrec,Verbrec Limited,VBC,,,Capital Goods,"Brisbane, QLD",http://www.verbrec.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/verbrec.html
 veris,Veris Limited,VRS,,,Commercial & Professional Services,"Jolimont, WA",http://www.veris.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/veris.html
-verity-resources,Verity Resources Limited,VRL,,,Materials,"Nedlands, WA",https://www.verityresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/verity-resources.html
+verity-resources,Verity Resources Limited,VRL,,,Materials,"Kew East, VIC",https://www.verityresources.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/verity-resources.html
 vertex-minerals,Vertex Minerals Limited,VTX,,,Materials,"Hill End, NSW",https://vertexminerals.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vertex-minerals.html
 vgx,VGX Limited,,,NSX: VGX,Not yet classified,,,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vgx.html
 vhm,VHM Limited,VHM,,,Materials,"Melbourne, VIC",https://www.vhmltd.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vhm.html
@@ -1900,7 +1898,7 @@ visionflex-group,Visionflex Group Limited,VFX,,,Health Care Equipment & Services
 vista-group-international,Vista Group International Limited,VGL,VGL,,Software & Services,"Auckland, New Zealand",http://www.vistagroup.co.nz,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vista-group-international.html
 vita-life-sciences,Vita Life Sciences Limited,VLS,,,"Pharmaceuticals, Biotechnology & Life Sciences","Mascot, NSW",http://www.vitalifesciences.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vita-life-sciences.html
 vita-resources,Vita Resources NL,VTA,,,Materials,"Perth, WA",http://www.bastionminerals.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vita-resources.html
-vital-healthcare-property-trust,Vital Healthcare Property Trust,,VHP,,Real estate investment trusts (REITs),"Auckland, NZ",http://www.vitalhealthcareproperty.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vital-healthcare-property-trust.html
+vital-healthcare-property-trust,Vital Healthcare Property Trust,VHP,VHP,,Not yet classified,"Auckland Central, New Zealand",https://www.vitalhealthcareproperty.co.nz/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vital-healthcare-property-trust.html
 vital-metals,Vital Metals Limited,VML,,,Materials,"Sydney, NSW",http://www.vitalmetals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vital-metals.html
 vitasora-health,Vitasora Health Limited,VHL,,,Health Care Equipment & Services,"Melbourne, VIC",http://www.respiri.co,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vitasora-health.html
 vitrafy-life-sciences,Vitrafy Life Sciences Limited,VFY,,,"Pharmaceuticals, Biotechnology & Life Sciences","Melbourne, VIC",https://vitrafy.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vitrafy-life-sciences.html
@@ -1911,7 +1909,6 @@ vmoto,Vmoto Limited,VMT,,,Automobiles & Components,"Sydney, NSW",http://www.vmot
 volt-group,Volt Group Limited,VPR,,,Utilities,"Kewdale, WA",https://voltgroup.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/volt-group.html
 volt-resources,Volt Resources Limited,VRC,,,Materials,"Perth, WA",http://www.voltresources.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/volt-resources.html
 voltaic-strategic-resources,Voltaic Strategic Resources Ltd,VSR,,,Energy,"Subiaco, WA",http://www.voltaicresources.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/voltaic-strategic-resources.html
-vrx-silica,VRX Silica Limited,VRX,,,Materials,"West Perth, WA",http://www.vrxsilica.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vrx-silica.html
 vulcan-energy-resources,Vulcan Energy Resources Limited,VUL,,,Materials,"Perth, WA",https://v-er.eu/,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vulcan-energy-resources.html
 vulcan-steel,Vulcan Steel Limited,VSL,VSL,,Materials,"Auckland, New Zealand",http://vulcan.co,S&P/ASX 300,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vulcan-steel.html
 vysarn,Vysarn Limited,VYS,,,Materials,"West Perth, WA",https://www.vysarn.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/vysarn.html
@@ -1979,8 +1976,9 @@ wt-financial-group,WT Financial Group Limited,WTL,,,Financial Services,"Sydney, 
 x2m-connect,X2M Connect Limited,X2M,,,Technology Hardware & Equipment,"Mount Waverley, VIC",https://x2mconnect.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/x2m-connect.html
 xamble-group,Xamble Group Limited,XGL,,,Media & Entertainment,Singapore,https://www.xamble.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xamble-group.html
 xenitra,Xenitra Limited,XEN,,,Consumer Discretionary Distribution & Retail,"Sydney, NSW",https://xenitra.com/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xenitra.html
-xenora-minerals,Xenora Minerals Ltd,XRA,,,Materials,"Subiaco, WA",http://www.trinexminerals.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xenora-minerals.html
+xenora-minerals,Xenora Minerals Ltd,XRA,,,Materials,"Subiaco, WA",https://www.xenoraminerals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xenora-minerals.html
 xero,Xero Limited,XRO,,,Software & Services,"Wellington, NZ",https://www.xero.com,S&P/ASX 50,full,B,B,A,B,B,,,Strong,,,,,13 November 2026,https://hab3x.github.io/Sustainability_Database/companies/xero.html
+xlr8-metals,Xlr8 Metals Limited,XL8,,,Not yet classified,"Hammond Park, WA",https://xlr8metals.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xlr8-metals.html
 xpedra-resources,Xpedra Resources Limited,XPD,,,Materials,"Perth, WA",http://www.thunderbirdresources.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xpedra-resources.html
 xpon-technologies-group,XPON Technologies Group Limited,XPN,,,Software & Services,"Brisbane City, QLD",https://xpon.ai/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xpon-technologies-group.html
 xreality-group,Xreality Group Ltd,XRG,,,Consumer Services,"Penrith, NSW",http://www.xrgroup.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/xreality-group.html
@@ -2001,6 +1999,6 @@ zicom-group,Zicom Group Limited,ZGL,,,Capital Goods,"Murarrie, QLD",http://www.z
 zimi,Zimi Limited,ZMM,,,Technology Hardware & Equipment,"North Perth, WA",https://zimi.life/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zimi.html
 zimplats-holdings,Zimplats Holdings Limited,ZIM,,,Materials,"North Sydney, NSW",http://www.zimplats.com,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zimplats-holdings.html
 zinc-of-ireland,Zinc of Ireland Limited,ZMI,,,Materials,"Perth, WA",https://www.zincofireland.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zinc-of-ireland.html
-zip-co,ZIP Co Limited,ZIP,,,Financial Services,"Sydney, NSW",https://zip.co/about-us,S&P/ASX 200,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zip-co.html
+zip-co,ZIP Co Limited,ZIP,,,Financial Services,"Sydney, NSW",https://zip.co/about-us,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zip-co.html
 zoono-group,Zoono Group Limited,ZNO,,,Materials,"Sydney, NSW",https://www.zoono.com.au/,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zoono-group.html
 zuleika-gold,Zuleika Gold Limited,ZAG,,,Materials,"West Perth, WA",http://www.zuleikagold.com.au,,basic,,,,,,,,,,,,,,https://hab3x.github.io/Sustainability_Database/companies/zuleika-gold.html

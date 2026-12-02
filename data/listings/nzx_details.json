@@ -75,7 +75,7 @@
   "website": "http://www.burgerfuel.com/"
  },
  "BGH": {
-  "address": "PO Box 105 745, Auckland 1143",
+  "address": "14/338 Ponsonby Road, Ponsonby, Auckland, 1011, New Zealand",
   "headquarters": "Auckland, NZ",
   "website": "http://www.bgholdings.co.nz"
  },
@@ -91,6 +91,11 @@
   "address": "C- Duncan Cotterill Level 7, 50 Customhouse Quay Wellington 6011",
   "headquarters": "Wellington, NZ",
   "website": "https://www.blackpearl.com"
+ },
+ "BRM": {
+  "address": "Private Bag 93502, Takapuna, Auckland 0740",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.barramundi.co.nz/"
  },
  "BRW": {
   "address": "PO Box 97-040 South Auckland Auckland 2241",
@@ -141,6 +146,11 @@
   "headquarters": "Auckland, NZ",
   "website": "http://www.delegat.co.nz/"
  },
+ "DOW": {
+  "address": "130 Kerrs Road, Wiri, Auckland 2104",
+  "headquarters": "Auckland, NZ",
+  "website": "http://www.downergroup.com/"
+ },
  "EBO": {
   "address": "PO Box 411 Christchurch 8140",
   "headquarters": "Christchurch, NZ",
@@ -162,7 +172,7 @@
   "website": "http://www.fletcherbuilding.com/"
  },
  "FCG": {
-  "address": "Private Bag 92032, Auckland Mail Centre, Auckland",
+  "address": "Private Bag 92032, Victoria Street West, Auckland 1142",
   "headquarters": "Auckland, NZ",
   "website": "http://www.fonterra.com/"
  },
@@ -234,6 +244,11 @@
   "address": "Level 5, 50 Customhouse Quay, Wellington 6011",
   "headquarters": "Wellington, NZ",
   "website": "https://www.iperion.co.nz"
+ },
+ "KFL": {
+  "address": "Private Bag 93502, Takapuna, Auckland 0740",
+  "headquarters": "Auckland, NZ",
+  "website": "https://www.kingfish.co.nz"
  },
  "KMD": {
   "address": "223 Tuam Street, Christchurch 8011",

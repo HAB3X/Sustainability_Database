@@ -1,6 +1,6 @@
 # Government emissions data (2024–25)
 
-Read 398 reporting companies and matched 91 to listed companies.
+Read 398 reporting companies and matched 90 to listed companies.
 
 ## Biggest reporters not matched to a listed company
 

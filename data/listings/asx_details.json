@@ -76,6 +76,7 @@
    "S&P/ASX 200 Information Technology (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX MID CAP 50"
   ]
  },
@@ -266,6 +267,7 @@
    "S&P/ASX 300",
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -478,6 +480,13 @@
   "indices": [
    "S&P/ASX Emerging Companies Index"
   ]
+ },
+ "ADA": {
+  "description": "Mining exploration",
+  "website": "https://www.od6metals.com.au/",
+  "address": "Level 1, 1 Alvan Street, Subiaco, WA, AUSTRALIA, 6008",
+  "headquarters": "Subiaco, WA",
+  "indices": []
  },
  "ADC": {
   "description": "The Company's main business undertaking is mineral exploration and development and the development of mineral processing technology.",
@@ -799,6 +808,7 @@
    "S&P/ASX 200 Industrials (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -1099,6 +1109,7 @@
    "S&P/ASX 200 Materials (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX Dividend Opportunities Index",
    "S&P/ASX MID CAP 50"
   ]
@@ -1411,7 +1422,7 @@
   "indices": []
  },
  "AR1": {
-  "description": "Mineral exploration and production",
+  "description": "Copper producer",
   "website": "https://www.australres.com/",
   "address": "Level 9, 60 Edward Street, Brisbane, QLD, AUSTRALIA, 4000",
   "headquarters": "Brisbane, QLD",
@@ -1541,7 +1552,6 @@
    "S&P/ASX 300",
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -1561,6 +1571,13 @@
    "S&P/ASX ALL ORDINARIES",
    "S&P/ASX Emerging Companies Index"
   ]
+ },
+ "ARY": {
+  "description": "Operation as a listed investment company (LIC).",
+  "website": "https://apcspatiumroyalties.com/",
+  "address": "Suite 6, 135 Cardigan Street, Carlton, VIC, AUSTRALIA, 3053",
+  "headquarters": "Carlton, VIC",
+  "indices": []
  },
  "AS1": {
   "description": "Exploration for gold & other minerals",
@@ -1762,7 +1779,7 @@
  "AU1": {
   "description": "The Company is an integrated financial Services and real estate company delivering finance broking, real estate agency, settlement services, financial planning, property management and insurance services.",
   "website": "http://www.theagencygroup.com.au",
-  "address": "68 Milligan Street, Perth, WA, AUSTRALIA, 6000",
+  "address": "Level 2, 1 Cambridge Street, West Leederville, Perth, WA, AUSTRALIA, 6007",
   "headquarters": "Perth, WA",
   "indices": []
  },
@@ -1976,6 +1993,13 @@
   "headquarters": "Kew East, VIC",
   "indices": []
  },
+ "AXM": {
+  "description": "Exploration for Uranium, Gold and Nickel.",
+  "website": "https://impactminerals.com.au/",
+  "address": "9 Richardson Street, WEST PERTH, WA, AUSTRALIA, 6005",
+  "headquarters": "West Perth, WA",
+  "indices": []
+ },
  "AXN": {
   "description": "Mineral exploration and investment.",
   "website": "http://www.alliancenickel.au",
@@ -2167,7 +2191,7 @@
  "BCC": {
   "description": "Satellite and terrestrial communications and equipment; design, development and distribution of satellite, cellular and dual-mode equipment applications and services.",
   "website": "http://www.beamcommunications.com",
-  "address": "Unit 5 / 8 Anzed Court, MULGRAVE, VIC, AUSTRALIA, 3170",
+  "address": "Unit 6 / 15 Anzed Court, MULGRAVE, VIC, AUSTRALIA, 3170",
   "headquarters": "Mulgrave, VIC",
   "indices": []
  },
@@ -2358,6 +2382,13 @@
   "description": "Investment company",
   "website": "http://www.bhdlimited.com.au",
   "address": "Suite 20.01, Level 20, 133-145 Castlereagh Street, Sydney, NSW, AUSTRALIA, 2000",
+  "headquarters": "Sydney, NSW",
+  "indices": []
+ },
+ "BHI": {
+  "description": "Provision of warning alerts and forecasting services to individuals, Small Business, Large Business & Corporations across Australia and Internationally.",
+  "website": "http://www.aeeris.com/",
+  "address": "Level 8, 210 George Street, SYDNEY, NSW, AUSTRALIA, 2000",
   "headquarters": "Sydney, NSW",
   "indices": []
  },
@@ -2982,6 +3013,13 @@
    "S&P/ASX All Australian 50"
   ]
  },
+ "BYD": {
+  "description": "Mineral exploration and mining",
+  "website": "https://hightechmetals.com.au/",
+  "address": "22 Townshend Road, Subiaco, WA, AUSTRALIA, 6008",
+  "headquarters": "Subiaco, WA",
+  "indices": []
+ },
  "C29": {
   "description": "Mineral exploration with a primary focus on identifying, exploring and developing prospective copper, gold and base metal assets throughout Australia.",
   "website": "https://c29metals.com.au/",
@@ -3071,7 +3109,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -3142,7 +3179,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -3320,6 +3356,13 @@
   "website": "https://codrusminerals.com.au/",
   "address": "35 Richardson Street, West Perth, WA, AUSTRALIA, 6005",
   "headquarters": "West Perth, WA",
+  "indices": []
+ },
+ "CDV": {
+  "description": "",
+  "website": "",
+  "address": "",
+  "headquarters": "",
   "indices": []
  },
  "CEH": {
@@ -3525,7 +3568,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -3956,6 +3998,7 @@
    "S&P/ASX 300",
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -4107,7 +4150,7 @@
  "CUV": {
   "description": "Clinuvel Pharmaceuticals Ltd. is a leading and innovative Australian company focused on the development of SCENESSE (afamelanotide), its proprietary first-in-class drug, as a photoprotective in a range of UV and light related skin disorders a",
   "website": "http://www.clinuvel.com",
-  "address": "Level 22, 535 Bourke Street, MELBOURNE, VIC, AUSTRALIA, 3000",
+  "address": "Level 3, 55 Collins St, MELBOURNE, VIC, AUSTRALIA, 3000",
   "headquarters": "Melbourne, VIC",
   "indices": [
    "S&P/ASX 300",
@@ -4321,8 +4364,8 @@
   "indices": []
  },
  "DAF": {
-  "description": "Mineral exploration in Alaska, USA.",
-  "website": "http://www.discoveryalaska.com.au/IRM/content/default.aspx",
+  "description": "Mineral exploration",
+  "website": "http://www.discoveryresources.au",
   "address": "18 Sangiorgio Court, OSBORNE PARK, WA, AUSTRALIA, 6017",
   "headquarters": "Osborne Park, WA",
   "indices": []
@@ -4385,6 +4428,8 @@
   "address": "238 Captain Cook Drive, KURNELL, NSW, AUSTRALIA, 2231",
   "headquarters": "Kurnell, NSW",
   "indices": [
+   "S&P/ASX 200",
+   "S&P/ASX 200 Information Technology (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
    "S&P/ASX All Australian 200",
@@ -5089,8 +5134,8 @@
  "EM2": {
   "description": "Mineral exploration with a primary focus on exploration for copper and gold.",
   "website": "https://eaglemountain.com.au/",
-  "address": "Ground Floor, 22 Stirling Highway, NEDLANDS, WA, AUSTRALIA, 6009",
-  "headquarters": "Nedlands, WA",
+  "address": "52 Ord Street, West Perth, WA, AUSTRALIA, 6005",
+  "headquarters": "West Perth, WA",
   "indices": []
  },
  "EM3": {
@@ -5463,7 +5508,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX Dividend Opportunities Index",
    "S&P/ASX SMALL ORDINARIES"
   ]
@@ -5573,6 +5617,7 @@
    "S&P/ASX 200 Industrials (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -5847,8 +5892,8 @@
  "FND": {
   "description": "ATM deployer and fintech provider in India",
   "website": "http://www.findi.co",
-  "address": "Level 4, 90 William street, Melbourne, VIC, AUSTRALIA, 3000",
-  "headquarters": "Melbourne, VIC",
+  "address": "Suite 7, 29 The Avenue, Nedlands, WA, AUSTRALIA, 6009",
+  "headquarters": "Nedlands, WA",
   "indices": []
  },
  "FNR": {
@@ -5861,8 +5906,8 @@
  "FNX": {
   "description": "Private Credit and Funds Management",
   "website": "http://www.finexia.com.au",
-  "address": "Level 18, 264 George Street, Sydney, NSW, AUSTRALIA, 2000",
-  "headquarters": "Sydney, NSW",
+  "address": "Ground Floor, 3 Short Street, Southport, QLD, AUSTRALIA, 4215",
+  "headquarters": "Southport, QLD",
   "indices": []
  },
  "FOS": {
@@ -5890,6 +5935,7 @@
    "S&P/ASX 200 Health Care (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX MID CAP 50"
   ]
  },
@@ -6349,6 +6395,13 @@
   "headquarters": "Melbourne, VIC",
   "indices": []
  },
+ "GLM": {
+  "description": "A minerals explorer aiming to create value for shareholders through the discovery of Gold and Copper across its diverse portfolio of highly prospective projects in NSW.",
+  "website": "https://koonenberrygold.com.au/",
+  "address": "Level 5, 191 St Georges Terrace, Perth, WA, AUSTRALIA, 6000",
+  "headquarters": "Perth, WA",
+  "indices": []
+ },
  "GLN": {
   "description": "Exploration and development of lithium projects",
   "website": "http://www.galanlithium.com.au",
@@ -6422,7 +6475,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX Dividend Opportunities Index",
    "S&P/ASX SMALL ORDINARIES"
   ]
@@ -6454,7 +6506,7 @@
   "indices": []
  },
  "GNP": {
-  "description": "Power and communications infrastructure construction and maintenance",
+  "description": "GenusPlus Group Ltd is an end-to-end specialist service provider for essential power, rail and communications infrastructure. GenusPlus provides an integrated service offering to its customers in the resources, energy, utilities, rail and communications s",
   "website": "https://www.genus.com.au/",
   "address": "Level 1, 63-69 Abernethy Road, Belmont, WA, AUSTRALIA, 6104",
   "headquarters": "Belmont, WA",
@@ -6513,7 +6565,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX Dividend Opportunities Index",
    "S&P/ASX SMALL ORDINARIES"
   ]
@@ -6679,8 +6730,8 @@
  "GWR": {
   "description": "Diversified Minerals Group exploring and evaluating mining projects in Australia and overseas",
   "website": "http://www.gwrgroup.com.au/",
-  "address": "Level 4, 46 Colin Street, WEST PERTH, WA, AUSTRALIA, 6005",
-  "headquarters": "West Perth, WA",
+  "address": "Level 10, 905 Hay Street, Perth, WA, AUSTRALIA, 6000",
+  "headquarters": "Perth, WA",
   "indices": []
  },
  "GYG": {
@@ -6691,7 +6742,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -7078,6 +7128,13 @@
   "headquarters": "Mulgrave, VIC",
   "indices": []
  },
+ "HYT": {
+  "description": "Hydrogen gas exploration",
+  "website": "http://www.hyterra.com.au",
+  "address": "Suite 6, 331- 335 Hay Street, SUBIACO, WA, AUSTRALIA, 6008",
+  "headquarters": "Subiaco, WA",
+  "indices": []
+ },
  "HZN": {
   "description": "Petroleum exploration, development and production.",
   "website": "https://horizonoil.com.au/",
@@ -7258,12 +7315,13 @@
    "S&P/ASX 200 Financials (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
  "IG6": {
   "description": "Graphite Processing",
-  "website": "http://www.internationalgraphite.com.au",
+  "website": "http://www.ig6.com.au",
   "address": "512 Hay Street, Subiaco, WA, AUSTRALIA, 6008",
   "headquarters": "Subiaco, WA",
   "indices": []
@@ -7505,7 +7563,7 @@
  "IOV": {
   "description": "Development and commercialisation of video file technology.",
   "website": "http://www.ion.com",
-  "address": "Level 2, 161 Collins Street, Melbourne, VIC, AUSTRALIA, 3000",
+  "address": "Level 2, 431 St Kilda Road, Melbourne, VIC, AUSTRALIA, 3004",
   "headquarters": "Melbourne, VIC",
   "indices": []
  },
@@ -7742,6 +7800,7 @@
    "S&P/ASX 300",
    "S&P/ASX 50",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX All Australian 50"
   ]
  },
@@ -7782,8 +7841,8 @@
  "JNS": {
   "description": "The electrification of heavy road transport vehicles through a unique swappable battery solution.",
   "website": "https://www.januselectric.com.au/",
-  "address": "Level 2, 52 McDougall Street, MILTON, QLD, AUSTRALIA, 4064",
-  "headquarters": "Milton, QLD",
+  "address": "5 Catamaran Road, Fountaindale, NSW, AUSTRALIA, 2258",
+  "headquarters": "Fountaindale, NSW",
   "indices": []
  },
  "JPR": {
@@ -8354,12 +8413,11 @@
    "S&P/ASX 300",
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
  "LIO": {
-  "description": "Lion Energy Limited is an ASX listed energy company focused on Indonesia oil and gas, where it has been operating for over twenty years. The company is also exploring opportunities in Green Hydrogen production, storage and distribution in Australia.",
+  "description": "Lion Energy Limited is an ASX-listed oil and gas exploration and development company with over 20 years of operating experience in Indonesia. The company operates the East Seram PSC and is actively pursuing upstream oil and gas business development opport",
   "website": "https://lionenergy.com.au/",
   "address": "Suite 1, 295 Rokeby Road, SUBIACO, WA, AUSTRALIA, 6008",
   "headquarters": "Subiaco, WA",
@@ -9039,7 +9097,7 @@
   ]
  },
  "MHC": {
-  "description": "Uranium & Other Mineral exploration.",
+  "description": "Resource exploration company advancing district-scale gold and critical metal projects across tier-one jurisdictions.",
   "website": "http://www.manhattcorp.com.au",
   "address": "Level 17, Exchange Tower, 2 The Esplanade, PERTH, WA, AUSTRALIA, 6009",
   "headquarters": "Perth, WA",
@@ -9218,7 +9276,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX Dividend Opportunities Index",
    "S&P/ASX SMALL ORDINARIES"
   ]
@@ -9257,6 +9314,13 @@
   "website": "https://www.macnewenergy.com.au/",
   "address": "11 Moreau Mews, Applecross, WA, AUSTRALIA, 6153",
   "headquarters": "Applecross, WA",
+  "indices": []
+ },
+ "MNO": {
+  "description": "Minerals exploration",
+  "website": "http://www.ax8.com.au/",
+  "address": "Unit 1/16 Ord Street, West Perth, WA, AUSTRALIA, 6005",
+  "headquarters": "West Perth, WA",
   "indices": []
  },
  "MNV": {
@@ -9401,6 +9465,13 @@
   "website": "https://metrics.com.au/listed-funds/metrics-real-estate-multi-strategy-fund/",
   "address": "Level 18, Angel Place, 123 Pitt Street, Sydney, NSW, AUSTRALIA, 2000",
   "headquarters": "Sydney, NSW",
+  "indices": []
+ },
+ "MRL": {
+  "description": "Exploration for and development of mineral resources (gold, antimony and potash).",
+  "website": "https://www.mandaresources.com.au/",
+  "address": "Ground Floor, 1110 Hay Street, West Perth, WA, AUSTRALIA, 6005",
+  "headquarters": "West Perth, WA",
   "indices": []
  },
  "MRQ": {
@@ -9651,6 +9722,13 @@
   "headquarters": "Sydney, NSW",
   "indices": []
  },
+ "NAE": {
+  "description": "The Company is firmly focused on developing mineral resource projects with a view to identifying economically attractive deposits of sufficient grade and size to provide sustainable returns to shareholders.",
+  "website": "http://www.nae.net.au",
+  "address": "Level 2, 480 Collins Street, Melbourne, VIC, AUSTRALIA, 3000",
+  "headquarters": "Melbourne, VIC",
+  "indices": []
+ },
  "NAG": {
   "description": "",
   "website": "",
@@ -9739,6 +9817,7 @@
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX 50",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX All Australian 50",
    "S&P/ASX All Ordinaries Gold Index"
   ]
@@ -9889,6 +9968,15 @@
   "address": "254 Adelaide Terrace, Perth, WA, AUSTRALIA, 6000",
   "headquarters": "Perth, WA",
   "indices": []
+ },
+ "NL8": {
+  "description": "FortifAI's Nol8 AI Data Plane Technology is the foundational pipeline for the era of Autonomous Agents. By combining Neural-Network-Based Algorithms with FPGA hardware acceleration, Nol8 delivers unprecedented speed, efficiency, and scale. FortifAI also owns the Mighty Kingdom Games Studio.",
+  "website": "",
+  "address": "Level 5, 10 Shelley Street, Sydney, NSW, AUSTRALIA, 2000",
+  "headquarters": "Sydney, NSW",
+  "indices": [
+   "S&P/ASX ALL ORDINARIES"
+  ]
  },
  "NMD": {
   "description": "Mining exploration and mining.",
@@ -10073,7 +10161,7 @@
  "NUC": {
   "description": "Developing, marketing and selling a range of premium Australian made goat nutritional products.",
   "website": "http://www.nuchev.com.au",
-  "address": "Level 12, 636 St Kilda Road, Melbourne, VIC, AUSTRALIA, 3004",
+  "address": "Level 9b, 5 Bowen Crescent, Melbourne, VIC, AUSTRALIA, 3004",
   "headquarters": "Melbourne, VIC",
   "indices": []
  },
@@ -10182,6 +10270,7 @@
    "S&P/ASX 200 Telecommunications (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -10209,6 +10298,7 @@
    "S&P/ASX 200 Energy (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -10496,11 +10586,7 @@
   "website": "http://www.oohmedia.com.au",
   "address": "Level 2, 73 Miller Street, NORTH SYDNEY, NSW, AUSTRALIA, 2060",
   "headquarters": "North Sydney, NSW",
-  "indices": [
-   "S&P/ASX 300",
-   "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX SMALL ORDINARIES"
-  ]
+  "indices": []
  },
  "OMX": {
   "description": "Mining Exploration",
@@ -10606,6 +10692,13 @@
   "headquarters": "Unley, SA",
   "indices": []
  },
+ "ORT": {
+  "description": "Exploration.",
+  "website": "http://www.vrxsilica.com.au",
+  "address": "Ground Floor, 52 Kings Park Road, WEST PERTH, WA, AUSTRALIA, 6005",
+  "headquarters": "West Perth, WA",
+  "indices": []
+ },
  "OSL": {
   "description": "Medical device",
   "website": "http://www.oncosil.com",
@@ -10637,8 +10730,8 @@
  "OVT": {
   "description": "Mobile payment solutions",
   "website": "http://www.ovanti.com",
-  "address": "481A New South Head Road, Double Bay, Double Bay, NSW, AUSTRALIA, 2028",
-  "headquarters": "Double Bay, NSW",
+  "address": "Level 17, Chifley Tower, 2 Chifley Square, SYDNEY, NSW, AUSTRALIA, 2000",
+  "headquarters": "Sydney, NSW",
   "indices": []
  },
  "OWL": {
@@ -11175,7 +11268,6 @@
    "S&P/ASX 300",
    "S&P/ASX 300 Metals and Mining Index",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX All Ordinaries Gold Index",
    "S&P/ASX SMALL ORDINARIES"
   ]
@@ -11597,7 +11689,7 @@
  "QRI": {
   "description": "Listed investment trust investing in secured real estate loans in Australia and New Zealand.",
   "website": "http://www.qualitas.com.au/listed-investments/QRI",
-  "address": "Level 18, 123 Pitt Street, Sydney, NSW, AUSTRALIA, 2000",
+  "address": "Level 14, 123 Pitt Street, Sydney, NSW, AUSTRALIA, 2000",
   "headquarters": "Sydney, NSW",
   "indices": [
    "S&P/ASX 300",
@@ -11808,8 +11900,8 @@
  "REC": {
   "description": "Mineral Exploration",
   "website": "https://rechargemetals.com.au/",
-  "address": "Level 1, 1 Alvan Street, Subiaco, WA, AUSTRALIA, 6008",
-  "headquarters": "Subiaco, WA",
+  "address": "Level 5, 191 St Georges Tce, Perth, WA, AUSTRALIA, 6000",
+  "headquarters": "Perth, WA",
   "indices": []
  },
  "REE": {
@@ -11827,7 +11919,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -12111,6 +12202,7 @@
    "S&P/ASX 300",
    "S&P/ASX 50",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX All Australian 50"
   ]
  },
@@ -12168,7 +12260,7 @@
   "indices": []
  },
  "RNT": {
-  "description": "Online renter services apps/websites.",
+  "description": "Financial platform for renters.",
   "website": "https://investors.rent.com.au",
   "address": "3 CRAIG STREET, BURSWOOD, WA, AUSTRALIA, 6100",
   "headquarters": "Burswood, WA",
@@ -12361,7 +12453,7 @@
  "RYD": {
   "description": "Investment company pursuing a high conviction value driven investment strategy specialising in small-cap Australian equities.",
   "website": "http://www.rydercapital.com.au",
-  "address": "Level 28, 88 Phillip Street, SYDNEY, NSW, AUSTRALIA, 2000",
+  "address": "Level 40, Governor Phillip Tower, 1 Farrer Place, Sydney, NSW, AUSTRALIA, 2000",
   "headquarters": "Sydney, NSW",
   "indices": []
  },
@@ -13277,8 +13369,8 @@
  "SPL": {
   "description": "Biotechnology - development of dendrimer technology for pharmaceutical, life science and other applications.",
   "website": "http://www.starpharma.com",
-  "address": "4-6 Southampton Crescent, Abbotsford, MELBOURNE, VIC, AUSTRALIA, 3067",
-  "headquarters": "Melbourne, VIC",
+  "address": "Level 3, 40 River Boulevard, RICHMOND, VIC, AUSTRALIA, 3121",
+  "headquarters": "Richmond, VIC",
   "indices": [
    "S&P/ASX ALL ORDINARIES",
    "S&P/ASX Emerging Companies Index"
@@ -13346,7 +13438,7 @@
  "SRJ": {
   "description": "SRJ delivers technology-enabled asset integrity solutions to the energy, industrial and marine sectors, helping clients maintain the safety, reliability and regulatory compliance of their critical assets.",
   "website": "https://www.srj-technologies.com",
-  "address": "Le Quai House, Le Quai d'Auvergne, La Collette, St Helier, JERSEY, JE2 3TN",
+  "address": "Second Floor, East Brick Warehouse, Victoria Pier, St Helier, JERSEY, JE2 3NB",
   "headquarters": "St Helier, Jersey",
   "indices": []
  },
@@ -13666,6 +13758,13 @@
    "S&P/ASX Emerging Companies Index"
   ]
  },
+ "SZH": {
+  "description": "The development and sale internationally of medical devices for diagnosing and monitoring human disorders and diseases.",
+  "website": "http://www.impedimed.com",
+  "address": "Suite 31C, 12-18 Tryon Road, Lindfield, NSW, AUSTRALIA, 2070",
+  "headquarters": "Lindfield, NSW",
+  "indices": []
+ },
  "T3D": {
   "description": "T3D is a digital asset company merging NFTs and 3D printing",
   "website": "https://333d.co/",
@@ -13907,10 +14006,10 @@
   ]
  },
  "TGN": {
-  "description": "Development of tungsten projects in Australia",
+  "description": "Development of tungsten projects in Australia, including Watershed, Hatches Creek and Mt Mulgine",
   "website": "http://www.tungstenmining.com",
-  "address": "Level 4, 46 Colin Street, West Perth, WA, AUSTRALIA, 6005",
-  "headquarters": "West Perth, WA",
+  "address": "Level 10, 905 Hay Street, Perth, WA, AUSTRALIA, 6000",
+  "headquarters": "Perth, WA",
   "indices": [
    "S&P/ASX ALL ORDINARIES",
    "S&P/ASX Emerging Companies Index"
@@ -13946,7 +14045,7 @@
  },
  "TIP": {
   "description": "Specialist private equity firm with investments in Australian private businesses.",
-  "website": "http://www.teaminvestprivate.com.au",
+  "website": "https://www.tipgroup.com.au/",
   "address": "Suite G02, 23 Ryde Road, Pymble, NSW, AUSTRALIA, 2073",
   "headquarters": "Pymble, NSW",
   "indices": []
@@ -14298,7 +14397,7 @@
  "TTX": {
   "description": "Development, manufacture and sale of patented biomaterials",
   "website": "https://tetratherix.com/",
-  "address": "Unit 29, 34-36 Ralph Street, Alexandria, Sydney, NSW, AUSTRALIA, 2015",
+  "address": "Unit 6, 63 Campbell Road, Alexandria, Sydney, NSW, AUSTRALIA, 2015",
   "headquarters": "Sydney, NSW",
   "indices": []
  },
@@ -14563,8 +14662,8 @@
  "VEA": {
   "description": "Manufacture, distribution and supply of petroleum products to retail and commercial customers.",
   "website": "http://www.vivaenergy.com.au/",
-  "address": "Level 16, 720 Bourke Street, Docklands, VIC, AUSTRALIA, 3008",
-  "headquarters": "Docklands, VIC",
+  "address": "Level 10, Tower 2, 727 Collins Street, Melbourne, VIC, AUSTRALIA, 3008",
+  "headquarters": "Melbourne, VIC",
   "indices": [
    "S&P/ASX 200",
    "S&P/ASX 200 Energy (Sector)",
@@ -14632,8 +14731,15 @@
  "VHM": {
   "description": "Rare earth and mineral sands mine development company",
   "website": "https://www.vhmltd.com.au/",
-  "address": "Suite 1, Level 11, 330 Collins Street, Melbourne, VIC, AUSTRALIA, 3000",
+  "address": "Suite 4, Level 7, 330 Collins Street, Melbourne, VIC, AUSTRALIA, 3000",
   "headquarters": "Melbourne, VIC",
+  "indices": []
+ },
+ "VHP": {
+  "description": "Investment in, and management of, healthcare real estate and infrastructure across Australia and New Zealand.",
+  "website": "https://www.vitalhealthcareproperty.co.nz/",
+  "address": "Level 17, HSBC Tower, 188 Quay Street, Auckland Central, NEW ZEALAND, 1010",
+  "headquarters": "New Zealand",
   "indices": []
  },
  "VIG": {
@@ -14755,8 +14861,8 @@
  "VRL": {
   "description": "Mining Exploration.",
   "website": "https://www.verityresources.com.au",
-  "address": "168 Stirling Highway, Nedlands, WA, AUSTRALIA, 6009",
-  "headquarters": "Nedlands, WA",
+  "address": "832 High Street, Kew East, VIC, AUSTRALIA, 3102",
+  "headquarters": "Kew East, VIC",
   "indices": []
  },
  "VRS": {
@@ -15022,7 +15128,6 @@
   "indices": [
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
    "S&P/ASX SMALL ORDINARIES"
   ]
  },
@@ -15075,9 +15180,9 @@
   ]
  },
  "WGR": {
-  "description": "Western Gold is a resource exploration company with a prospective gold project, the Wiluna West Gold Project, located approximately 35 to 45 km south west of the township of Wiluna in Western Australia. The Wiluna West Gold Project is located on 7 granted mining leases occupying a total area of 85.8 km2. The Wiluna West Gold Project has an Indicated and Inferred JORC-2012 Mineral Resource estimate",
+  "description": "Western Gold is a resource exploration company with a prospective gold project, the Wiluna West Gold Project, located approximately 35 to 45 km south west of the township of Wiluna in Western Australia. The Wiluna West Gold Project is located on 7 grante",
   "website": "https://westerngoldresources.com.au/",
-  "address": "Level 4, 46 Colin Street, West Perth, WA, AUSTRALIA, 6005",
+  "address": "19 Richardson Street, West Perth, WA, AUSTRALIA, 6005",
   "headquarters": "West Perth, WA",
   "indices": []
  },
@@ -15416,6 +15521,13 @@
   "headquarters": "Singapore",
   "indices": []
  },
+ "XL8": {
+  "description": "Mineral exploration, with a focus on gold exploration projects in the Leonora region of the Eastern Goldfields, Western Australia.",
+  "website": "https://xlr8metals.com.au/",
+  "address": "1 Penn Lane, Hammond Park, WA, AUSTRALIA, 6164",
+  "headquarters": "Hammond Park, WA",
+  "indices": []
+ },
  "XPD": {
   "description": "Mineral Exploration.",
   "website": "http://www.thunderbirdresources.com",
@@ -15432,7 +15544,7 @@
  },
  "XRA": {
   "description": "Exploration",
-  "website": "http://www.trinexminerals.com.au",
+  "website": "https://www.xenoraminerals.com.au/",
   "address": "128 Churchill Avenue, Subiaco, WA, AUSTRALIA, 6008",
   "headquarters": "Subiaco, WA",
   "indices": []
@@ -15489,6 +15601,7 @@
    "S&P/ASX 200 Financials (Sector)",
    "S&P/ASX 300",
    "S&P/ASX ALL ORDINARIES",
+   "S&P/ASX All Australian 200",
    "S&P/ASX MID CAP 50"
   ]
  },
@@ -15583,15 +15696,7 @@
   "website": "https://zip.co/about-us",
   "address": "Level 7, 180 George St, Sydney, NSW, AUSTRALIA, 2000",
   "headquarters": "Sydney, NSW",
-  "indices": [
-   "S&P/ASX 200",
-   "S&P/ASX 200 Financial-x-Property Trusts (Sector)",
-   "S&P/ASX 200 Financials (Sector)",
-   "S&P/ASX 300",
-   "S&P/ASX ALL ORDINARIES",
-   "S&P/ASX All Australian 200",
-   "S&P/ASX SMALL ORDINARIES"
-  ]
+  "indices": []
  },
  "ZLD": {
   "description": "Bio-pharmaceutical",

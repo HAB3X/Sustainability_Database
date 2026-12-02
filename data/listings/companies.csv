@@ -15,10 +15,9 @@ slug,name,asx_code,nzx_code,gics_industry_group
 8common,8common Limited,8CO,,Software & Services
 8i-holdings,8I Holdings Ltd,8IH,,Financial Services
 abacus-group,Abacus Group,ABG,,Equity Real Estate Investment Trusts (REITs)
-abc-commodities,ABC Commodities Limited,ABC,,Not yet classified
+abc-commodities,ABC Commodities Limited,ABC,,Materials
 abx-group,ABX Group Limited,ABX,,Materials
 academies-australasia-group,Academies Australasia Group Limited,AKG,,Consumer Services
-accelerate-resources,Accelerate Resources Limited,AX8,,Materials
 accent-group,Accent Group Limited,AX1,,Consumer Discretionary Distribution & Retail
 accent-resources,Accent Resources NL,ACS,,Materials
 accordant-group,Accordant Group Limited,,AGL,Commercial & Professional Services
@@ -34,6 +33,7 @@ acusensus,Acusensus Limited,ACE,,Software & Services
 adairs,Adairs Limited,ADH,,Consumer Discretionary Distribution & Retail
 adalta,Adalta Limited,1AD,,"Pharmaceuticals, Biotechnology & Life Sciences"
 adavale-resources,Adavale Resources Limited,ADD,,Energy
+adaven,Adaven Limited,ADA,,Materials
 adheris-health,Adheris Health Limited,AHE,,Health Care Equipment & Services
 adherium,Adherium Limited,ADR,,Health Care Equipment & Services
 adisyn,Adisyn Ltd,AI1,,Software & Services
@@ -49,7 +49,6 @@ advanced-engineered-materials,Advanced Engineered Materials Ltd,AEM,,Materials
 advanced-innergy-holdings,Advanced Innergy Holdings Limited,AIH,,Capital Goods
 adveritas,Adveritas Limited,AV1,,Software & Services
 adx-energy,ADX Energy Ltd,ADX,,Energy
-aeeris,Aeeris Ltd,AER,,Media & Entertainment
 aeris-environmental,Aeris Environmental Ltd,AEI,,Commercial & Professional Services
 aeris-resources,Aeris Resources Limited,AIS,,Materials
 aerometrex,Aerometrex Limited,AMX,,Commercial & Professional Services
@@ -96,8 +95,9 @@ alterity-therapeutics,Alterity Therapeutics Limited,ATH,,"Pharmaceuticals, Biote
 alternative-investment-trust,Alternative Investment Trust,AIQ,,Investment Companies & Funds
 altitude-minerals,Altitude Minerals Ltd,ATT,,Materials
 altoro-metals,Altoro Metals Limited,ARO,,Materials
+altrica-advanced-materials,Altrica Advanced Materials Limited,AXM,,Materials
 alurion-resources,Alurion Resources Limited,ALU,,Materials
-alvear-tungsten,Alvear Tungsten Limited,ATW,,Not yet classified
+alvear-tungsten,Alvear Tungsten Limited,ATW,,Materials
 alvo-minerals,Alvo Minerals Limited,ALV,,Materials
 ama-group,AMA Group Limited,AMA,,Commercial & Professional Services
 amaero,Amaero Inc,3DA,,Capital Goods
@@ -132,6 +132,7 @@ anz-group-holdings,ANZ Group Holdings Limited,ANZ,ANZ,Banks
 aofrio,AoFrio Limited,,AOF,Capital Goods
 apa-group,APA Group,APA,,Utilities
 apc-minerals,APC Minerals Limited,APC,,Materials
+apc-spatium-royalties,Apc Spatium Royalties Ltd,ARY,,Not yet classified
 apollo-minerals,Apollo Minerals Limited,AON,,Materials
 appen,Appen Limited,APX,,Software & Services
 aquirian,Aquirian Limited,AQN,,Commercial & Professional Services
@@ -292,6 +293,7 @@ berkeley-energia,Berkeley Energia Limited,BKY,,Energy
 besra-gold,Besra Gold Inc,BEZ,,Materials
 betmakers-technology-group,Betmakers Technology Group Ltd,BET,,Consumer Services
 betr-entertainment,Betr Entertainment Limited,BBT,,Consumer Services
+beyond-discovery,Beyond Discovery Limited,BYD,,Materials
 bg-holdings-group,BG Holdings Group Limited,,BGH,Real Estate Management & Development
 bhagwan-marine,Bhagwan Marine Limited,BWN,,Transportation
 bhp-group,BHP Group Limited,BHP,,Materials
@@ -316,6 +318,7 @@ blis-technologies,BLIS Technologies Limited,,BLT,"Pharmaceuticals, Biotechnology
 block,"Block, Inc",XYZ,,Financial Services
 bls-pharmaceuticals,BLS Pharmaceuticals Limited,BLS,,Household & Personal Products
 blue-energy,Blue Energy Limited,BLU,,Energy
+blue-horizon-intel,Blue Horizon Intel Ltd,BHI,,Media & Entertainment
 blue-star-helium,Blue Star Helium Limited,BNL,,Energy
 bluescope-steel,BlueScope Steel Limited,BSL,,Materials
 bluestone-prime-2024-1-trust,Bluestone Prime 2024-1 Trust,BS1,,Investment Companies & Funds
@@ -374,7 +377,7 @@ cann-group,Cann Group Limited,CAN,,"Pharmaceuticals, Biotechnology & Life Scienc
 cannindah-resources,Cannindah Resources Limited,CAE,,Materials
 canterbury-resources,Canterbury Resources Limited,CBY,,Materials
 canyon-resources,Canyon Resources Limited,CAY,,Materials
-capability-x,Capability X Limited,CX8,,Not yet classified
+capability-x,Capability X Limited,CX8,,Technology Hardware & Equipment
 capral,Capral Limited,CAA,,Materials
 caprice-resources,Caprice Resources Ltd,CRS,,Materials
 capricorn-metals,Capricorn Metals Ltd,CMM,,Materials
@@ -425,6 +428,7 @@ change-financial,Change Financial Limited,CCA,,Financial Services
 channel-infrastructure-nz,Channel Infrastructure NZ Limited,CHI,CHI,Energy
 charger-metals,Charger Metals NL,CHR,,Materials
 chariot-resources,Chariot Resources Ltd,CC9,,Materials
+charter-hall-deep-value-yield-reit,Charter Hall Deep Value Yield REIT,CDV,,Not yet classified
 charter-hall-group,Charter Hall Group,CHC,,Equity Real Estate Investment Trusts (REITs)
 charter-hall-long-wale-reit,Charter Hall Long Wale REIT,CLW,,Equity Real Estate Investment Trusts (REITs)
 charter-hall-retail-reit,Charter Hall Retail REIT,CQR,,Equity Real Estate Investment Trusts (REITs)
@@ -609,11 +613,11 @@ emerald-resources,Emerald Resources NL,EMR,,Materials
 emetals,Emetals Limited,EMT,,Materials
 eminence-minerals,Eminence Minerals Limited,EMA,,Materials
 eml-payments,EML Payments Limited,EML,,Financial Services
+empax-group,Empax Group Ltd,EMD,,Health Care Equipment & Services
 emperor-energy,Emperor Energy Limited,EMP,,Energy
 empire-resources,Empire Resources Limited,ERL,,Materials
 emu,EMU NL,EMU,,Materials
 emvision-medical-devices,Emvision Medical Devices Ltd,EMV,,Health Care Equipment & Services
-emyria,Emyria Limited,EMD,,Health Care Equipment & Services
 encounter-resources,Encounter Resources Limited,ENR,,Materials
 endeavour-group,Endeavour Group Limited,EDV,,Consumer Staples Distribution & Retail
 eneco-refresh,Eneco Refresh Ltd,ERG,,"Food, Beverage & Tobacco"
@@ -710,10 +714,8 @@ foresta-group-holdings,Foresta Group Holdings Limited,FGH,,Materials
 forrestania-resources,Forrestania Resources Limited,FRS,,Materials
 forte-energy,Forte Energy Limited,FEL,,Energy
 fortescue,Fortescue Ltd,FMG,,Materials
-fortifai,Fortifai Ltd,FTI,,Media & Entertainment
 fortuna-metals,Fortuna Metals Ltd,FUN,,Materials
 fos-capital,FOS Capital Ltd,FOS,,Capital Goods
-freedom-care-group-holdings,Freedom Care Group Holdings Limited,FCG,,Health Care Equipment & Services
 freehill-mining,Freehill Mining Limited,FHS,,Materials
 freelancer,Freelancer Limited,FLN,,Commercial & Professional Services
 freightways-group,Freightways Group Limited,FRW,FRW,Transportation
@@ -747,6 +749,7 @@ gentrack-group,Gentrack Group Limited,GTK,GTK,Software & Services
 genusplus-group,Genusplus Group Ltd,GNP,,Capital Goods
 geopacific-resources,Geopacific Resources Ltd,GPR,,Materials
 gib-mining,GIB Mining Limited,GIB,,Materials
+gilmore-metals,Gilmore Metals Limited,GLM,,Materials
 glencore,Glencore plc,GLC,,Materials
 glennon-small-companies,Glennon Small Companies Limited,GC1,,Investment Companies & Funds
 glg,GLG Corp Ltd,GLE,,Consumer Durables & Apparel
@@ -812,7 +815,6 @@ h3-energy,H3 Energy Limited,H3E,,Energy
 hallenstein-glasson-holdings,Hallenstein Glasson Holdings Limited,,HLG,Consumer Discretionary Distribution & Retail
 halo-technologies-holdings,Halo Technologies Holdings Ltd,HAL,,Financial Services
 hamelin-gold,Hamelin Gold Limited,HMG,,Materials
-hammer-metals,Hammer Metals Limited,HMX,,Materials
 hansen-technologies,Hansen Technologies Limited,HSN,,Software & Services
 haranga-resources,Haranga Resources Limited,HAR,,Materials
 harmoney,Harmoney Corp Limited,HMY,,Financial Services
@@ -836,7 +838,6 @@ helix-resources,Helix Resources Limited,HLX,,Materials
 helloworld-travel,Helloworld Travel Limited,HLO,,Consumer Services
 heramed,Heramed Limited,HMD,,Health Care Equipment & Services
 high-peak-royalties,High Peak Royalties Limited,HPR,,Energy
-high-tech-metals,High-Tech Metals Ltd,HTM,,Materials
 highcom,Highcom Limited,HCL,,Capital Goods
 highfield-resources,Highfield Resources Limited,HFR,,Materials
 highland-metals,Highland Metals Limited,HLM,,Materials
@@ -862,6 +863,7 @@ identifai-genetics,Identifai Genetics Limited,ID1,,"Pharmaceuticals, Biotechnolo
 identitii,Identitii Limited,ID8,,Software & Services
 idp-education,IDP Education Limited,IEL,,Consumer Services
 idt-australia,IDT Australia Limited,IDT,,"Pharmaceuticals, Biotechnology & Life Sciences"
+ig6-advanced-materials,IG6 Advanced Materials Limited,IG6,,Capital Goods
 ignite,Ignite Limited,IGN,,Commercial & Professional Services
 igo,IGO Limited,IGO,,Materials
 ikegps-group,ikeGPS Group Limited,IKE,IKE,Technology Hardware & Equipment
@@ -873,8 +875,6 @@ imdex,IMDEX Limited,IMD,,Materials
 imexhs,Imexhs Limited,IME,,Health Care Equipment & Services
 immuron,Immuron Limited,IMC,,"Pharmaceuticals, Biotechnology & Life Sciences"
 immutep,Immutep Limited,IMM,,"Pharmaceuticals, Biotechnology & Life Sciences"
-impact-minerals,Impact Minerals Limited,IPT,,Materials
-impedimed,Impedimed Limited,IPD,,Health Care Equipment & Services
 imperial-pacific,Imperial Pacific Limited,IPC,,Financial Services
 imricor-medical-systems,Imricor Medical Systems Inc,IMR,,Health Care Equipment & Services
 imugene,Imugene Limited,IMU,,"Pharmaceuticals, Biotechnology & Life Sciences"
@@ -898,7 +898,6 @@ integrated-research,Integrated Research Limited,IRI,,Software & Services
 intelicare-holdings,Intelicare Holdings Limited,ICR,,Health Care Equipment & Services
 intelligent-monitoring-group,Intelligent Monitoring Group Limited,IMB,,Commercial & Professional Services
 international-equities,International Equities Corporation Limited,IEQ,,Real Estate Management & Development
-international-graphite,International Graphite Limited,IG6,,Capital Goods
 invert-graphite,Invert Graphite Limited,IVG,,"Pharmaceuticals, Biotechnology & Life Sciences"
 investigator-silver,Investigator Silver Limited,IVR,,Materials
 investor-centre,Investor Centre Limited,ICU,,Financial Services
@@ -969,7 +968,6 @@ kingsgate-consolidated,Kingsgate Consolidated Limited,KCN,,Materials
 kingsland-minerals,Kingsland Minerals Ltd,KNG,,Materials
 kingsrose-mining,Kingsrose Mining Limited,KRM,,Materials
 kingston-resources,Kingston Resources Limited,KSN,,Materials
-kip-mcgrath-education-centres,Kip McGrath Education Centres Limited,KME,,Consumer Services
 kiwi-property-group,Kiwi Property Group Limited,,KPG,Equity Real Estate Investment Trusts (REITs)
 kkr-credit-income-fund,KKR Credit Income Fund,KKC,,Investment Companies & Funds
 klevo-group,Klevo Group Limited,KLV,,Commercial & Professional Services
@@ -977,7 +975,6 @@ kmd-brands,KMD Brands Limited,KMD,KMD,Consumer Discretionary Distribution & Reta
 knosys,Knosys Limited,KNO,,Software & Services
 koba-resources,Koba Resources Limited,KOB,,Materials
 kogan-com,Kogan.com Ltd,KGN,,Consumer Discretionary Distribution & Retail
-koonenberry-gold,Koonenberry Gold Limited,KNB,,Materials
 kore-potash,Kore Potash plc,KP2,,Materials
 korvest,Korvest Ltd,KOV,,Capital Goods
 krakatoa-resources,Krakatoa Resources Limited,KTA,,Materials
@@ -1049,7 +1046,7 @@ lunnon-metals,Lunnon Metals Limited,LM8,,Materials
 lux-copper,LUX Copper Corp. Ltd,LUX,,Materials
 lycopodium,Lycopodium Limited,LYL,,Capital Goods
 lynas-rare-earths,Lynas Rare Earths Limited,LYC,,Materials
-m-battery-materials,M Battery Materials Limited,MBM,,Not yet classified
+m-battery-materials,M Battery Materials Limited,MBM,,Capital Goods
 m3-mining,M3 Mining Limited,M3M,,Materials
 ma-credit-income-trust,MA Credit Income Trust,MA1,,Investment Companies & Funds
 ma-credit-portfolio-holdings,MA Credit Portfolio Holdings Limited,MA2,,Investment Companies & Funds
@@ -1071,7 +1068,9 @@ magontec,Magontec Limited,MGL,,Materials
 mainfreight,Mainfreight Limited,,MFT,Transportation
 mamba-exploration,Mamba Exploration Limited,M24,,Materials
 mammoth-minerals,Mammoth Minerals Limited,M79,,Materials
+manda-resources,Manda Resources Ltd,MRL,,Not yet classified
 mandrake-resources,Mandrake Resources Limited,MAN,,Materials
+mango-metals,Mango Metals Limited,MNO,,Materials
 manhattan-gold,Manhattan Gold Corporation Limited,MHC,,Energy
 mantle-minerals,Mantle Minerals Limited,MTL,,Materials
 manuka-resources,Manuka Resources Limited,MKR,MKR,Materials
@@ -1084,10 +1083,9 @@ maronan-metals,Maronan Metals Limited,MMA,,Materials
 marquee-resources,Marquee Resources Limited,MQR,,Materials
 marvel-gold,Marvel Gold Limited,MVL,,Materials
 mastermyne-group,Mastermyne Group Limited,MYE,,Materials
-matrix-critical-minerals,Matrix Critical Minerals Limited,MTX,,Not yet classified
 matsa-resources,Matsa Resources Limited,MAT,,Materials
 maverick-minerals-australia,Maverick Minerals Australia Ltd,M96,,Materials
-maverick-uranium,Maverick Uranium Limited,MAV,,Not yet classified
+maverick-uranium,Maverick Uranium Limited,MAV,,Energy
 maxiparts,Maxiparts Limited,MXI,,Capital Goods
 mayfield-childcare,Mayfield Childcare Limited,MFD,,Consumer Services
 mayfield-group-holdings,Mayfield Group Holdings Limited,MYG,,Capital Goods
@@ -1185,7 +1183,7 @@ nanollose,Nanollose Limited,NC6,,"Pharmaceuticals, Biotechnology & Life Sciences
 nanosonics,Nanosonics Limited,NAN,,Health Care Equipment & Services
 nanoveu,Nanoveu Limited,NVU,,Technology Hardware & Equipment
 naos-emerging-opportunities-company,Naos Emerging Opportunities Company Limited,NCC,,Investment Companies & Funds
-naos-ex-50-opportunities-company,Naos Ex-50 Opportunities Company Limited,NAC,,Investment Companies & Funds
+naos-founders-and-owners-company,Naos Founders & Owners Company Limited,NAC,,Investment Companies & Funds
 naos-small-cap-opportunities-company,Naos Small Cap Opportunities Company Limited,NSC,,Investment Companies & Funds
 napier-port-holdings,Napier Port Holdings Limited,,NPH,Transportation
 narryer-metals,Narryer Metals Limited,NYM,,Materials
@@ -1230,6 +1228,7 @@ nine-entertainment-co-holdings,Nine Entertainment Co. Holdings Limited,NEC,,Medi
 noble-helium,Noble Helium Limited,NHE,,Energy
 nobleoak-life,Nobleoak Life Limited,NOL,,Insurance
 nodestream,Nodestream Ltd,NS1,,Technology Hardware & Equipment
+nol8,Nol8 Ltd,NL8,,Media & Entertainment
 nordic-resources,Nordic Resources Ltd,NNL,,Materials
 norfolk-metals,Norfolk Metals Limited,NFL,,Materials
 normandy-minerals,Normandy Minerals Ltd,NMD,,Materials
@@ -1240,7 +1239,6 @@ northern-star-resources,Northern Star Resources Ltd,NST,,Materials
 northstone-resources,Northstone Resources Limited,NRL,,Materials
 norwest-minerals,Norwest Minerals Limited,NWM,,Materials
 norwood-systems,Norwood Systems Limited,NOR,,Software & Services
-noumi,Noumi Limited,NOU,,"Food, Beverage & Tobacco"
 nova-eye-medical,Nova EYE Medical Limited,EYE,,Health Care Equipment & Services
 nova-minerals,Nova Minerals Corp,NVA,,Materials
 novatti-group,Novatti Group Limited,NOV,,Software & Services
@@ -1266,7 +1264,6 @@ ocean-sciences,Ocean Sciences Ltd,OSS,,"Pharmaceuticals, Biotechnology & Life Sc
 oceana-metals,Oceana Metals Limited,OCN,,Materials
 oceania-healthcare,Oceania Healthcare Limited,OCA,OCA,Health Care Equipment & Services
 octava-minerals,Octava Minerals Limited,OCT,,Materials
-od6-metals,OD6 Metals Limited,OD6,,Materials
 odessa-minerals,Odessa Minerals Limited,ODE,,Materials
 odyssey-gold,Odyssey Gold Ltd,ODY,,Materials
 ofx-group,OFX Group Limited,OFX,,Financial Services
@@ -1274,7 +1271,7 @@ oliver-s-real-food,Oliver's Real Food Limited,OLI,,Consumer Services
 olympio-metals,Olympio Metals Limited,OLY,,Materials
 olympus-2024-2-trust,Olympus 2024-2 Trust,OYS,,Investment Companies & Funds
 olympus-2025-1-trust,Olympus 2025-1 Trust,OY1,,Investment Companies & Funds
-om-holdings,OM Holdings Limited,OMH,,Materials
+om-materials-holdings,OM Materials Holdings Limited,OMH,,Materials
 omega-oil-and-gas,Omega Oil & Gas Limited,OMA,,Energy
 omg-group,OMG Group Limited,OMG,,"Food, Beverage & Tobacco"
 omni-bridgeway,Omni Bridgeway Limited,OBL,,Financial Services
@@ -1302,6 +1299,7 @@ orion-minerals,Orion Minerals Ltd,ORN,,Materials
 orora,Orora Limited,ORA,,Materials
 orpheus-uranium,Orpheus Uranium Limited,ORP,,Materials
 orthocell,Orthocell Limited,OCC,,"Pharmaceuticals, Biotechnology & Life Sciences"
+ortus-minerals,Ortus Minerals Ltd,ORT,,Materials
 osmond-resources,Osmond Resources Limited,OSM,,Materials
 osteopore,Osteopore Limited,OSX,,Health Care Equipment & Services
 otto-energy,Otto Energy Limited,OEL,,Energy
@@ -1404,7 +1402,6 @@ prime-financial-group,Prime Financial Group Limited,PFG,,Financial Services
 prl-global,PRL Global Ltd,PRG,,Materials
 pro-medicus,Pro Medicus Limited,PME,,Health Care Equipment & Services
 prodigy-gold,Prodigy Gold NL,PRX,,Materials
-progress-2017-2-trust,Progress 2017-2 Trust,POT,,Investment Companies & Funds
 progress-2022-1-trust,Progress 2022-1 Trust,POC,,Investment Companies & Funds
 progress-2022-2-trust,Progress 2022-2 Trust,POF,,Investment Companies & Funds
 progress-2023-1-trust,Progress 2023-1 Trust,POE,,Investment Companies & Funds
@@ -1513,7 +1510,7 @@ riedel-resources,Riedel Resources Limited,RIE,,Materials
 right-resources,Right Resources Limited,RRE,,Materials
 rimfire-pacific-mining,Rimfire Pacific Mining Limited,RIM,,Materials
 rincon-resources,Rincon Resources Limited,RCR,,Materials
-rio-de-oro,Rio de Oro Corp Ltd,RDO,,Not yet classified
+rio-de-oro,Rio de Oro Corp Ltd,RDO,,Materials
 rio-tinto,Rio Tinto Limited,RIO,,Materials
 rivco-australia,Rivco Australia Ltd,RIV,,Utilities
 riversgold,Riversgold Limited,RGL,,Materials
@@ -1623,6 +1620,7 @@ southern-cross-gold-consolidated,Southern Cross Gold Consolidated Ltd,SX2,,Mater
 southern-hemisphere-mining,Southern Hemisphere Mining Limited,SUH,,Materials
 southern-palladium,Southern Palladium Limited,SPD,,Materials
 sovereign-metals,Sovereign Metals Limited,SVM,,Materials
+sozohealth-holdings,Sozohealth Holdings Limited,SZH,,Health Care Equipment & Services
 spacetalk,Spacetalk Ltd,SPA,,Software & Services
 sparc-technologies,Sparc Technologies Limited,SPN,,Materials
 spark-new-zealand,Spark New Zealand Limited,SPK,SPK,Telecommunication Services
@@ -1659,7 +1657,7 @@ stepchange-holdings,Stepchange Holdings Limited,STH,,Software & Services
 stockland,Stockland,SGP,,Equity Real Estate Investment Trusts (REITs)
 stonehorse-energy,Stonehorse Energy Limited,SHE,,Energy
 stonepeak-plus-infra-debt,Stonepeak-Plus Infra Debt Limited,SPP,,Investment Companies & Funds
-stonepeak-plus-infra2-trust,Stonepeak-Plus Infra2 Trust,SP2,,Not yet classified
+stonepeak-plus-infra2-trust,Stonepeak-Plus Infra2 Trust,SP2,,Investment Companies & Funds
 storage-king-group,Storage King Group,SKG,,Equity Real Estate Investment Trusts (REITs)
 strata-minerals,Strata Minerals Limited,SMX,,Materials
 strategic-elements,Strategic Elements Limited,SOR,,Financial Services
@@ -1709,9 +1707,10 @@ taruga-minerals,Taruga Minerals Limited,TAR,,Materials
 tasfoods,Tasfoods Limited,TFL,,"Food, Beverage & Tobacco"
 tasman-resources,Tasman Resources Ltd,TAS,,Materials
 tasmea,Tasmea Limited,TEA,,Capital Goods
-teaminvest-private-group,Teaminvest Private Group Limited,TIP,,Financial Services
+teaminvest-group,Teaminvest Group Limited,TIP,,Financial Services
 techgen-metals,Techgen Metals Ltd,TG1,,Materials
 technology-one,Technology One Limited,TNE,,Software & Services
+telefonica-emisiones-s-a-u,"Telefonica Emisiones, S.a.u",TFQ,,Investment Companies & Funds
 telix-pharmaceuticals,Telix Pharmaceuticals Limited,TLX,,"Pharmaceuticals, Biotechnology & Life Sciences"
 telstra-group,Telstra Group Limited,TLS,,Telecommunication Services
 temas-resources,Temas Resources Corp,TIO,,Materials
@@ -1751,7 +1750,7 @@ tinybeans-group,Tinybeans Group Ltd,TNY,,Media & Entertainment
 tissue-repair,Tissue Repair Ltd,TRP,,"Pharmaceuticals, Biotechnology & Life Sciences"
 titan-minerals,Titan Minerals Limited,TTM,,Materials
 titanium-sands,Titanium Sands Limited,TSL,,Materials
-titomic,Titomic Limited,TTT,,Materials
+titomic,"Titomic, Inc",TTT,,Materials
 tivan,Tivan Limited,TVN,,Materials
 tlou-energy,Tlou Energy Limited,TOU,,Energy
 tmk-energy,TMK Energy Limited,TMK,,Energy
@@ -1802,7 +1801,6 @@ uscom,Uscom Limited,UCM,,Health Care Equipment & Services
 valiant-gold,Valiant Gold Limited,VAL,,Materials
 vanadium-resources,Vanadium Resources Limited,VR8,,Materials
 vantage-metals,Vantage Metals Limited,VAN,,Materials
-vault-minerals,Vault Minerals Limited,VAU,,Materials
 vbx,VBX Limited,VBX,,Materials
 vection-technologies,Vection Technologies Ltd,VR1,,Software & Services
 vector,Vector Limited,,VCT,Utilities
@@ -1828,7 +1826,7 @@ visionflex-group,Visionflex Group Limited,VFX,,Health Care Equipment & Services
 vista-group-international,Vista Group International Limited,VGL,VGL,Software & Services
 vita-life-sciences,Vita Life Sciences Limited,VLS,,"Pharmaceuticals, Biotechnology & Life Sciences"
 vita-resources,Vita Resources NL,VTA,,Materials
-vital-healthcare-property-trust,Vital Healthcare Property Trust,,VHP,Equity Real Estate Investment Trusts (REITs)
+vital-healthcare-property-trust,Vital Healthcare Property Trust,VHP,VHP,Not yet classified
 vital-metals,Vital Metals Limited,VML,,Materials
 vitasora-health,Vitasora Health Limited,VHL,,Health Care Equipment & Services
 vitrafy-life-sciences,Vitrafy Life Sciences Limited,VFY,,"Pharmaceuticals, Biotechnology & Life Sciences"
@@ -1839,7 +1837,6 @@ vmoto,Vmoto Limited,VMT,,Automobiles & Components
 volt-group,Volt Group Limited,VPR,,Utilities
 volt-resources,Volt Resources Limited,VRC,,Materials
 voltaic-strategic-resources,Voltaic Strategic Resources Ltd,VSR,,Energy
-vrx-silica,VRX Silica Limited,VRX,,Materials
 vulcan-energy-resources,Vulcan Energy Resources Limited,VUL,,Materials
 vulcan-steel,Vulcan Steel Limited,VSL,VSL,Materials
 vysarn,Vysarn Limited,VYS,,Materials
@@ -1908,6 +1905,7 @@ xamble-group,Xamble Group Limited,XGL,,Media & Entertainment
 xenitra,Xenitra Limited,XEN,,Consumer Discretionary Distribution & Retail
 xenora-minerals,Xenora Minerals Ltd,XRA,,Materials
 xero,Xero Limited,XRO,,Software & Services
+xlr8-metals,Xlr8 Metals Limited,XL8,,Not yet classified
 xpedra-resources,Xpedra Resources Limited,XPD,,Materials
 xpon-technologies-group,XPON Technologies Group Limited,XPN,,Software & Services
 xreality-group,Xreality Group Ltd,XRG,,Consumer Services
